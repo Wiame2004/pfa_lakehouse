@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2026-04-01" view-index="0" gantt-divider-location="451" resource-divider-location="300" version="3.3.3322" locale="fr_MA">
+    <description/>
+    <view zooming-state="default:3" id="gantt-chart">
+        <field id="tpd15" name="Notes" width="20" order="-1"/>
+        <field id="tpd3" name="Name" width="248" order="0"/>
+        <field id="tpd4" name="Begin date" width="93" order="1"/>
+        <field id="tpd5" name="End date" width="94" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="color.recent"><![CDATA[#cc0099]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="210" order="0"/>
+        <field id="1" name="Default role" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="c9b457b4ff6047d1ba92d08ec526dbf1" name="Analyse du besoin" color="#cc0099" meeting="false" start="2026-04-01" duration="3" complete="0" expand="true"/>
+        <task id="1" uid="fd0b69322dc84f888abb4a852f411973" name="Étude de Snowflake" color="#cc0099" meeting="false" start="2026-04-06" duration="5" complete="0" expand="false"/>
+        <task id="2" uid="aff1ffdc733f4b58be874b2693897522" name="Premiers développements Snowflake" color="#cc0099" meeting="false" start="2026-04-13" duration="9" complete="0" expand="true"/>
+        <task id="3" uid="a25aa2f4247d459ebdb6bd5526849231" name="Réévaluation de la solution" color="#cc0099" meeting="false" start="2026-04-24" duration="3" complete="0" expand="true"/>
+        <task id="4" uid="42284c336d3f4037ae231f9142ee842a" name="Migration nouvelle architecture" color="#cc0099" meeting="false" start="2026-04-29" duration="3" complete="0" expand="true"/>
+        <task id="5" uid="432c92f8e2244d28b840617294367c1a" name="Mise en place MinIO" color="#cc0099" meeting="false" start="2026-05-04" duration="2" complete="0" expand="true"/>
+        <task id="6" uid="2c8818e4c558480a89e6842a451f15cc" name="Pipeline Bronze" color="#cc0099" meeting="false" start="2026-05-06" duration="3" complete="0" expand="true"/>
+        <task id="7" uid="61cf390e5235422da97deabe8f7f9505" name="Pipeline Silver" color="#cc0099" meeting="false" start="2026-05-11" duration="3" complete="0" expand="true"/>
+        <task id="8" uid="ef1dfc17eae043f68827bff6fe1af0c6" name="Pipeline Gold" color="#cc0099" meeting="false" start="2026-05-14" duration="2" complete="0" expand="true"/>
+        <task id="9" uid="86b16ff375b24c4ea47a51e612d24005" name="Modèle Machine Learning" color="#cc0099" meeting="false" start="2026-05-18" duration="5" complete="0" expand="true"/>
+        <task id="10" uid="f8a268315e704633aea7a93e7c58f260" name="Smart Pricing" color="#cc0099" meeting="false" start="2026-05-25" duration="5" complete="0" expand="true"/>
+        <task id="11" uid="8c2b219e41d748f2b0d5ed7df81bf6fa" name="Dashboard Streamlit" color="#cc0099" meeting="false" start="2026-06-01" duration="9" complete="0" expand="true"/>
+        <task id="12" uid="fd6db5c54f3240999588e9a845b0a0d5" name="Tests et validation" color="#cc0099" meeting="false" start="2026-06-12" duration="3" complete="0" expand="true"/>
+        <task id="13" uid="80e052bdd2914f93b473508947280cf1" name="Rédaction du rapport" color="#cc0099" meeting="false" start="2026-06-15" duration="5" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
