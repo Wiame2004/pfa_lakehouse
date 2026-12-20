@@ -417,18 +417,21 @@ elif current_page == "ml":
       r2 = 0
 
     
-    mlflow.set_tracking_uri("http://localhost:5000")
-    mlflow.set_experiment("PFA_Lakehouse")
-
-    with mlflow.start_run(run_name="evaluation_smart_pricing")as run:
-        mlflow.log_metric("RMSE", float(rmse))
-        mlflow.log_metric("MAE", float(mae))
-        mlflow.log_metric("R2", float(r2))
-        mlflow.log_param("model", "RandomForest")
-        mlflow.log_param("source", "Dashboard Streamlit")
-        mlflow.log_param("model", "RandomForest")
-        st.write("Run ID :", run.info.run_id)
-    st.success("Métriques enregistrées dans MLflow")
+    # Enregistrement dans MLflow : uniquement au clic, et sans faire planter la page
+    if st.button("Enregistrer ces métriques dans MLflow"):
+        try:
+            mlflow.set_tracking_uri("http://localhost:5000")
+            mlflow.set_experiment("PFA_Lakehouse")
+            with mlflow.start_run(run_name="evaluation_smart_pricing") as run:
+                mlflow.log_metric("RMSE", float(rmse))
+                mlflow.log_metric("MAE", float(mae))
+                mlflow.log_metric("R2", float(r2))
+                mlflow.log_param("model", "RandomForest")
+                mlflow.log_param("source", "Dashboard Streamlit")
+                st.write("Run ID :", run.info.run_id)
+            st.success("Métriques enregistrées dans MLflow")
+        except Exception:
+            st.warning("MLflow n'est pas joignable sur http://localhost:5000 : les métriques ci-dessous sont calculées sans l'enregistrement.")
     
     c1, c2, c3 = st.columns(3)
     c1.metric("RMSE", f"{rmse:.2f}")
