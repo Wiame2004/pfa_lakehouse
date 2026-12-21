@@ -4,3 +4,5 @@ mlflow.db
 mlartifacts/
 mlruns/
 donnees/prix_corrompu.csv
+
+.venv/
