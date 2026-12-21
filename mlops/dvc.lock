@@ -9,12 +9,12 @@ stages:
       size: 233893
     - path: src/config.py
       hash: md5
-      md5: 92523fe92a0358632be5158a6e9203fb
-      size: 713
+      md5: c59686ea837744ce15d692dfc94d1504
+      size: 729
     - path: src/preparer.py
       hash: md5
-      md5: af1033a1344a73ae541d66cb98f02e6c
-      size: 710
+      md5: f4b92629c5080d247dd936187ebac3a5
+      size: 726
     params:
       params.yaml:
         preparation:
@@ -35,12 +35,12 @@ stages:
       size: 175685
     - path: src/entrainer.py
       hash: md5
-      md5: 400d4c9aec2cf7553067cc72dfcdeaa8
-      size: 649
+      md5: 1c5f2c7eca809ff521194993f781d7de
+      size: 665
     - path: src/modele.py
       hash: md5
-      md5: e1247d623d5aa0cff80bbf34cc9ba0ec
-      size: 745
+      md5: 94671a8ae277fe8cf53fe7e82888ccbf
+      size: 763
     params:
       params.yaml:
         entrainement:
@@ -64,8 +64,8 @@ stages:
       size: 19115258
     - path: src/evaluer.py
       hash: md5
-      md5: 51b04a00985dc7d0e5555c4ffc732691
-      size: 1177
+      md5: 7447aa40416655a820d70f4a2688cd08
+      size: 1211
     outs:
     - path: reports/evaluation.png
       hash: md5
