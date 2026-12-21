@@ -1,0 +1,320 @@
+[
+  {
+    "id": "tab1",
+    "type": "tab",
+    "label": "Réentraîner d'un clic"
+  },
+  {
+    "id": "tab2",
+    "type": "tab",
+    "label": "Surveiller le modèle"
+  },
+  {
+    "id": "a1",
+    "type": "inject",
+    "z": "tab1",
+    "name": "Lancer le réentraînement",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "once": false,
+    "payload": "{}",
+    "payloadType": "json",
+    "x": 160,
+    "y": 80,
+    "wires": [
+      [
+        "a2"
+      ]
+    ]
+  },
+  {
+    "id": "a2",
+    "type": "http request",
+    "z": "tab1",
+    "name": "Prefect : trouver le déploiement",
+    "method": "GET",
+    "ret": "obj",
+    "url": "http://127.0.0.1:4200/api/deployments/name/reentrainement-prix/hebdomadaire",
+    "x": 420,
+    "y": 80,
+    "wires": [
+      [
+        "a3"
+      ]
+    ]
+  },
+  {
+    "id": "a3",
+    "type": "change",
+    "z": "tab1",
+    "name": "Construire l'URL",
+    "rules": [
+      {
+        "t": "set",
+        "p": "url",
+        "pt": "msg",
+        "to": "'http://127.0.0.1:4200/api/deployments/' & payload.id & '/create_flow_run'",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{}",
+        "tot": "json"
+      }
+    ],
+    "x": 660,
+    "y": 80,
+    "wires": [
+      [
+        "a4"
+      ]
+    ]
+  },
+  {
+    "id": "a4",
+    "type": "http request",
+    "z": "tab1",
+    "name": "Prefect : créer une exécution",
+    "method": "POST",
+    "ret": "obj",
+    "url": "",
+    "x": 220,
+    "y": 160,
+    "wires": [
+      [
+        "a5"
+      ]
+    ]
+  },
+  {
+    "id": "a5",
+    "type": "change",
+    "z": "tab1",
+    "name": "Résumé",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "'Exécution ' & payload.name & ' créée, état : ' & payload.state.name",
+        "tot": "jsonata"
+      }
+    ],
+    "x": 420,
+    "y": 160,
+    "wires": [
+      [
+        "a6"
+      ]
+    ]
+  },
+  {
+    "id": "a6",
+    "type": "debug",
+    "z": "tab1",
+    "name": "Réponse de Prefect",
+    "active": true,
+    "tosidebar": true,
+    "statusVal": "payload",
+    "statusType": "auto",
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 630,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "b1",
+    "type": "inject",
+    "z": "tab2",
+    "name": "Toutes les 10 s",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "10",
+    "once": false,
+    "payload": "{\"dataframe_records\":[{\"product\":\"Laptop\",\"country\":\"France\",\"quantity\":2,\"month\":11,\"dayofweek\":2}]}",
+    "payloadType": "json",
+    "x": 130,
+    "y": 80,
+    "wires": [
+      [
+        "b2"
+      ]
+    ]
+  },
+  {
+    "id": "b2",
+    "type": "http request",
+    "z": "tab2",
+    "name": "Modèle : /invocations",
+    "method": "POST",
+    "ret": "obj",
+    "url": "http://127.0.0.1:8101/invocations",
+    "x": 340,
+    "y": 80,
+    "wires": [
+      [
+        "b3"
+      ]
+    ]
+  },
+  {
+    "id": "b3",
+    "type": "switch",
+    "z": "tab2",
+    "name": "Prix plausible ?",
+    "property": "payload.predictions[0]",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "0",
+        "vt": "num"
+      },
+      {
+        "t": "lte",
+        "v": "0",
+        "vt": "num"
+      }
+    ],
+    "checkall": false,
+    "outputs": 2,
+    "x": 560,
+    "y": 80,
+    "wires": [
+      [
+        "b4"
+      ],
+      [
+        "b5"
+      ]
+    ]
+  },
+  {
+    "id": "b4",
+    "type": "change",
+    "z": "tab2",
+    "name": "Message normal",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "'Service OK : prix predit ' & $round(payload.predictions[0], 2) & ' EUR'",
+        "tot": "jsonata"
+      }
+    ],
+    "x": 780,
+    "y": 60,
+    "wires": [
+      [
+        "b6"
+      ]
+    ]
+  },
+  {
+    "id": "b6",
+    "type": "debug",
+    "z": "tab2",
+    "name": "Prix normal",
+    "active": true,
+    "tosidebar": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 980,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "b5",
+    "type": "debug",
+    "z": "tab2",
+    "name": "Alerte prix aberrant",
+    "active": true,
+    "tosidebar": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 790,
+    "y": 120,
+    "wires": []
+  },
+  {
+    "id": "c1",
+    "type": "catch",
+    "z": "tab2",
+    "name": "Erreur d'appel",
+    "scope": [
+      "b2"
+    ],
+    "uncaught": false,
+    "x": 120,
+    "y": 220,
+    "wires": [
+      [
+        "c2"
+      ]
+    ]
+  },
+  {
+    "id": "c2",
+    "type": "change",
+    "z": "tab2",
+    "name": "Horodater l'incident",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "$now() & ' ALERTE service du modele indisponible : ' & error.message",
+        "tot": "jsonata"
+      }
+    ],
+    "x": 340,
+    "y": 220,
+    "wires": [
+      [
+        "c3",
+        "c4"
+      ]
+    ]
+  },
+  {
+    "id": "c3",
+    "type": "debug",
+    "z": "tab2",
+    "name": "Alerte service",
+    "active": true,
+    "tosidebar": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 580,
+    "y": 200,
+    "wires": []
+  },
+  {
+    "id": "c4",
+    "type": "file",
+    "z": "tab2",
+    "name": "reports/alertes.log",
+    "filename": "reports/alertes.log",
+    "filenameType": "str",
+    "appendNewline": true,
+    "createDir": true,
+    "overwriteFile": "false",
+    "encoding": "none",
+    "x": 590,
+    "y": 260,
+    "wires": [
+      []
+    ]
+  }
+]

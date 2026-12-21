@@ -21,7 +21,7 @@ python src\creer_v2.py
 dvc repro
 dvc metrics diff
 dvc add donnees\prix.csv
-git add -A; git commit -m "TP4 : donnees v2"; git tag v2-donnees
+git add donnees\prix.csv.dvc dvc.lock reports\metrics.json; git commit -m "TP4 : donnees v2"; git tag v2-donnees
 dvc push
 Write-Host "--- retour a la v1 ---"
 git checkout v1-modele

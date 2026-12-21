@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="TP5 - Smart pricing" description="Comparaison de 4 modeles de regression sur la couche Gold (75 / 25, replicable)">
+<nodes>
+<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Données Gold" position="(80, 250)" />
+<node id="1" name="Data Sampler" qualified_name="Orange.widgets.data.owdatasampler.OWDataSampler" project_name="Orange3" version="" title="Découpage 75 / 25" position="(280, 250)" />
+<node id="2" name="Linear Regression" qualified_name="Orange.widgets.model.owlinearregression.OWLinearRegression" project_name="Orange3" version="" title="Régression linéaire" position="(280, 420)" />
+<node id="3" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="kNN" position="(280, 500)" />
+<node id="4" name="Tree" qualified_name="Orange.widgets.model.owtree.OWTreeLearner" project_name="Orange3" version="" title="Arbre" position="(280, 580)" />
+<node id="5" name="Random Forest" qualified_name="Orange.widgets.model.owrandomforest.OWRandomForest" project_name="Orange3" version="" title="Random Forest" position="(280, 660)" />
+<node id="6" name="Test and Score" qualified_name="Orange.widgets.evaluate.owtestandscore.OWTestAndScore" project_name="Orange3" version="" title="Comparer sur le test" position="(560, 330)" />
+<node id="7" name="Predictions" qualified_name="Orange.widgets.evaluate.owpredictions.OWPredictions" project_name="Orange3" version="" title="Prédictions" position="(780, 330)" />
+<node id="8" name="Save Model" qualified_name="Orange.widgets.model.owsavemodel.OWSaveModel" project_name="Orange3" version="" title="Sauver le modèle" position="(560, 560)" />
+</nodes>
+<links>
+<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" />
+<link id="1" source_node_id="1" sink_node_id="6" source_channel="Data Sample" sink_channel="Data" enabled="true" />
+<link id="2" source_node_id="1" sink_node_id="6" source_channel="Remaining Data" sink_channel="Test Data" enabled="true" />
+<link id="3" source_node_id="2" sink_node_id="6" source_channel="Learner" sink_channel="Learner" enabled="true" />
+<link id="4" source_node_id="3" sink_node_id="6" source_channel="Learner" sink_channel="Learner" enabled="true" />
+<link id="5" source_node_id="4" sink_node_id="6" source_channel="Learner" sink_channel="Learner" enabled="true" />
+<link id="6" source_node_id="5" sink_node_id="6" source_channel="Learner" sink_channel="Learner" enabled="true" />
+<link id="7" source_node_id="6" sink_node_id="7" source_channel="Predictions" sink_channel="Data" enabled="true" />
+<link id="8" source_node_id="5" sink_node_id="8" source_channel="Model" sink_channel="Model" enabled="true" />
+</links>
+<annotations />
+<thumbnail />
+<node_properties>
+<properties node_id="4" format="literal">{'binary_trees': False, '__version__': 1}</properties>
+<properties node_id="1" format="literal">{'sampling_type': 0, 'sampleSizeNumber': 1, 'sampleSizePercentage': 75, 'replacement': False, 'stratify': False, 'use_seed': True, 'number_of_folds': 10, '__version__': 2}</properties>
+<properties node_id="6" format="literal">{'resampling': 4, 'n_folds': 5, 'n_repeats': 3, 'cv_stratified': False, '__version__': 3}</properties>
+</node_properties>
+</scheme>

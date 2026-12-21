@@ -1,0 +1,5001 @@
+D#product,D#country,C#quantity,C#month,C#dayofweek,cC#price
+Laptop,San Marino,1,6,4,1399.94
+Headphones,Madagascar,5,7,1,95.93
+Printer,San Marino,5,12,0,101.17
+Mouse,Gambia,3,1,4,75.01
+Headphones,Serbia,3,1,0,98.05
+Keyboard,Malaysia,5,8,4,89.68
+Laptop,Brazil,4,12,3,1360.09
+Monitor,Gambia,5,8,6,384.61
+Headphones,Mexico,1,3,4,96.34
+Headphones,Gambia,1,4,0,99.23
+Printer,Tokelau,3,12,3,119.04
+Smartphone,San Marino,5,6,3,362.86
+Headphones,Morocco,2,12,0,105.45
+Headphones,Mauritius,3,10,0,83.8
+Laptop,Qatar,3,3,3,1347.36
+Keyboard,Hong Kong,2,1,3,105.86
+Mouse,Madagascar,4,8,5,69.44
+Monitor,Romania,5,10,3,413.71
+Mouse,Colombia,3,1,3,76.2
+Smartphone,Guadeloupe,1,11,1,596.82
+Tablet,Liechtenstein,4,6,3,338.1
+Monitor,Antigua and Barbuda,5,4,0,428.89
+Smartphone,Ukraine,5,11,1,399.31
+Monitor,Sao Tome and Principe,4,3,4,369.21
+Laptop,Korea,3,11,0,1679.05
+Smartphone,Latvia,3,8,1,405.27
+Headphones,Bermuda,2,11,0,107.07
+Laptop,Senegal,5,6,4,1412.46
+Laptop,Heard Island and McDonald Islands,1,3,0,1487.9
+Laptop,Afghanistan,2,9,6,1317.17
+Smartphone,United States of America,1,11,0,490.88
+Tablet,Eritrea,2,3,2,350.47
+Tablet,Qatar,3,3,1,355.69
+Headphones,Netherlands,3,3,4,92.43
+Keyboard,British Virgin Islands,4,8,6,100.59
+Smartphone,Greece,3,2,5,333.91
+Headphones,Cameroon,5,1,1,93.24
+Headphones,Bulgaria,1,11,4,113.02
+Keyboard,Germany,1,8,6,88.9
+Tablet,Singapore,5,8,1,350.09
+Headphones,United States Minor Outlying Islands,4,7,4,89.42
+Mouse,Mauritania,3,9,3,64.38
+Printer,Andorra,1,7,5,90.82
+Mouse,New Zealand,3,1,5,53.9
+Headphones,Myanmar,2,6,5,86.69
+Printer,Tokelau,2,8,6,98.44
+Smartphone,Sao Tome and Principe,1,6,2,379.39
+Smartphone,Guatemala,2,12,0,433.54
+Printer,Estonia,4,11,2,119.6
+Mouse,Bahamas,1,11,6,87.37
+Printer,Guernsey,3,6,1,94.59
+Printer,Sweden,2,12,6,115.25
+Headphones,Bahamas,1,11,2,112.08
+Laptop,Philippines,1,3,1,1462.13
+Tablet,Togo,1,3,1,405.13
+Smartphone,Western Sahara,2,7,4,392.0
+Headphones,Syrian Arab Republic,5,1,2,88.05
+Keyboard,Western Sahara,3,10,2,94.33
+Keyboard,Angola,2,6,3,109.47
+Printer,Philippines,3,7,5,103.47
+Printer,Niger,5,6,5,106.93
+Headphones,Greece,5,5,0,79.24
+Keyboard,Jersey,1,8,2,115.42
+Monitor,Montenegro,5,2,5,411.1
+Laptop,Montserrat,5,12,3,1354.12
+Smartphone,Guernsey,1,8,0,472.0
+Tablet,Cambodia,3,6,4,374.25
+Monitor,Holy See (Vatican City State),5,8,3,435.04
+Laptop,South Africa,1,12,1,1556.55
+Keyboard,Saint Barthelemy,2,3,4,88.71
+Tablet,Nicaragua,4,7,6,340.41
+Smartphone,Sao Tome and Principe,2,4,4,375.31
+Keyboard,Albania,5,7,4,88.99
+Keyboard,Andorra,1,3,1,100.81
+Headphones,Tanzania,1,7,1,85.84
+Tablet,Suriname,2,3,6,364.9
+Tablet,Singapore,4,6,1,392.64
+Mouse,Bulgaria,2,7,4,70.03
+Smartphone,Estonia,4,5,4,428.06
+Printer,Bangladesh,3,6,4,89.15
+Headphones,Hungary,2,3,4,91.89
+Smartphone,Tokelau,3,9,1,395.54
+Mouse,Macao,5,5,0,61.49
+Monitor,Guyana,1,10,1,506.15
+Mouse,Gibraltar,3,3,1,74.27
+Smartphone,Tuvalu,4,2,6,361.74
+Monitor,Dominican Republic,1,2,3,502.97
+Headphones,Qatar,3,7,4,92.9
+Keyboard,Western Sahara,5,3,3,88.39
+Monitor,Kyrgyz Republic,5,1,5,448.04
+Mouse,Bulgaria,3,3,4,64.72
+Mouse,Hungary,4,3,6,60.04
+Tablet,Congo,5,5,1,361.35
+Monitor,Georgia,2,5,3,429.22
+Keyboard,Egypt,4,2,1,97.67
+Tablet,United States Minor Outlying Islands,1,12,4,469.58
+Keyboard,Mongolia,1,2,2,113.73
+Headphones,Belarus,2,10,4,81.73
+Laptop,Turkey,2,2,5,1291.02
+Mouse,Samoa,5,6,4,67.11
+Mouse,Chile,4,12,3,70.38
+Smartphone,Guam,4,10,6,382.81
+Printer,Brazil,1,6,4,100.32
+Tablet,Samoa,4,9,1,371.81
+Keyboard,Falkland Islands (Malvinas),4,10,4,90.55
+Printer,Pitcairn Islands,2,4,1,98.67
+Printer,Russian Federation,4,7,6,101.38
+Printer,Macao,2,7,1,105.26
+Smartphone,Benin,3,5,2,359.67
+Tablet,Guernsey,2,8,4,427.09
+Tablet,Bahamas,2,1,5,407.3
+Mouse,Serbia,1,10,0,75.68
+Mouse,Cyprus,4,6,3,74.13
+Mouse,Jamaica,4,8,3,63.53
+Keyboard,Bermuda,3,6,0,101.71
+Headphones,Greece,4,4,0,74.03
+Mouse,Malta,4,4,3,74.1
+Mouse,Nigeria,2,7,5,73.91
+Tablet,Senegal,5,11,1,396.23
+Laptop,Greece,1,3,0,1293.58
+Tablet,Pakistan,4,12,4,455.72
+Printer,Indonesia,3,2,6,95.89
+Mouse,Monaco,3,11,6,77.92
+Smartphone,Burundi,4,12,6,393.64
+Laptop,Congo,3,3,6,1383.44
+Laptop,Comoros,2,7,4,1457.78
+Laptop,Namibia,5,8,3,1272.78
+Headphones,Antarctica (the territory South of 60 deg S),4,2,4,87.18
+Keyboard,Zimbabwe,2,9,2,94.5
+Tablet,Antarctica (the territory South of 60 deg S),3,4,0,332.28
+Laptop,Cuba,3,8,5,1193.13
+Headphones,Madagascar,1,6,0,101.5
+Headphones,Sri Lanka,1,9,0,105.47
+Smartphone,Cook Islands,5,11,0,423.12
+Mouse,Guadeloupe,3,5,3,76.63
+Mouse,Poland,4,4,3,64.87
+Keyboard,Solomon Islands,4,8,3,95.99
+Monitor,Hong Kong,5,2,1,395.21
+Printer,Thailand,4,2,2,92.17
+Headphones,Israel,1,10,5,99.56
+Printer,Switzerland,2,4,1,114.75
+Keyboard,Yemen,1,8,3,108.02
+Keyboard,Russian Federation,2,7,2,108.83
+Monitor,Cocos (Keeling) Islands,5,10,6,366.71
+Monitor,Martinique,5,1,2,508.84
+Mouse,Guinea-Bissau,4,2,0,65.05
+Headphones,El Salvador,4,3,3,94.06
+Monitor,Lebanon,2,4,0,413.59
+Headphones,United States Virgin Islands,3,4,5,92.55
+Keyboard,Falkland Islands (Malvinas),4,3,3,92.42
+Keyboard,Cyprus,3,8,1,106.93
+Smartphone,Ireland,2,3,5,389.45
+Tablet,Syrian Arab Republic,2,5,5,405.29
+Monitor,Cameroon,1,10,4,538.66
+Headphones,Bahamas,3,4,3,97.29
+Monitor,Botswana,1,7,1,497.64
+Monitor,Cambodia,2,12,6,474.15
+Laptop,Panama,5,5,1,1118.42
+Printer,Saudi Arabia,4,2,1,94.99
+Printer,Italy,1,12,5,129.75
+Printer,Burundi,1,9,4,104.67
+Monitor,Falkland Islands (Malvinas),1,8,0,448.06
+Mouse,Australia,5,11,4,73.9
+Printer,Yemen,4,9,1,100.85
+Mouse,Germany,3,1,5,57.49
+Headphones,Ecuador,2,2,2,95.62
+Smartphone,Sweden,2,1,6,370.34
+Mouse,Saint Barthelemy,4,1,6,60.67
+Printer,Qatar,3,11,3,122.59
+Printer,Belarus,1,7,1,101.11
+Monitor,Poland,5,12,6,407.93
+Headphones,Antarctica (the territory South of 60 deg S),2,5,2,82.01
+Tablet,Germany,1,9,3,392.25
+Monitor,Congo,4,1,6,453.49
+Monitor,Antigua and Barbuda,4,3,2,481.47
+Smartphone,Montenegro,5,2,4,388.72
+Mouse,Benin,3,8,5,58.15
+Laptop,Nicaragua,3,11,5,1516.4
+Tablet,Comoros,4,4,5,336.5
+Mouse,Norfolk Island,4,3,3,62.49
+Keyboard,Saudi Arabia,4,4,2,98.47
+Mouse,Jamaica,4,8,2,70.25
+Mouse,Indonesia,5,2,3,62.62
+Smartphone,Israel,4,10,2,397.91
+Laptop,Mexico,5,12,0,1361.42
+Printer,Korea,4,8,1,98.11
+Monitor,Holy See (Vatican City State),5,10,3,432.65
+Smartphone,Qatar,1,4,3,437.46
+Headphones,Bosnia and Herzegovina,2,6,3,97.45
+Headphones,Lebanon,1,12,3,107.24
+Smartphone,United States of America,2,7,5,365.93
+Monitor,Turks and Caicos Islands,4,3,5,376.5
+Headphones,Turkey,4,5,5,73.6
+Tablet,Slovenia,1,12,1,460.18
+Mouse,Benin,3,8,6,65.14
+Monitor,Namibia,5,2,5,382.53
+Printer,Mauritania,2,7,5,91.61
+Mouse,Namibia,4,8,3,66.51
+Headphones,Zimbabwe,2,8,5,87.72
+Keyboard,Fiji,4,7,0,101.72
+Mouse,Latvia,4,6,6,71.03
+Printer,Finland,1,8,6,93.73
+Keyboard,Uruguay,1,4,5,114.02
+Printer,Antarctica (the territory South of 60 deg S),1,4,4,94.27
+Mouse,Samoa,2,7,5,76.27
+Mouse,Burkina Faso,1,10,4,74.11
+Mouse,Turkey,3,5,4,57.51
+Laptop,Panama,5,5,4,1105.24
+Monitor,Panama,2,3,1,432.65
+Smartphone,Monaco,4,4,3,378.47
+Monitor,Namibia,1,12,4,585.17
+Keyboard,Fiji,4,10,1,105.99
+Mouse,Saint Lucia,5,10,5,62.05
+Mouse,Gambia,5,4,3,62.05
+Printer,Guinea-Bissau,5,6,0,96.1
+Monitor,Trinidad and Tobago,1,12,0,620.52
+Monitor,Guinea-Bissau,5,11,5,458.82
+Monitor,Suriname,4,11,0,486.34
+Printer,South Africa,3,6,3,103.23
+Headphones,Dominican Republic,4,12,0,114.15
+Monitor,Fiji,3,5,0,511.9
+Laptop,Serbia,5,4,6,1248.18
+Laptop,Montenegro,5,3,4,1356.53
+Headphones,Trinidad and Tobago,5,12,6,93.19
+Headphones,San Marino,5,5,0,81.41
+Tablet,Ukraine,1,5,0,408.42
+Laptop,Saint Vincent and the Grenadines,3,7,5,1244.3
+Tablet,Moldova,1,5,1,362.52
+Mouse,Latvia,2,2,0,75.19
+Monitor,Falkland Islands (Malvinas),2,9,0,488.29
+Printer,Latvia,3,5,6,100.23
+Smartphone,Antigua and Barbuda,2,5,2,411.83
+Mouse,Germany,5,3,2,54.19
+Smartphone,Guernsey,4,5,4,427.82
+Monitor,Japan,5,3,0,374.36
+Headphones,Djibouti,4,9,3,92.88
+Keyboard,Mayotte,5,11,0,115.43
+Monitor,Uganda,4,10,5,378.3
+Laptop,Dominican Republic,1,8,2,1500.26
+Tablet,Panama,4,4,3,363.24
+Mouse,Brunei Darussalam,5,9,2,68.95
+Smartphone,Bulgaria,4,10,5,346.95
+Monitor,Estonia,1,5,0,489.87
+Headphones,Honduras,3,10,0,92.09
+Keyboard,Qatar,5,2,0,101.69
+Monitor,Madagascar,2,4,4,455.79
+Printer,Netherlands Antilles,1,8,5,101.86
+Laptop,Ireland,1,8,5,1342.9
+Tablet,Samoa,5,3,5,364.88
+Headphones,Philippines,2,8,0,108.56
+Tablet,Thailand,5,2,2,393.84
+Monitor,Slovenia,2,12,4,536.01
+Laptop,Sweden,2,1,1,1447.65
+Keyboard,Cameroon,1,7,3,117.24
+Laptop,Guernsey,2,2,2,1461.4
+Printer,Brazil,4,1,6,90.94
+Smartphone,Vanuatu,4,3,4,364.03
+Monitor,Philippines,4,9,6,427.34
+Laptop,Thailand,1,9,3,1602.64
+Smartphone,Qatar,4,3,5,366.78
+Printer,Uganda,1,2,3,101.38
+Tablet,Timor-Leste,3,6,2,376.54
+Keyboard,Belarus,4,4,3,96.99
+Mouse,Iraq,1,4,5,74.59
+Headphones,Antarctica (the territory South of 60 deg S),4,10,2,82.44
+Printer,Germany,4,12,4,102.99
+Smartphone,Armenia,3,6,5,353.02
+Tablet,Slovenia,4,10,6,362.95
+Smartphone,Syrian Arab Republic,1,4,5,399.65
+Tablet,Syrian Arab Republic,5,10,4,395.54
+Keyboard,Suriname,1,12,1,106.55
+Laptop,Austria,3,1,3,1483.25
+Keyboard,Bulgaria,1,9,0,103.0
+Headphones,Honduras,1,1,2,99.62
+Keyboard,Serbia,1,6,0,111.13
+Laptop,Serbia,5,2,4,1212.63
+Monitor,Northern Mariana Islands,1,10,3,461.24
+Keyboard,Latvia,3,10,1,113.22
+Tablet,Norfolk Island,5,10,5,316.69
+Laptop,Belarus,1,2,6,1251.56
+Headphones,Falkland Islands (Malvinas),4,9,4,84.01
+Keyboard,Bulgaria,5,3,4,95.55
+Laptop,United Arab Emirates,2,9,5,1330.17
+Monitor,Guernsey,4,5,4,454.72
+Printer,Ecuador,5,9,0,92.53
+Keyboard,Antarctica (the territory South of 60 deg S),4,12,2,109.67
+Printer,North Macedonia,5,6,4,101.7
+Laptop,Aruba,1,9,5,1391.2
+Headphones,Saint Kitts and Nevis,2,6,5,98.46
+Printer,Estonia,4,12,5,107.71
+Mouse,Slovenia,5,6,1,63.49
+Keyboard,French Polynesia,1,8,1,96.38
+Laptop,Russian Federation,4,4,6,1508.19
+Mouse,South Africa,5,4,3,64.79
+Mouse,Guam,3,8,2,71.17
+Printer,Morocco,3,1,5,97.23
+Smartphone,Lao People's Democratic Republic,2,11,3,402.51
+Monitor,Haiti,3,6,5,426.08
+Tablet,Nicaragua,1,3,5,384.12
+Keyboard,Trinidad and Tobago,3,8,6,105.12
+Tablet,Nicaragua,2,3,6,393.7
+Tablet,Holy See (Vatican City State),1,11,6,453.02
+Printer,Timor-Leste,4,10,4,100.81
+Keyboard,Ukraine,3,3,6,82.89
+Smartphone,Benin,4,1,3,332.9
+Laptop,Niue,3,8,4,1465.5
+Monitor,Turks and Caicos Islands,4,4,3,389.52
+Smartphone,Ethiopia,5,2,2,385.24
+Mouse,Bermuda,4,3,0,58.76
+Laptop,Mauritania,4,1,5,1140.42
+Headphones,Rwanda,3,10,5,88.47
+Smartphone,Belarus,3,12,0,406.98
+Tablet,United Arab Emirates,1,1,5,368.53
+Tablet,Guyana,3,10,3,420.48
+Monitor,Christmas Island,4,6,2,386.26
+Keyboard,Uruguay,1,7,4,118.49
+Mouse,Svalbard & Jan Mayen Islands,3,5,6,69.4
+Tablet,Algeria,3,1,1,410.3
+Tablet,Guernsey,3,2,5,366.1
+Tablet,Angola,5,1,2,395.19
+Smartphone,Nepal,3,8,6,369.91
+Tablet,Western Sahara,5,11,1,382.48
+Mouse,Saint Vincent and the Grenadines,5,12,4,68.58
+Headphones,Honduras,3,8,1,98.64
+Headphones,Hungary,2,1,5,86.54
+Laptop,Bermuda,3,8,1,1399.91
+Mouse,Jersey,2,9,1,76.18
+Tablet,Ethiopia,4,10,6,388.64
+Keyboard,Andorra,2,2,1,106.2
+Printer,Saint Martin,2,3,5,105.91
+Monitor,Afghanistan,4,12,5,502.34
+Printer,United States of America,4,10,5,93.94
+Mouse,Montenegro,5,9,0,59.69
+Tablet,Mexico,3,10,4,350.33
+Printer,Macao,3,5,3,96.16
+Smartphone,Russian Federation,3,2,4,426.98
+Tablet,Tokelau,3,8,3,354.63
+Headphones,Syrian Arab Republic,4,4,2,98.43
+Laptop,Nauru,4,2,4,1424.42
+Smartphone,Tokelau,3,11,3,461.45
+Keyboard,Vanuatu,1,6,6,115.36
+Laptop,Croatia,3,5,2,1211.61
+Tablet,Ghana,4,4,6,326.22
+Monitor,Cyprus,2,8,6,465.9
+Mouse,New Zealand,1,2,3,69.61
+Headphones,Hong Kong,4,2,2,85.97
+Printer,Nigeria,1,4,5,121.83
+Laptop,Christmas Island,5,9,5,1199.62
+Tablet,Guinea-Bissau,3,3,6,328.94
+Mouse,Colombia,2,10,6,74.45
+Smartphone,Angola,5,11,2,453.69
+Laptop,Barbados,4,7,3,1204.13
+Mouse,Fiji,3,1,1,71.63
+Headphones,Tokelau,1,2,4,98.62
+Keyboard,Solomon Islands,2,4,0,110.06
+Printer,Lithuania,4,3,2,101.31
+Tablet,Yemen,1,5,5,397.54
+Headphones,Mozambique,1,12,4,89.87
+Laptop,Ireland,3,8,6,1418.47
+Monitor,United States Minor Outlying Islands,1,5,2,457.77
+Monitor,Dominican Republic,3,2,1,477.94
+Monitor,Bahrain,1,12,4,513.29
+Mouse,Lao People's Democratic Republic,4,10,2,61.72
+Printer,Western Sahara,3,9,0,95.03
+Smartphone,San Marino,4,3,0,382.36
+Monitor,Reunion,3,9,1,458.56
+Keyboard,Gambia,3,8,6,94.33
+Printer,Iraq,3,7,5,111.22
+Keyboard,Bahamas,5,5,5,98.76
+Mouse,Turkmenistan,3,6,6,66.67
+Tablet,Mexico,1,6,3,397.47
+Tablet,Kazakhstan,1,7,2,414.69
+Keyboard,Montenegro,3,7,4,103.77
+Printer,Liechtenstein,3,4,3,102.05
+Smartphone,British Indian Ocean Territory (Chagos Archipelago),5,8,0,378.78
+Monitor,Honduras,2,1,2,491.73
+Tablet,Madagascar,4,6,6,336.54
+Monitor,Nicaragua,4,1,0,439.63
+Monitor,Nicaragua,4,10,1,448.82
+Tablet,Timor-Leste,4,2,2,383.9
+Keyboard,Ethiopia,3,11,1,119.11
+Monitor,San Marino,2,3,1,407.07
+Tablet,Guam,3,6,6,362.16
+Tablet,Saint Martin,2,1,5,398.79
+Keyboard,Madagascar,5,7,2,98.34
+Smartphone,Slovenia,1,10,1,414.99
+Printer,Madagascar,5,8,6,93.98
+Tablet,Turks and Caicos Islands,3,6,0,356.1
+Printer,Turks and Caicos Islands,4,9,1,88.41
+Tablet,Palau,2,3,6,337.38
+Laptop,Uruguay,1,5,4,1402.59
+Headphones,Israel,3,7,1,95.0
+Monitor,Mauritania,1,1,2,461.55
+Tablet,Serbia,3,11,0,475.72
+Smartphone,Grenada,5,3,3,328.47
+Tablet,Liechtenstein,5,6,1,323.09
+Keyboard,Guinea-Bissau,5,11,0,117.3
+Monitor,Bermuda,2,1,5,447.49
+Laptop,Moldova,4,10,2,1256.23
+Monitor,British Indian Ocean Territory (Chagos Archipelago),4,1,5,390.48
+Mouse,French Polynesia,3,7,5,56.73
+Mouse,Benin,4,11,3,70.28
+Keyboard,Holy See (Vatican City State),5,5,2,101.87
+Keyboard,Slovenia,4,5,5,101.93
+Keyboard,Monaco,5,9,3,95.35
+Monitor,Zambia,4,10,4,432.66
+Smartphone,French Polynesia,1,3,3,392.44
+Headphones,Guernsey,2,1,5,99.37
+Keyboard,Yemen,2,1,1,112.6
+Printer,Antigua and Barbuda,3,4,3,101.05
+Smartphone,Turks and Caicos Islands,4,11,6,333.72
+Keyboard,Guernsey,1,12,5,123.3
+Printer,Namibia,5,1,4,98.99
+Laptop,China,1,9,3,1464.57
+Monitor,Faroe Islands,3,7,2,427.73
+Headphones,Uruguay,3,2,3,94.0
+Smartphone,Kiribati,4,6,0,337.14
+Smartphone,Mexico,2,3,4,386.16
+Keyboard,Turkmenistan,3,8,1,99.97
+Mouse,Togo,5,2,6,58.95
+Laptop,Bermuda,2,9,4,1367.67
+Tablet,Samoa,5,5,1,341.4
+Keyboard,Dominican Republic,5,1,0,98.89
+Monitor,Dominica,5,8,6,401.0
+Printer,Bermuda,5,4,1,92.2
+Smartphone,Bahrain,4,6,3,396.53
+Laptop,Andorra,5,8,2,1048.15
+Headphones,Mexico,1,11,4,109.32
+Tablet,Ecuador,5,2,2,340.57
+Headphones,Nepal,1,2,0,98.4
+Smartphone,Netherlands Antilles,2,5,3,438.98
+Headphones,Bahamas,4,4,1,94.33
+Printer,Thailand,1,2,5,102.24
+Printer,Pakistan,5,12,4,109.76
+Tablet,Philippines,4,5,4,377.36
+Monitor,Turks and Caicos Islands,5,4,6,355.06
+Headphones,Hungary,3,4,0,83.38
+Monitor,Bhutan,2,12,2,475.58
+Printer,Puerto Rico,3,4,3,97.85
+Monitor,Serbia,1,5,6,464.37
+Mouse,Turks and Caicos Islands,4,9,3,63.73
+Laptop,Bangladesh,3,5,0,1136.5
+Keyboard,Gambia,4,9,3,93.9
+Monitor,Romania,5,7,2,377.12
+Tablet,Malta,1,7,6,389.8
+Headphones,Comoros,2,3,5,88.5
+Mouse,Maldives,3,9,3,73.27
+Tablet,Guam,4,11,6,404.37
+Printer,Yemen,4,3,6,94.84
+Monitor,Korea,1,12,5,480.15
+Headphones,Rwanda,5,5,6,86.27
+Tablet,Latvia,4,5,2,343.51
+Laptop,Yemen,4,9,3,1412.2
+Monitor,Nicaragua,1,12,6,517.71
+Smartphone,Russian Federation,3,7,4,416.41
+Printer,Guyana,2,6,4,126.89
+Monitor,Antigua and Barbuda,2,12,3,568.42
+Monitor,Antigua and Barbuda,2,4,2,466.08
+Keyboard,Lebanon,3,4,1,88.47
+Mouse,Marshall Islands,4,3,1,61.28
+Smartphone,Latvia,4,10,1,392.08
+Keyboard,Togo,2,12,5,110.11
+Mouse,Tanzania,2,10,3,61.64
+Laptop,Saint Kitts and Nevis,3,8,4,1488.45
+Headphones,Singapore,1,3,6,94.84
+Monitor,Suriname,1,7,3,422.99
+Monitor,Christmas Island,3,7,4,403.87
+Tablet,Togo,4,11,6,385.78
+Keyboard,Svalbard & Jan Mayen Islands,4,2,4,102.06
+Headphones,Mexico,2,1,3,80.81
+Smartphone,Pakistan,5,4,1,365.66
+Smartphone,Christmas Island,1,2,5,381.4
+Headphones,Palestinian Territory,5,5,5,84.33
+Smartphone,Sao Tome and Principe,2,7,6,360.17
+Printer,Guernsey,1,3,5,112.25
+Tablet,Korea,5,10,6,323.35
+Laptop,Samoa,5,1,2,1224.33
+Mouse,Turks and Caicos Islands,3,5,3,63.92
+Headphones,Trinidad and Tobago,5,11,3,113.43
+Laptop,Brazil,1,9,6,1453.82
+Monitor,Croatia,4,9,2,415.8
+Mouse,Armenia,3,10,6,66.81
+Mouse,Spain,4,2,4,70.66
+Keyboard,Faroe Islands,1,10,4,109.77
+Mouse,Greece,5,8,4,64.32
+Laptop,Netherlands Antilles,3,7,4,1536.85
+Mouse,Japan,5,11,6,64.3
+Tablet,Guadeloupe,3,7,4,408.21
+Smartphone,South Africa,1,4,1,429.29
+Headphones,Guinea-Bissau,1,9,5,86.75
+Laptop,Qatar,4,7,4,1239.95
+Laptop,Saint Lucia,4,1,4,1298.57
+Headphones,Poland,1,1,3,103.08
+Keyboard,New Zealand,5,9,5,96.75
+Keyboard,Benin,2,4,5,89.44
+Headphones,Colombia,4,10,1,99.16
+Laptop,Serbia,5,5,2,1423.66
+Mouse,India,5,11,6,62.46
+Keyboard,Hong Kong,4,11,6,108.39
+Tablet,Saint Helena,3,3,3,377.34
+Printer,Korea,2,8,4,106.74
+Printer,Samoa,1,7,0,110.37
+Mouse,Bahamas,5,12,1,73.38
+Keyboard,Holy See (Vatican City State),1,9,1,108.04
+Keyboard,Malaysia,1,5,3,89.93
+Mouse,Turks and Caicos Islands,5,4,3,57.37
+Smartphone,Comoros,2,1,5,405.6
+Headphones,Colombia,4,7,5,86.03
+Keyboard,Zimbabwe,3,2,2,102.76
+Smartphone,Nicaragua,4,6,5,374.2
+Headphones,Ghana,4,3,0,88.9
+Printer,Yemen,5,1,1,98.25
+Monitor,Fiji,3,9,5,415.55
+Printer,Ecuador,3,5,0,110.87
+Keyboard,Brunei Darussalam,4,5,5,110.77
+Laptop,Samoa,3,7,4,1474.84
+Mouse,Yemen,3,6,6,71.01
+Headphones,Morocco,4,3,1,92.75
+Keyboard,Bulgaria,3,4,5,95.34
+Printer,Macao,4,5,1,89.68
+Keyboard,Slovenia,2,2,3,110.35
+Laptop,Christmas Island,5,1,6,1175.86
+Smartphone,Namibia,1,7,2,417.74
+Smartphone,Ireland,2,1,1,404.27
+Printer,Israel,3,5,2,111.95
+Printer,Latvia,4,1,0,104.94
+Mouse,Estonia,1,6,5,77.87
+Laptop,China,5,9,6,1298.41
+Mouse,Oman,2,2,2,65.51
+Headphones,Guinea-Bissau,5,2,4,85.64
+Keyboard,Guadeloupe,3,7,5,102.39
+Headphones,Trinidad and Tobago,2,6,0,101.81
+Smartphone,Tanzania,1,8,4,398.18
+Laptop,Qatar,1,2,5,1419.92
+Smartphone,Morocco,4,8,5,378.96
+Smartphone,Brazil,5,9,6,343.14
+Headphones,Qatar,5,3,3,85.88
+Monitor,Tanzania,5,1,2,380.5
+Laptop,Western Sahara,2,9,0,1403.06
+Tablet,Suriname,4,4,3,336.43
+Tablet,Philippines,5,11,5,406.21
+Keyboard,Turks and Caicos Islands,4,1,1,98.84
+Smartphone,Dominican Republic,5,8,4,392.38
+Headphones,Lao People's Democratic Republic,1,5,4,84.26
+Mouse,Afghanistan,3,4,5,69.86
+Headphones,Saint Helena,3,4,2,97.01
+Mouse,Italy,4,7,4,67.18
+Monitor,United Arab Emirates,2,12,6,514.32
+Smartphone,Turks and Caicos Islands,3,4,3,379.03
+Mouse,Liechtenstein,3,12,0,80.49
+Smartphone,Dominican Republic,1,8,5,445.69
+Tablet,Nepal,1,12,1,478.48
+Printer,Saint Kitts and Nevis,5,5,4,98.07
+Keyboard,Qatar,5,2,1,94.4
+Keyboard,Gibraltar,4,1,6,107.67
+Headphones,Montserrat,5,10,2,82.37
+Mouse,El Salvador,2,3,0,78.9
+Smartphone,Samoa,2,5,0,445.85
+Mouse,Macao,3,9,0,64.74
+Headphones,Qatar,4,10,0,90.37
+Headphones,Maldives,4,1,3,99.65
+Mouse,Nicaragua,3,1,3,72.22
+Mouse,Solomon Islands,5,11,0,74.76
+Printer,Bangladesh,3,11,6,108.34
+Mouse,Thailand,3,11,6,74.02
+Headphones,Namibia,3,10,2,98.02
+Mouse,Spain,3,12,2,79.09
+Tablet,Reunion,5,8,5,348.94
+Printer,Timor-Leste,2,1,2,103.08
+Mouse,Western Sahara,4,6,0,64.75
+Monitor,Belarus,2,12,5,466.44
+Mouse,Sao Tome and Principe,1,3,3,69.85
+Printer,Aruba,5,7,4,93.1
+Laptop,Guernsey,3,3,1,1470.0
+Smartphone,Mauritania,1,6,6,392.42
+Laptop,Iraq,5,3,0,1275.65
+Mouse,Turks and Caicos Islands,3,6,5,62.54
+Monitor,Ecuador,2,9,4,460.0
+Headphones,Antarctica (the territory South of 60 deg S),4,2,6,77.92
+Tablet,Cameroon,3,8,0,422.34
+Smartphone,Gabon,3,12,3,435.04
+Tablet,Greenland,3,7,0,411.5
+Printer,Venezuela,2,8,1,96.7
+Printer,Montenegro,3,1,6,102.78
+Laptop,Philippines,1,2,3,1575.47
+Tablet,Turks and Caicos Islands,2,4,2,360.02
+Tablet,Lithuania,3,10,5,321.04
+Mouse,Nigeria,2,8,5,69.91
+Mouse,Palau,4,1,2,67.02
+Mouse,Belarus,4,8,5,58.98
+Headphones,Puerto Rico,2,12,0,111.18
+Smartphone,Mexico,5,5,6,359.18
+Keyboard,Cook Islands,2,3,5,99.29
+Keyboard,Montserrat,5,10,0,91.29
+Mouse,Marshall Islands,5,8,0,63.55
+Tablet,Northern Mariana Islands,3,10,4,366.59
+Smartphone,Niue,2,12,4,492.78
+Keyboard,Yemen,2,11,6,126.6
+Mouse,Korea,5,8,3,65.52
+Tablet,Eritrea,5,3,4,363.06
+Monitor,Heard Island and McDonald Islands,2,5,3,450.57
+Keyboard,Iraq,1,12,3,146.8
+Headphones,Turkmenistan,4,1,5,92.42
+Printer,Saint Helena,4,4,0,101.16
+Printer,Australia,4,10,5,102.84
+Laptop,Argentina,3,7,2,1301.69
+Monitor,Greece,2,2,2,427.8
+Smartphone,Cyprus,5,6,5,350.58
+Keyboard,Turks and Caicos Islands,5,6,3,87.88
+Headphones,Benin,4,11,6,87.24
+Headphones,Solomon Islands,3,12,5,100.67
+Smartphone,Swaziland,4,3,3,348.45
+Headphones,Trinidad and Tobago,2,6,1,106.41
+Mouse,Germany,2,4,0,59.54
+Headphones,Dominican Republic,2,5,0,103.32
+Tablet,Spain,3,2,5,324.0
+Monitor,Argentina,5,4,4,375.52
+Smartphone,New Zealand,2,4,6,405.92
+Laptop,Senegal,3,8,1,1503.37
+Tablet,Myanmar,3,3,6,346.49
+Mouse,Monaco,4,12,4,82.82
+Mouse,Kuwait,4,6,5,70.71
+Smartphone,Belarus,4,10,6,324.11
+Printer,Korea,3,8,1,100.55
+Smartphone,Saint Barthelemy,4,11,3,379.93
+Mouse,El Salvador,2,11,0,83.22
+Headphones,Mexico,4,10,0,83.82
+Tablet,New Zealand,5,12,0,423.97
+Keyboard,Korea,1,7,3,114.77
+Smartphone,Kuwait,2,3,1,444.63
+Laptop,Samoa,4,2,3,1419.77
+Monitor,Switzerland,2,11,2,621.72
+Keyboard,Lebanon,3,8,6,96.86
+Laptop,Bahamas,4,1,1,1428.4
+Headphones,Suriname,4,5,3,80.11
+Printer,Singapore,1,12,5,109.63
+Headphones,Vietnam,5,7,3,80.77
+Smartphone,Venezuela,4,8,1,368.07
+Printer,Jersey,1,3,3,111.7
+Keyboard,Nepal,3,3,1,109.58
+Mouse,Croatia,2,2,3,63.87
+Laptop,Falkland Islands (Malvinas),5,12,1,1345.57
+Printer,Bahamas,3,11,0,121.13
+Mouse,Senegal,5,4,5,61.56
+Headphones,Sao Tome and Principe,1,7,6,89.17
+Mouse,Cameroon,3,3,2,72.13
+Tablet,Sudan,2,2,5,401.99
+Monitor,Cook Islands,1,7,5,476.12
+Monitor,Hong Kong,2,10,2,432.06
+Monitor,Angola,1,10,4,492.94
+Mouse,Chile,1,4,5,65.65
+Laptop,Montserrat,3,9,2,1378.35
+Mouse,Jersey,5,6,6,59.11
+Printer,Tokelau,1,2,4,110.72
+Smartphone,Suriname,1,12,3,453.05
+Mouse,Netherlands Antilles,5,12,3,76.82
+Mouse,Benin,4,2,1,59.43
+Tablet,Greece,3,11,2,391.17
+Smartphone,Belarus,5,11,3,442.32
+Keyboard,Christmas Island,4,4,1,85.67
+Smartphone,Belarus,3,7,4,357.76
+Headphones,Kuwait,1,11,0,111.37
+Printer,Anguilla,5,1,5,85.56
+Tablet,Western Sahara,1,4,1,377.48
+Tablet,Senegal,1,11,3,536.03
+Monitor,Samoa,2,9,3,538.45
+Monitor,Botswana,1,9,3,494.68
+Smartphone,Malta,3,11,3,482.63
+Smartphone,Singapore,4,5,1,363.04
+Tablet,Malawi,3,5,0,355.01
+Smartphone,Uzbekistan,5,5,4,379.08
+Laptop,Slovenia,1,11,2,1639.98
+Laptop,Saint Lucia,4,11,1,1448.19
+Laptop,Nauru,5,11,2,1627.67
+Mouse,Tajikistan,2,3,6,67.34
+Monitor,Tunisia,1,9,1,544.19
+Smartphone,Seychelles,5,1,1,360.56
+Laptop,Syrian Arab Republic,4,2,1,1397.92
+Printer,Spain,3,9,2,98.22
+Printer,Cambodia,1,7,3,103.12
+Monitor,Bangladesh,5,3,3,401.57
+Keyboard,Mayotte,5,7,1,92.04
+Headphones,Benin,5,3,4,78.44
+Mouse,Cameroon,1,3,5,71.35
+Keyboard,Svalbard & Jan Mayen Islands,1,8,3,116.26
+Monitor,Zimbabwe,1,4,2,475.01
+Headphones,Falkland Islands (Malvinas),4,8,3,85.98
+Monitor,Romania,1,6,3,460.66
+Headphones,Latvia,5,6,5,77.64
+Smartphone,Suriname,5,7,1,366.23
+Tablet,Iraq,4,9,5,398.48
+Tablet,Indonesia,2,5,0,385.43
+Keyboard,Tanzania,4,10,0,87.28
+Monitor,Timor-Leste,2,6,1,434.23
+Headphones,Qatar,2,2,5,92.46
+Tablet,Dominican Republic,4,2,4,362.88
+Mouse,Philippines,1,12,1,76.24
+Monitor,Timor-Leste,4,9,3,428.89
+Smartphone,Turkey,1,12,2,458.39
+Laptop,Ghana,2,3,4,1403.43
+Smartphone,Nepal,2,5,1,451.84
+Monitor,Turks and Caicos Islands,3,9,2,404.99
+Mouse,Senegal,4,12,1,77.88
+Smartphone,Mauritania,2,9,1,388.58
+Laptop,North Macedonia,2,1,0,1603.64
+Smartphone,Qatar,5,11,6,436.08
+Smartphone,France,1,12,0,492.55
+Tablet,British Indian Ocean Territory (Chagos Archipelago),1,10,5,378.69
+Laptop,Zambia,4,6,1,1481.63
+Mouse,Hungary,4,4,3,63.9
+Mouse,Tuvalu,2,6,3,68.3
+Printer,Spain,2,3,3,109.46
+Headphones,Germany,3,5,5,70.87
+Smartphone,New Zealand,3,1,5,358.45
+Mouse,Croatia,2,9,6,60.14
+Laptop,Algeria,4,5,3,1207.54
+Printer,Fiji,5,4,6,95.68
+Keyboard,Uruguay,4,7,3,100.49
+Laptop,Norfolk Island,3,9,2,1277.92
+Printer,Kuwait,5,7,4,100.81
+Headphones,Eritrea,2,6,0,99.81
+Laptop,Grenada,2,11,2,1554.2
+Mouse,Malaysia,3,10,4,71.31
+Headphones,Brazil,5,6,5,79.94
+Keyboard,French Polynesia,5,6,1,96.75
+Tablet,Greece,5,10,5,312.85
+Printer,Cuba,5,1,5,90.71
+Headphones,Germany,5,12,3,94.43
+Printer,Jamaica,1,6,4,104.27
+Tablet,Cocos (Keeling) Islands,3,5,1,369.07
+Tablet,Turks and Caicos Islands,5,9,6,305.9
+Keyboard,Malaysia,1,7,4,96.38
+Mouse,Puerto Rico,5,6,3,67.98
+Tablet,Singapore,4,8,3,372.46
+Printer,Vanuatu,3,1,1,116.39
+Keyboard,Benin,2,4,5,100.8
+Tablet,Cameroon,4,5,2,382.78
+Laptop,Brazil,5,4,3,1410.27
+Laptop,Russian Federation,2,10,5,1315.48
+Smartphone,Tanzania,4,6,4,324.66
+Smartphone,Bahrain,2,5,4,378.92
+Smartphone,Ireland,3,7,4,427.84
+Monitor,Tonga,2,1,3,469.43
+Smartphone,Egypt,1,6,4,457.4
+Printer,Tokelau,4,2,0,107.79
+Mouse,Switzerland,3,10,6,69.55
+Smartphone,Zimbabwe,4,6,1,389.81
+Tablet,Greece,4,9,2,314.53
+Laptop,Congo,3,1,3,1507.86
+Keyboard,Turks and Caicos Islands,2,9,1,96.72
+Smartphone,French Guiana,5,11,3,505.34
+Printer,Qatar,1,8,6,98.44
+Tablet,Bermuda,5,2,4,361.06
+Headphones,Bahrain,2,5,1,89.02
+Monitor,Ghana,3,6,0,417.85
+Printer,Colombia,2,2,6,109.91
+Laptop,Singapore,4,7,2,1406.83
+Printer,Cook Islands,2,9,5,108.06
+Headphones,Madagascar,2,3,0,94.45
+Smartphone,Serbia,3,6,2,361.89
+Printer,Turkey,3,3,4,97.19
+Mouse,Brunei Darussalam,3,8,4,76.26
+Laptop,Cyprus,3,11,6,1518.54
+Laptop,Greece,2,10,1,1303.11
+Smartphone,Bulgaria,1,9,0,394.82
+Headphones,Ireland,5,2,0,83.1
+Mouse,Australia,5,1,3,64.47
+Headphones,Monaco,4,6,0,96.14
+Mouse,Gambia,1,4,3,64.8
+Tablet,Turks and Caicos Islands,1,6,6,349.83
+Tablet,Suriname,2,5,4,368.9
+Mouse,Gambia,2,10,6,65.27
+Monitor,Nepal,3,6,2,514.62
+Mouse,Uruguay,5,12,1,73.9
+Keyboard,Namibia,3,5,2,89.35
+Mouse,Egypt,1,5,3,76.38
+Tablet,Falkland Islands (Malvinas),5,9,4,321.56
+Smartphone,Maldives,5,11,1,439.16
+Monitor,Egypt,5,7,0,478.76
+Printer,Bahamas,5,8,0,92.82
+Laptop,United States Minor Outlying Islands,2,2,3,1377.55
+Mouse,Ukraine,1,11,6,76.37
+Keyboard,Benin,2,2,6,95.12
+Keyboard,Colombia,1,9,5,113.01
+Monitor,Kazakhstan,3,5,3,431.83
+Smartphone,Tanzania,2,4,5,372.73
+Printer,Philippines,3,9,4,105.44
+Headphones,Qatar,4,5,6,90.09
+Mouse,Latvia,4,8,1,69.11
+Tablet,Mongolia,1,1,5,349.15
+Mouse,Guam,2,2,3,73.72
+Tablet,Vanuatu,2,3,1,396.32
+Laptop,Cuba,2,8,0,1457.96
+Headphones,Puerto Rico,3,3,5,90.55
+Printer,Timor-Leste,5,6,3,88.47
+Headphones,Senegal,3,10,1,107.5
+Printer,Qatar,2,7,6,105.97
+Keyboard,Portugal,2,12,6,121.96
+Smartphone,Congo,3,11,4,494.83
+Headphones,Germany,2,3,0,86.1
+Headphones,Greece,3,7,2,81.83
+Printer,Niger,2,6,2,101.16
+Laptop,Suriname,2,5,6,1309.3
+Monitor,Romania,4,1,5,433.86
+Keyboard,Turkey,4,7,6,84.97
+Mouse,Colombia,5,3,2,72.92
+Keyboard,Estonia,5,7,1,95.47
+Smartphone,Tanzania,4,8,6,312.67
+Monitor,Andorra,3,7,4,433.45
+Monitor,Timor-Leste,2,10,4,456.79
+Headphones,Samoa,1,1,1,107.1
+Keyboard,India,2,2,2,88.87
+Printer,Madagascar,3,8,4,110.13
+Laptop,Lebanon,5,1,3,1257.92
+Headphones,Colombia,3,10,1,99.28
+Printer,Latvia,3,8,2,101.9
+Tablet,Philippines,5,10,2,373.23
+Monitor,Tajikistan,5,4,1,438.87
+Keyboard,United States of America,1,11,4,128.3
+Keyboard,Zimbabwe,3,1,1,105.47
+Monitor,Guernsey,4,5,2,467.59
+Smartphone,Guernsey,4,2,6,363.96
+Smartphone,Martinique,4,8,4,395.12
+Headphones,Croatia,3,7,3,87.06
+Printer,Morocco,2,8,4,101.53
+Keyboard,Eritrea,2,7,4,111.31
+Laptop,Belarus,1,10,4,1294.85
+Tablet,Mexico,4,2,6,332.9
+Mouse,Slovenia,4,6,2,59.67
+Laptop,Guam,5,7,5,1340.17
+Keyboard,Moldova,1,11,1,121.05
+Laptop,Dominican Republic,1,1,3,1449.36
+Headphones,Slovenia,2,4,1,94.79
+Mouse,Nepal,5,5,5,61.26
+Tablet,Suriname,1,5,2,383.89
+Keyboard,Samoa,4,1,0,100.23
+Keyboard,Faroe Islands,4,5,6,87.5
+Headphones,Cyprus,2,7,2,103.9
+Headphones,Jersey,1,4,6,93.73
+Laptop,Romania,4,2,4,1252.51
+Laptop,Uzbekistan,5,8,5,1410.79
+Laptop,Cuba,1,3,6,1402.29
+Mouse,Anguilla,4,6,0,61.77
+Tablet,Belarus,2,6,6,358.68
+Laptop,Qatar,3,8,6,1273.2
+Tablet,Kenya,4,7,3,335.58
+Smartphone,Tuvalu,3,1,2,418.34
+Headphones,Bosnia and Herzegovina,3,9,4,96.2
+Headphones,Suriname,3,8,2,85.48
+Printer,New Zealand,2,12,0,110.26
+Printer,Cameroon,3,6,5,103.78
+Smartphone,Kiribati,5,8,3,359.14
+Tablet,Guadeloupe,1,11,2,489.08
+Monitor,Maldives,2,12,0,559.9
+Monitor,Bahamas,4,4,4,492.78
+Monitor,Turkey,3,7,2,416.98
+Mouse,Philippines,1,4,0,81.14
+Tablet,Niger,2,6,0,414.59
+Printer,Fiji,5,12,3,113.72
+Keyboard,New Zealand,2,4,0,108.09
+Mouse,Burundi,4,2,2,68.17
+Mouse,Congo,2,7,6,75.14
+Laptop,Jersey,2,6,5,1490.09
+Printer,Mexico,2,8,3,105.99
+Keyboard,Yemen,5,6,2,109.26
+Tablet,Suriname,4,2,6,330.19
+Mouse,Sao Tome and Principe,4,7,2,64.08
+Headphones,North Macedonia,3,9,3,100.62
+Smartphone,Hong Kong,4,12,4,430.79
+Mouse,Indonesia,2,12,4,75.25
+Laptop,San Marino,1,12,5,1457.59
+Printer,Turkey,2,8,1,93.1
+Printer,Nepal,3,1,5,102.54
+Headphones,Bermuda,5,10,5,92.79
+Mouse,Palestinian Territory,2,10,2,78.04
+Smartphone,Spain,4,12,5,412.47
+Smartphone,Sudan,4,5,1,416.87
+Laptop,Bahamas,5,4,0,1319.96
+Smartphone,Uganda,5,7,5,340.93
+Headphones,Romania,4,8,6,81.03
+Laptop,French Guiana,2,12,1,1733.2
+Printer,Cook Islands,3,3,0,101.19
+Smartphone,Timor-Leste,1,4,2,431.4
+Monitor,Philippines,5,10,5,399.81
+Smartphone,Gibraltar,1,4,4,482.14
+Mouse,Ethiopia,1,6,0,72.49
+Headphones,Marshall Islands,2,4,3,98.07
+Headphones,Antigua and Barbuda,3,12,6,113.78
+Mouse,Netherlands Antilles,1,8,2,81.23
+Printer,Lao People's Democratic Republic,4,4,2,84.65
+Tablet,Cameroon,4,9,2,425.36
+Mouse,Yemen,5,8,5,64.95
+Tablet,Maldives,5,12,0,457.6
+Keyboard,Korea,5,2,5,97.23
+Headphones,Guernsey,3,4,5,88.54
+Tablet,Timor-Leste,2,4,1,409.9
+Monitor,Holy See (Vatican City State),5,8,4,442.13
+Headphones,Turks and Caicos Islands,2,11,2,94.41
+Monitor,Northern Mariana Islands,3,10,1,429.58
+Tablet,Honduras,5,8,2,360.15
+Keyboard,Namibia,1,6,5,101.99
+Mouse,Colombia,5,8,2,64.62
+Mouse,Spain,1,11,1,79.34
+Laptop,Iraq,2,7,4,1513.88
+Tablet,Nepal,3,4,0,394.13
+Monitor,Sri Lanka,2,10,3,488.22
+Keyboard,Croatia,4,5,1,101.28
+Headphones,Romania,5,9,2,88.92
+Monitor,Bangladesh,1,10,1,468.29
+Laptop,Philippines,1,4,1,1473.83
+Headphones,South Africa,5,9,2,92.36
+Headphones,Northern Mariana Islands,3,4,0,80.57
+Headphones,Reunion,2,7,3,94.09
+Tablet,Turkmenistan,2,3,3,413.36
+Smartphone,Mongolia,4,8,2,404.32
+Tablet,Slovenia,5,10,2,361.36
+Keyboard,Guam,4,11,6,110.5
+Keyboard,Netherlands,5,4,0,93.73
+Monitor,Thailand,4,12,1,510.85
+Keyboard,Saint Martin,5,3,1,96.33
+Tablet,British Indian Ocean Territory (Chagos Archipelago),5,12,1,425.43
+Mouse,Barbados,1,12,6,74.78
+Headphones,Tanzania,3,8,2,82.24
+Printer,Falkland Islands (Malvinas),5,10,3,96.47
+Smartphone,Niger,3,7,2,360.52
+Headphones,Senegal,1,5,6,105.39
+Keyboard,Ireland,4,7,4,113.46
+Monitor,Zimbabwe,1,10,5,424.22
+Keyboard,Hungary,5,9,5,85.98
+Headphones,Bahamas,3,9,2,91.96
+Smartphone,Mozambique,2,4,0,399.08
+Smartphone,Estonia,2,12,1,483.51
+Headphones,Algeria,4,5,1,89.94
+Mouse,Spain,1,6,3,67.74
+Tablet,Qatar,1,3,0,388.07
+Laptop,Turks and Caicos Islands,2,6,1,1297.75
+Smartphone,Ecuador,5,12,1,451.17
+Printer,Korea,4,3,6,83.64
+Laptop,Sudan,4,4,2,1388.11
+Smartphone,Bermuda,5,1,3,349.35
+Smartphone,Antigua and Barbuda,3,10,3,427.01
+Smartphone,Saint Kitts and Nevis,3,9,1,424.33
+Mouse,Tuvalu,1,11,1,81.45
+Mouse,Antarctica (the territory South of 60 deg S),5,5,5,58.55
+Tablet,Vanuatu,3,12,6,424.47
+Keyboard,Canada,1,6,5,98.1
+Tablet,Algeria,1,6,4,422.7
+Smartphone,Greece,3,2,3,369.37
+Keyboard,Congo,2,11,5,115.22
+Tablet,French Polynesia,2,9,5,362.95
+Monitor,Maldives,2,6,6,498.12
+Laptop,Turkey,5,9,0,1210.7
+Smartphone,Saint Vincent and the Grenadines,3,2,0,374.15
+Printer,Montserrat,3,11,0,107.13
+Headphones,Belarus,1,10,3,90.79
+Printer,Macao,4,11,3,111.48
+Monitor,Maldives,5,8,6,443.85
+Mouse,Nicaragua,2,2,3,76.44
+Headphones,Philippines,2,9,2,97.88
+Keyboard,Australia,2,6,3,104.17
+Keyboard,Slovenia,4,9,5,90.22
+Smartphone,Eritrea,2,6,5,387.74
+Smartphone,Svalbard & Jan Mayen Islands,3,12,5,471.28
+Monitor,Cape Verde,1,11,1,503.09
+Laptop,Turkmenistan,5,8,3,1225.05
+Headphones,Suriname,1,7,4,85.85
+Printer,Tanzania,2,1,0,93.02
+Monitor,Slovenia,2,6,6,453.74
+Smartphone,Martinique,4,1,0,414.23
+Tablet,Poland,5,6,5,322.13
+Tablet,Cyprus,2,8,6,370.9
+Printer,Solomon Islands,3,4,6,92.92
+Printer,San Marino,2,7,5,97.95
+Headphones,Angola,5,4,6,87.47
+Printer,Korea,4,11,1,113.56
+Smartphone,Israel,5,4,2,379.21
+Monitor,Northern Mariana Islands,3,2,4,395.72
+Mouse,San Marino,3,3,0,62.31
+Smartphone,San Marino,5,4,1,348.44
+Mouse,Samoa,3,5,4,81.87
+Printer,Eritrea,5,1,5,98.55
+Headphones,Bahamas,1,2,2,103.57
+Monitor,Tonga,2,3,6,453.59
+Smartphone,Chile,2,12,2,455.64
+Keyboard,Syrian Arab Republic,1,8,0,110.3
+Tablet,Niue,4,6,2,392.2
+Laptop,Samoa,2,3,2,1440.75
+Laptop,Vanuatu,5,4,6,1286.03
+Tablet,Germany,3,4,1,358.75
+Laptop,Aruba,3,2,6,1287.85
+Printer,Oman,5,9,2,95.64
+Mouse,San Marino,5,4,2,59.91
+Tablet,Nigeria,5,3,2,379.55
+Keyboard,Qatar,4,1,2,96.05
+Smartphone,Niue,2,7,4,426.36
+Mouse,Romania,2,4,1,69.57
+Tablet,New Zealand,4,5,5,349.56
+Smartphone,Uruguay,1,2,2,432.19
+Tablet,Mauritania,5,6,1,343.47
+Mouse,Honduras,5,8,5,62.53
+Laptop,Brunei Darussalam,5,1,0,1225.75
+Mouse,Sao Tome and Principe,3,1,2,67.06
+Smartphone,Syrian Arab Republic,4,5,5,408.16
+Smartphone,Uganda,3,2,6,355.02
+Mouse,Hong Kong,3,7,4,70.1
+Smartphone,Mexico,5,7,3,376.72
+Headphones,Zimbabwe,3,10,1,90.67
+Monitor,Rwanda,3,8,0,477.88
+Keyboard,San Marino,5,8,5,84.18
+Printer,Bahamas,2,4,6,112.32
+Printer,Colombia,3,10,1,116.95
+Tablet,Madagascar,1,9,5,413.55
+Printer,Qatar,2,8,4,110.83
+Laptop,Mexico,2,7,3,1373.0
+Laptop,Thailand,1,12,2,1722.33
+Smartphone,Vanuatu,1,9,0,431.85
+Keyboard,Tanzania,1,6,6,87.63
+Monitor,Germany,5,2,3,357.16
+Tablet,United States of America,4,10,0,363.34
+Monitor,Nauru,2,11,4,550.88
+Headphones,Saint Martin,5,6,0,93.78
+Laptop,Bulgaria,2,6,2,1390.19
+Mouse,Macao,3,8,2,64.43
+Laptop,Singapore,1,9,4,1368.31
+Monitor,Cyprus,5,6,6,438.78
+Headphones,Greece,4,3,4,80.14
+Laptop,South Africa,3,3,1,1393.71
+Monitor,Turks and Caicos Islands,3,10,3,430.7
+Monitor,Syrian Arab Republic,5,8,5,439.54
+Mouse,Sao Tome and Principe,5,11,1,64.56
+Headphones,Bhutan,3,5,0,88.56
+Laptop,Colombia,4,8,0,1399.65
+Smartphone,France,4,8,2,336.83
+Headphones,Belarus,3,10,5,71.69
+Keyboard,British Indian Ocean Territory (Chagos Archipelago),5,11,4,100.38
+Monitor,Myanmar,1,6,1,458.82
+Keyboard,Japan,1,12,1,114.23
+Headphones,Philippines,5,6,2,89.37
+Headphones,Yemen,4,4,6,90.41
+Monitor,Panama,2,6,4,417.33
+Headphones,Romania,5,2,3,79.35
+Smartphone,Latvia,4,9,4,425.46
+Laptop,Estonia,4,7,0,1331.52
+Monitor,Austria,4,2,1,462.25
+Monitor,Sri Lanka,4,1,6,451.71
+Mouse,Micronesia,4,10,1,76.36
+Keyboard,Croatia,4,10,1,98.92
+Smartphone,Singapore,5,4,4,343.31
+Laptop,Sudan,1,8,3,1535.21
+Keyboard,Pakistan,5,10,6,92.22
+Monitor,Guam,2,7,2,468.99
+Tablet,Cook Islands,4,5,3,426.08
+Mouse,Tanzania,3,5,1,59.97
+Tablet,Norfolk Island,5,8,6,332.17
+Smartphone,Qatar,3,7,1,407.62
+Tablet,Cape Verde,2,12,2,397.19
+Laptop,French Polynesia,2,5,4,1289.58
+Keyboard,Samoa,4,4,2,105.47
+Laptop,South Africa,4,10,0,1345.7
+Monitor,Western Sahara,4,7,3,423.92
+Printer,New Zealand,3,10,3,96.51
+Monitor,Cameroon,3,5,2,501.99
+Smartphone,Andorra,3,10,4,407.46
+Tablet,Mexico,3,7,0,324.26
+Printer,Pakistan,4,3,6,103.3
+Tablet,Mayotte,2,8,1,397.03
+Keyboard,Brazil,4,1,4,97.57
+Tablet,Gambia,3,11,1,413.86
+Keyboard,Philippines,3,7,3,104.48
+Printer,Kenya,3,6,6,81.74
+Printer,Suriname,4,7,3,96.62
+Headphones,Philippines,3,6,5,99.46
+Smartphone,Antigua and Barbuda,2,7,3,436.46
+Printer,South Africa,5,10,3,97.09
+Mouse,Madagascar,5,2,5,66.15
+Tablet,Northern Mariana Islands,1,12,3,426.13
+Mouse,Nauru,3,1,1,70.89
+Tablet,India,2,1,1,390.08
+Tablet,Namibia,1,10,0,415.47
+Printer,Belarus,4,9,5,87.58
+Monitor,Yemen,5,5,2,390.45
+Tablet,Seychelles,5,6,2,362.69
+Mouse,Samoa,5,8,0,64.92
+Headphones,Honduras,1,1,2,96.45
+Keyboard,Andorra,4,10,1,93.1
+Tablet,Hong Kong,3,11,6,429.58
+Laptop,Saudi Arabia,4,11,5,1569.87
+Mouse,Eritrea,3,8,5,62.92
+Laptop,Ireland,5,12,4,1468.69
+Mouse,Lao People's Democratic Republic,2,2,1,65.64
+Mouse,Montserrat,4,2,2,62.93
+Monitor,Afghanistan,3,7,2,471.69
+Monitor,Ethiopia,4,5,6,427.53
+Smartphone,Bangladesh,4,7,5,349.84
+Monitor,Timor-Leste,5,2,5,387.93
+Laptop,Comoros,2,8,1,1434.32
+Monitor,Namibia,2,4,0,446.76
+Tablet,Syrian Arab Republic,1,7,2,400.39
+Keyboard,Israel,4,11,1,113.1
+Laptop,Mayotte,3,4,3,1543.04
+Tablet,Bosnia and Herzegovina,1,11,5,448.33
+Tablet,Saudi Arabia,2,5,1,425.31
+Mouse,Kazakhstan,1,12,6,82.43
+Printer,Tokelau,2,4,3,110.45
+Headphones,Kazakhstan,4,1,1,87.33
+Printer,Philippines,4,12,0,115.52
+Monitor,Nicaragua,3,12,0,551.94
+Smartphone,South Africa,3,5,4,422.83
+Monitor,Latvia,2,2,1,473.59
+Smartphone,Israel,2,4,6,406.01
+Keyboard,Vanuatu,1,5,6,113.3
+Headphones,Haiti,1,7,1,100.23
+Printer,Guernsey,5,1,2,104.43
+Printer,Tokelau,1,9,2,115.13
+Keyboard,Northern Mariana Islands,1,10,3,108.63
+Smartphone,Christmas Island,2,4,2,389.72
+Keyboard,Poland,5,10,3,92.57
+Headphones,Slovenia,1,10,5,86.64
+Keyboard,Palestinian Territory,2,3,6,105.46
+Monitor,Montenegro,5,9,1,453.88
+Headphones,Heard Island and McDonald Islands,5,5,1,83.07
+Monitor,Antigua and Barbuda,5,4,1,460.07
+Smartphone,French Guiana,5,5,3,398.35
+Keyboard,Svalbard & Jan Mayen Islands,4,5,3,109.18
+Mouse,Trinidad and Tobago,2,7,0,80.7
+Headphones,Trinidad and Tobago,3,8,1,95.93
+Mouse,Brazil,2,6,2,68.78
+Monitor,Liechtenstein,3,2,2,425.72
+Keyboard,Macao,1,5,4,111.05
+Tablet,Burundi,2,11,5,461.13
+Smartphone,Romania,4,10,3,373.2
+Mouse,Cuba,4,2,4,68.58
+Monitor,Northern Mariana Islands,1,12,4,490.1
+Headphones,North Macedonia,4,8,3,101.24
+Laptop,Antigua and Barbuda,3,2,4,1274.93
+Keyboard,Hungary,1,1,2,96.81
+Laptop,San Marino,1,12,2,1578.57
+Smartphone,Vanuatu,1,9,1,446.97
+Mouse,Ireland,2,6,6,71.62
+Tablet,India,5,5,2,349.77
+Mouse,Ecuador,1,12,1,84.97
+Mouse,Antigua and Barbuda,1,1,0,71.72
+Tablet,Saint Martin,5,8,0,367.27
+Printer,Grenada,3,5,2,96.53
+Keyboard,Cyprus,3,6,2,101.66
+Headphones,Israel,5,10,5,88.05
+Mouse,Singapore,5,7,0,65.61
+Mouse,Spain,1,5,5,65.15
+Monitor,Kazakhstan,5,2,6,398.74
+Monitor,Estonia,2,6,1,482.68
+Keyboard,Suriname,1,7,2,103.02
+Tablet,Senegal,1,6,0,386.17
+Keyboard,Trinidad and Tobago,2,4,0,117.89
+Headphones,Myanmar,3,2,2,94.18
+Mouse,Lebanon,5,7,1,64.45
+Printer,Pakistan,2,7,5,101.85
+Smartphone,Mexico,5,10,5,330.69
+Smartphone,Tuvalu,1,3,6,410.9
+Mouse,Swaziland,4,6,5,58.94
+Laptop,Antarctica (the territory South of 60 deg S),4,5,0,1240.07
+Laptop,Suriname,3,7,0,1235.5
+Headphones,Gambia,2,5,5,89.88
+Mouse,Japan,4,12,4,71.96
+Mouse,Tanzania,3,7,1,57.98
+Tablet,Nepal,3,9,2,421.23
+Mouse,New Zealand,3,1,3,67.14
+Mouse,South Africa,2,6,5,67.25
+Mouse,Eritrea,5,8,4,59.57
+Headphones,Romania,2,2,0,99.63
+Smartphone,Tanzania,1,9,5,377.19
+Mouse,Bahamas,3,12,6,76.28
+Laptop,Bulgaria,3,12,6,1506.72
+Printer,Portugal,5,9,1,103.51
+Keyboard,Bangladesh,2,6,6,95.35
+Smartphone,Turkey,1,1,4,381.7
+Tablet,Macao,3,11,0,405.09
+Smartphone,Venezuela,3,1,1,378.67
+Headphones,Dominica,2,6,1,92.45
+Monitor,Hong Kong,5,9,2,383.17
+Laptop,Namibia,4,12,5,1428.94
+Laptop,Egypt,3,1,4,1474.8
+Monitor,Northern Mariana Islands,1,8,4,462.53
+Laptop,Bulgaria,1,10,1,1373.29
+Smartphone,Singapore,1,4,6,407.18
+Mouse,Austria,2,1,2,77.41
+Keyboard,Ecuador,4,4,3,98.78
+Smartphone,Botswana,2,9,1,442.43
+Laptop,Macao,1,6,0,1569.11
+Monitor,Syrian Arab Republic,3,6,2,442.31
+Keyboard,Guadeloupe,3,6,0,107.73
+Headphones,Saint Kitts and Nevis,5,9,6,88.74
+Mouse,Spain,1,5,3,71.0
+Monitor,Netherlands Antilles,2,12,5,550.36
+Smartphone,Croatia,4,10,1,396.33
+Headphones,Vanuatu,4,4,4,96.78
+Keyboard,Uganda,4,1,3,91.78
+Headphones,Jersey,2,11,5,100.2
+Tablet,Russian Federation,3,9,4,395.93
+Tablet,Turks and Caicos Islands,4,9,3,381.33
+Tablet,Bulgaria,3,7,0,369.79
+Smartphone,Ecuador,2,1,5,375.45
+Keyboard,Senegal,4,6,2,117.35
+Printer,Georgia,3,2,2,98.59
+Laptop,Korea,5,1,2,1294.85
+Headphones,San Marino,5,12,1,94.45
+Printer,Gambia,2,10,5,107.1
+Printer,Malaysia,3,8,1,94.79
+Tablet,Croatia,2,4,3,388.15
+Mouse,Croatia,1,1,6,72.84
+Headphones,Ethiopia,2,6,6,88.5
+Printer,Brazil,5,10,0,94.22
+Headphones,Bahrain,4,3,0,85.34
+Laptop,Trinidad and Tobago,5,2,3,1377.01
+Laptop,Turkmenistan,5,3,1,1242.35
+Printer,Timor-Leste,1,10,2,113.5
+Laptop,Haiti,5,12,2,1401.68
+Laptop,Samoa,2,1,2,1460.95
+Monitor,Thailand,4,2,5,435.72
+Monitor,San Marino,5,7,3,419.64
+Printer,Mayotte,1,2,3,109.3
+Smartphone,Martinique,2,5,6,430.4
+Tablet,Reunion,4,10,5,306.06
+Printer,Israel,1,3,1,114.93
+Headphones,Mauritania,4,9,1,92.22
+Keyboard,South Africa,2,6,6,99.29
+Printer,Turks and Caicos Islands,3,10,2,90.8
+Mouse,Guyana,5,10,4,65.94
+Laptop,Yemen,2,4,3,1465.44
+Tablet,Brazil,2,1,0,413.03
+Mouse,Uruguay,3,2,1,71.26
+Printer,Armenia,3,11,2,115.43
+Headphones,Vanuatu,1,2,4,104.27
+Monitor,Sri Lanka,1,6,3,467.51
+Laptop,Brazil,5,12,3,1551.75
+Headphones,Bangladesh,5,9,5,75.31
+Laptop,Gambia,2,3,0,1334.23
+Headphones,Tokelau,1,5,3,98.39
+Tablet,Albania,1,8,6,381.67
+Monitor,Mexico,3,3,4,428.73
+Tablet,Guyana,3,9,6,376.23
+Tablet,Sweden,4,4,4,347.92
+Monitor,Lebanon,3,8,0,400.32
+Mouse,Colombia,1,9,0,78.86
+Printer,Argentina,2,1,4,86.12
+Monitor,Namibia,3,2,2,414.17
+Laptop,Tanzania,1,5,2,1297.79
+Smartphone,Armenia,4,4,2,381.01
+Mouse,Kiribati,5,9,3,57.33
+Keyboard,France,2,9,6,93.87
+Printer,Turks and Caicos Islands,4,7,2,86.69
+Headphones,Saint Barthelemy,3,5,2,84.18
+Smartphone,Serbia,2,9,2,417.04
+Mouse,Kuwait,1,6,2,75.02
+Laptop,Indonesia,2,2,1,1417.64
+Monitor,Namibia,1,11,0,527.71
+Laptop,Eritrea,1,12,1,1731.6
+Keyboard,Nicaragua,4,11,6,109.65
+Tablet,Cyprus,2,6,0,386.59
+Keyboard,Cyprus,4,8,0,112.82
+Printer,Turkmenistan,2,12,5,112.51
+Keyboard,Trinidad and Tobago,4,8,1,108.47
+Monitor,Germany,5,1,5,339.4
+Keyboard,Lesotho,5,11,3,104.46
+Keyboard,Bahrain,1,8,6,97.11
+Laptop,Spain,3,12,3,1603.05
+Mouse,Colombia,2,5,0,75.56
+Monitor,Anguilla,3,11,3,497.66
+Headphones,Western Sahara,3,10,2,85.67
+Monitor,Northern Mariana Islands,2,4,0,419.86
+Laptop,Saint Martin,2,3,3,1500.6
+Laptop,British Indian Ocean Territory (Chagos Archipelago),4,1,5,1266.51
+Printer,Syrian Arab Republic,5,8,5,96.03
+Keyboard,Trinidad and Tobago,2,5,0,114.68
+Tablet,Turks and Caicos Islands,2,9,6,332.15
+Printer,Albania,4,9,4,95.41
+Laptop,Bulgaria,5,9,6,1114.0
+Printer,Nicaragua,1,7,2,118.95
+Laptop,Bulgaria,5,2,5,1245.02
+Headphones,Palau,3,4,1,88.83
+Printer,Tunisia,1,8,4,123.02
+Tablet,Falkland Islands (Malvinas),3,2,6,384.86
+Smartphone,Mongolia,2,7,1,449.18
+Keyboard,Portugal,3,8,4,115.11
+Headphones,Monaco,2,10,6,100.22
+Keyboard,Bulgaria,5,12,1,104.86
+Laptop,Palestinian Territory,1,1,4,1539.76
+Smartphone,Iraq,4,1,0,389.86
+Printer,Algeria,5,5,6,93.71
+Keyboard,Bulgaria,2,3,0,101.28
+Printer,Gambia,5,4,2,88.18
+Printer,Lebanon,1,2,4,94.35
+Printer,Eritrea,4,12,5,108.45
+Headphones,Netherlands Antilles,2,1,2,102.6
+Tablet,Angola,3,11,4,430.47
+Printer,Korea,1,8,6,104.31
+Tablet,Mauritania,3,10,1,371.36
+Tablet,Afghanistan,5,12,1,452.98
+Smartphone,Pakistan,3,8,6,422.84
+Mouse,Mauritania,5,9,3,58.46
+Printer,Estonia,4,2,6,101.2
+Headphones,Cocos (Keeling) Islands,5,10,2,69.5
+Keyboard,Korea,5,2,2,100.19
+Tablet,Panama,1,8,5,357.58
+Printer,Antarctica (the territory South of 60 deg S),3,11,3,102.76
+Printer,New Zealand,2,7,0,98.06
+Mouse,Djibouti,3,12,0,81.48
+Laptop,Saint Vincent and the Grenadines,1,11,2,1606.24
+Laptop,Palestinian Territory,2,8,6,1443.68
+Printer,Falkland Islands (Malvinas),5,3,5,86.85
+Headphones,Cape Verde,3,6,6,88.16
+Monitor,Morocco,4,11,3,485.92
+Laptop,Guernsey,5,8,6,1126.08
+Tablet,India,3,11,5,419.97
+Keyboard,Uganda,1,3,0,102.07
+Laptop,Central African Republic,2,5,6,1176.11
+Mouse,Macao,4,11,5,71.81
+Headphones,Vanuatu,2,9,5,94.71
+Keyboard,Bosnia and Herzegovina,4,4,3,101.52
+Tablet,Kiribati,2,2,0,402.27
+Printer,Estonia,4,1,3,103.37
+Tablet,United Arab Emirates,4,9,1,376.57
+Mouse,Afghanistan,5,5,4,60.84
+Mouse,Korea,5,4,6,61.59
+Mouse,Guam,5,1,5,60.01
+Printer,Mexico,2,12,3,113.19
+Keyboard,Mexico,1,3,2,98.62
+Printer,Burkina Faso,3,5,4,104.06
+Tablet,Gambia,5,6,1,367.06
+Smartphone,Serbia,5,11,0,442.46
+Smartphone,Algeria,5,7,3,361.26
+Laptop,Bulgaria,3,2,6,1255.76
+Printer,Vanuatu,5,6,1,102.59
+Mouse,Bahrain,3,2,0,70.61
+Laptop,Iraq,5,9,4,1345.47
+Monitor,Georgia,1,3,6,410.18
+Monitor,Uruguay,5,8,1,424.99
+Printer,China,1,11,1,134.53
+Tablet,Guadeloupe,5,9,6,359.31
+Monitor,Serbia,1,1,6,458.94
+Tablet,Dominica,4,1,2,329.8
+Tablet,Brazil,3,7,2,394.82
+Laptop,Congo,3,3,4,1399.66
+Tablet,Namibia,5,5,6,340.9
+Mouse,Antarctica (the territory South of 60 deg S),4,11,2,71.71
+Printer,Sweden,2,2,2,101.65
+Monitor,Iraq,1,8,0,554.84
+Printer,Iraq,4,11,1,115.65
+Mouse,Poland,4,8,1,63.5
+Tablet,Nicaragua,5,3,3,366.7
+Keyboard,Tuvalu,5,8,0,98.35
+Laptop,British Indian Ocean Territory (Chagos Archipelago),1,11,5,1659.92
+Monitor,Marshall Islands,3,7,4,413.54
+Smartphone,San Marino,3,6,3,362.2
+Headphones,Congo,5,11,4,102.08
+Keyboard,Colombia,2,6,1,113.1
+Smartphone,Greenland,1,5,2,433.4
+Smartphone,Ecuador,4,10,4,368.65
+Laptop,Hungary,1,9,2,1434.3
+Laptop,Lebanon,5,10,4,1132.87
+Smartphone,Latvia,1,7,5,382.88
+Tablet,Suriname,4,12,5,352.3
+Tablet,Syrian Arab Republic,1,12,2,455.16
+Monitor,Korea,3,10,1,392.44
+Monitor,Korea,4,6,5,417.57
+Keyboard,Palestinian Territory,3,7,1,108.69
+Mouse,Tuvalu,3,11,2,82.89
+Monitor,France,2,4,2,428.78
+Mouse,Marshall Islands,2,8,1,69.11
+Smartphone,Saint Helena,2,5,3,403.86
+Smartphone,Tonga,4,8,4,385.38
+Smartphone,France,1,12,4,504.56
+Printer,Trinidad and Tobago,1,1,2,121.13
+Laptop,Falkland Islands (Malvinas),1,7,3,1383.67
+Mouse,Jamaica,5,12,5,67.36
+Printer,Mongolia,4,1,5,86.47
+Headphones,Seychelles,1,6,4,100.0
+Printer,Slovenia,1,9,4,97.57
+Monitor,Nicaragua,4,8,2,423.77
+Smartphone,Turks and Caicos Islands,3,2,5,301.84
+Printer,Australia,3,1,4,105.37
+Tablet,Romania,5,5,4,359.62
+Mouse,Philippines,1,2,3,76.77
+Keyboard,Mauritius,4,8,6,89.23
+Tablet,Dominican Republic,1,11,2,508.18
+Headphones,Turkey,4,8,3,75.75
+Printer,Andorra,5,4,2,95.28
+Laptop,Dominican Republic,1,1,0,1493.16
+Mouse,Bahamas,1,8,4,79.15
+Printer,Brazil,5,9,6,97.31
+Tablet,Albania,4,2,6,360.16
+Printer,Cyprus,5,2,4,108.68
+Tablet,Denmark,1,9,1,383.05
+Smartphone,Hungary,4,7,3,331.74
+Smartphone,Kazakhstan,1,6,0,386.86
+Headphones,Qatar,1,1,6,95.82
+Mouse,Lesotho,3,7,5,60.81
+Tablet,Singapore,3,4,4,392.52
+Tablet,Vietnam,3,7,3,327.27
+Monitor,Syrian Arab Republic,2,10,0,498.14
+Tablet,Cambodia,4,6,0,353.74
+Laptop,Maldives,2,12,3,1871.9
+Tablet,Zimbabwe,1,1,3,425.83
+Laptop,Guernsey,1,1,3,1525.41
+Monitor,Vietnam,4,10,4,412.51
+Printer,Brazil,2,1,5,105.24
+Mouse,Belarus,2,1,5,66.36
+Laptop,Marshall Islands,5,10,5,1187.88
+Monitor,Benin,3,8,2,425.21
+Headphones,Guam,2,6,3,103.09
+Keyboard,Northern Mariana Islands,5,8,6,88.64
+Printer,San Marino,2,11,1,112.92
+Printer,Tanzania,4,2,2,92.28
+Laptop,Estonia,1,7,5,1397.08
+Keyboard,South Africa,5,11,6,100.75
+Smartphone,Fiji,1,1,3,454.09
+Smartphone,Qatar,1,2,6,397.69
+Printer,Estonia,5,8,4,90.15
+Keyboard,Turks and Caicos Islands,2,6,1,93.84
+Headphones,Pakistan,1,11,3,120.9
+Headphones,Zimbabwe,1,1,6,98.31
+Printer,Guernsey,1,9,1,115.66
+Tablet,Korea,4,2,2,357.23
+Printer,Turkmenistan,2,2,4,97.91
+Tablet,Solomon Islands,1,1,1,357.7
+Laptop,Morocco,3,4,4,1443.85
+Tablet,Guernsey,3,10,0,425.31
+Monitor,Ireland,5,6,2,457.29
+Tablet,Egypt,5,2,3,405.47
+Headphones,Sao Tome and Principe,1,7,3,87.11
+Printer,Niue,4,10,1,108.04
+Mouse,Denmark,2,1,1,65.69
+Tablet,San Marino,5,6,3,351.13
+Laptop,Moldova,1,10,2,1424.01
+Mouse,Kazakhstan,5,3,0,62.27
+Smartphone,Ecuador,4,10,4,379.12
+Mouse,United States Virgin Islands,2,5,5,72.42
+Monitor,Fiji,2,10,6,453.03
+Monitor,Angola,2,12,5,516.7
+Laptop,Trinidad and Tobago,4,8,6,1392.33
+Tablet,Suriname,3,4,3,356.37
+Laptop,Mayotte,1,12,3,1642.99
+Monitor,Croatia,4,7,4,431.92
+Headphones,Gambia,1,2,5,90.25
+Keyboard,Mongolia,1,10,1,106.5
+Keyboard,Bahamas,4,10,6,94.76
+Smartphone,Canada,5,9,3,379.78
+Headphones,Thailand,2,7,3,100.05
+Printer,Honduras,5,4,0,97.59
+Headphones,Tanzania,3,2,6,77.86
+Monitor,San Marino,1,2,6,438.02
+Keyboard,Seychelles,4,5,1,90.7
+Monitor,Saudi Arabia,4,8,6,428.39
+Smartphone,Turks and Caicos Islands,2,7,3,390.53
+Tablet,Angola,3,5,3,381.56
+Tablet,Djibouti,3,11,6,418.03
+Headphones,Algeria,5,1,5,82.7
+Monitor,Turks and Caicos Islands,4,1,5,399.25
+Keyboard,United States Minor Outlying Islands,4,10,5,91.4
+Laptop,Lebanon,3,7,3,1282.33
+Keyboard,Burundi,4,9,1,103.28
+Keyboard,Venezuela,4,12,2,102.44
+Printer,British Indian Ocean Territory (Chagos Archipelago),3,6,0,96.43
+Monitor,Jersey,2,12,6,522.89
+Monitor,Ireland,1,2,6,454.16
+Monitor,Belarus,4,1,1,427.51
+Monitor,Romania,2,8,4,438.02
+Tablet,Namibia,2,11,6,421.45
+Tablet,South Africa,4,5,2,371.54
+Tablet,Brunei Darussalam,2,10,5,395.55
+Tablet,Tokelau,3,9,6,355.44
+Tablet,Seychelles,5,8,5,317.95
+Printer,Nauru,2,3,2,119.21
+Keyboard,Netherlands,2,8,6,109.25
+Monitor,Bahrain,4,6,6,391.38
+Tablet,Guatemala,5,5,0,339.06
+Smartphone,Mauritius,4,11,3,351.67
+Smartphone,Dominican Republic,3,7,3,448.42
+Keyboard,Cyprus,1,1,3,116.33
+Headphones,Germany,5,2,6,67.64
+Laptop,Cape Verde,1,6,4,1339.24
+Printer,Poland,1,12,1,124.28
+Laptop,Macao,3,8,2,1302.53
+Mouse,Nepal,3,10,3,71.56
+Monitor,Portugal,4,4,5,444.78
+Headphones,Uruguay,4,12,5,104.09
+Tablet,Kiribati,4,3,6,317.1
+Mouse,Mauritania,2,1,5,67.34
+Monitor,Philippines,4,6,1,424.99
+Smartphone,Solomon Islands,5,1,4,366.59
+Monitor,Palau,4,4,3,401.39
+Printer,Bangladesh,5,9,2,89.93
+Mouse,Cyprus,3,7,5,67.1
+Laptop,Saint Helena,3,3,0,1444.45
+Printer,Dominica,2,9,5,92.74
+Laptop,Saint Martin,2,8,0,1492.95
+Smartphone,Turkey,3,3,0,404.48
+Printer,Guyana,2,2,4,119.91
+Smartphone,Guatemala,5,10,1,365.82
+Printer,Korea,5,8,2,91.14
+Smartphone,Qatar,3,12,0,465.96
+Laptop,Slovenia,3,6,2,1383.04
+Tablet,Mauritania,3,2,5,354.55
+Monitor,Iraq,3,8,3,436.75
+Monitor,Hong Kong,3,1,5,445.43
+Smartphone,Palau,5,8,1,360.42
+Tablet,Aruba,5,4,3,388.09
+Keyboard,Panama,3,5,1,94.71
+Keyboard,New Zealand,2,4,0,107.69
+Monitor,Croatia,3,10,4,428.56
+Headphones,Nepal,2,9,1,95.41
+Headphones,Tanzania,5,1,6,69.33
+Smartphone,Malaysia,4,9,1,328.86
+Smartphone,Christmas Island,1,11,6,447.98
+Monitor,Swaziland,3,2,5,348.99
+Printer,Kazakhstan,5,10,4,80.88
+Monitor,Guam,1,6,6,457.53
+Smartphone,New Zealand,2,1,4,409.75
+Monitor,Yemen,2,11,2,596.65
+Smartphone,Slovenia,4,9,1,374.86
+Printer,Cyprus,4,7,3,96.06
+Smartphone,Cape Verde,1,4,4,402.85
+Smartphone,Saudi Arabia,3,3,6,367.86
+Monitor,Timor-Leste,1,8,6,462.23
+Headphones,Niger,2,4,4,88.26
+Laptop,Portugal,1,9,1,1634.63
+Keyboard,Netherlands Antilles,3,4,4,111.72
+Headphones,Sao Tome and Principe,5,1,5,75.2
+Laptop,Tokelau,5,9,0,1250.58
+Headphones,Montserrat,3,11,6,99.52
+Smartphone,Suriname,2,5,1,410.8
+Printer,Russian Federation,3,3,0,109.34
+Smartphone,Nicaragua,2,6,1,408.1
+Mouse,Yemen,2,6,6,67.8
+Printer,Lao People's Democratic Republic,1,11,0,111.21
+Printer,Turkmenistan,3,2,1,102.62
+Keyboard,Mozambique,4,11,0,95.78
+Monitor,Tokelau,4,6,2,414.6
+Mouse,Greece,3,5,5,58.0
+Smartphone,Kiribati,4,2,5,365.56
+Printer,Oman,1,9,1,97.0
+Smartphone,Montenegro,1,8,4,465.26
+Tablet,Nepal,1,12,3,507.11
+Headphones,Singapore,3,3,1,94.4
+Headphones,Zambia,4,2,1,99.43
+Monitor,Madagascar,5,8,5,401.33
+Mouse,Bermuda,3,1,4,61.68
+Mouse,Bulgaria,4,2,5,59.9
+Smartphone,Djibouti,3,10,0,391.25
+Headphones,Western Sahara,2,6,3,99.34
+Laptop,Madagascar,2,2,3,1545.03
+Keyboard,Afghanistan,2,4,3,106.34
+Printer,Sweden,4,11,5,108.9
+Printer,Mozambique,4,7,0,83.06
+Laptop,Reunion,1,10,5,1362.15
+Smartphone,Martinique,4,8,6,358.59
+Laptop,Trinidad and Tobago,1,7,3,1619.3
+Monitor,Ecuador,2,2,3,452.79
+Printer,Vietnam,1,12,1,116.6
+Printer,Oman,5,10,1,84.67
+Tablet,Romania,5,1,0,322.68
+Monitor,Angola,4,10,2,433.08
+Monitor,Belarus,3,6,0,403.03
+Laptop,Vanuatu,2,12,3,1780.8
+Laptop,Guernsey,3,7,3,1364.49
+Mouse,New Zealand,3,10,1,68.38
+Headphones,Sweden,2,3,1,90.38
+Monitor,Canada,5,9,4,471.6
+Keyboard,Antarctica (the territory South of 60 deg S),2,9,0,104.12
+Keyboard,Greece,1,3,3,89.72
+Mouse,Mongolia,3,4,4,71.01
+Printer,Ghana,5,7,5,88.86
+Keyboard,Vietnam,5,11,0,103.22
+Printer,Brazil,1,7,3,110.64
+Keyboard,Uruguay,2,2,2,108.62
+Keyboard,Philippines,4,7,3,105.05
+Headphones,Australia,3,12,6,114.91
+Monitor,Hong Kong,5,12,5,441.93
+Smartphone,Nicaragua,5,1,4,389.69
+Keyboard,Vietnam,3,6,1,103.11
+Headphones,Pitcairn Islands,3,9,4,95.07
+Monitor,Rwanda,5,12,2,516.97
+Headphones,Philippines,4,7,2,88.71
+Printer,South Africa,5,6,4,95.56
+Tablet,Samoa,5,10,1,377.59
+Printer,Singapore,3,10,3,106.59
+Mouse,Turkey,5,6,1,56.7
+Laptop,India,5,3,1,1194.19
+Monitor,Finland,4,7,5,397.01
+Smartphone,Tunisia,2,12,1,525.93
+Tablet,Saint Vincent and the Grenadines,3,9,5,334.57
+Headphones,Cook Islands,4,12,1,106.6
+Monitor,Saint Lucia,4,2,3,459.98
+Mouse,Colombia,4,4,0,70.81
+Tablet,Malta,1,8,2,427.04
+Monitor,Sao Tome and Principe,5,1,2,407.57
+Laptop,Qatar,1,6,4,1582.51
+Monitor,Philippines,1,4,3,516.32
+Smartphone,British Virgin Islands,4,9,2,382.65
+Tablet,Bosnia and Herzegovina,2,10,2,424.98
+Monitor,Hong Kong,4,9,4,453.59
+Smartphone,Bangladesh,3,12,6,395.54
+Headphones,French Polynesia,4,6,2,89.3
+Smartphone,Samoa,2,9,6,413.94
+Laptop,Uzbekistan,4,11,1,1709.18
+Smartphone,Gibraltar,3,5,5,389.06
+Monitor,Thailand,2,10,5,435.76
+Keyboard,Qatar,3,5,6,110.09
+Laptop,Kazakhstan,2,6,5,1323.65
+Mouse,Namibia,3,8,4,64.06
+Headphones,Zambia,4,10,3,85.66
+Mouse,Niger,3,1,2,66.71
+Headphones,Russian Federation,2,11,1,132.47
+Keyboard,Turks and Caicos Islands,4,4,6,86.62
+Printer,Timor-Leste,4,12,2,111.17
+Keyboard,Bahamas,4,5,5,104.7
+Monitor,Gambia,5,3,4,390.48
+Mouse,Belarus,5,11,6,64.25
+Laptop,Korea,1,7,6,1276.93
+Tablet,Macao,4,10,0,356.64
+Monitor,Bangladesh,3,10,4,410.49
+Smartphone,Mozambique,2,1,5,349.57
+Tablet,Tokelau,5,11,3,436.88
+Keyboard,Andorra,4,9,6,81.51
+Keyboard,Suriname,3,1,3,96.35
+Mouse,United Arab Emirates,3,11,6,74.92
+Laptop,Estonia,1,8,5,1566.4
+Headphones,Canada,1,11,6,117.47
+Tablet,Turkey,1,1,2,363.59
+Mouse,Northern Mariana Islands,5,5,4,60.04
+Smartphone,Morocco,1,8,6,408.83
+Mouse,Micronesia,4,5,4,73.69
+Headphones,Ireland,2,2,5,89.61
+Printer,Kiribati,4,7,5,95.91
+Monitor,Oman,2,1,0,450.97
+Mouse,Norfolk Island,2,9,4,76.06
+Printer,Northern Mariana Islands,2,3,2,101.05
+Printer,Guernsey,1,12,5,126.98
+Mouse,Suriname,2,3,0,66.1
+Mouse,Bahamas,5,1,3,67.01
+Keyboard,Uruguay,2,6,3,114.67
+Keyboard,Uganda,5,11,4,111.25
+Laptop,Guam,1,7,6,1349.08
+Mouse,Iraq,3,12,4,91.33
+Laptop,Namibia,5,3,3,1240.87
+Tablet,Tanzania,5,9,3,307.06
+Smartphone,Jersey,3,3,2,408.67
+Mouse,Falkland Islands (Malvinas),2,4,0,68.75
+Monitor,Madagascar,3,3,3,506.14
+Monitor,Namibia,5,8,0,435.13
+Mouse,Philippines,2,3,0,66.2
+Printer,Lebanon,2,1,6,83.82
+Printer,Nigeria,1,4,4,113.79
+Laptop,Falkland Islands (Malvinas),2,6,6,1331.14
+Printer,Turks and Caicos Islands,4,6,0,94.81
+Printer,Mauritania,1,2,0,90.42
+Printer,Qatar,4,9,4,104.54
+Tablet,Malaysia,1,8,6,342.66
+Tablet,Norfolk Island,5,7,2,346.09
+Headphones,Greece,5,4,5,75.74
+Mouse,Norfolk Island,1,8,6,69.11
+Printer,Martinique,1,10,2,118.44
+Smartphone,Ukraine,4,11,6,389.17
+Smartphone,Niue,3,10,5,404.88
+Printer,Mauritania,4,11,4,111.87
+Monitor,British Indian Ocean Territory (Chagos Archipelago),5,1,0,404.07
+Printer,Bulgaria,3,11,0,110.39
+Tablet,Slovenia,2,6,3,417.45
+Laptop,Israel,1,1,5,1320.22
+Mouse,Timor-Leste,1,11,3,83.25
+Laptop,Qatar,2,4,4,1437.84
+Mouse,Korea,3,12,3,72.17
+Monitor,Syrian Arab Republic,4,1,2,420.36
+Monitor,Solomon Islands,5,3,6,433.68
+Headphones,Vanuatu,4,8,6,96.77
+Mouse,Ireland,4,6,3,68.42
+Mouse,Netherlands Antilles,3,11,1,86.34
+Mouse,Guam,4,6,5,68.2
+Headphones,Turks and Caicos Islands,2,8,2,90.28
+Smartphone,Micronesia,3,4,6,399.95
+Tablet,Philippines,2,12,1,470.54
+Monitor,Palestinian Territory,2,7,5,443.37
+Smartphone,Namibia,1,2,3,413.29
+Mouse,Djibouti,4,4,4,69.46
+Monitor,Western Sahara,3,5,5,425.71
+Smartphone,Guernsey,5,8,1,419.8
+Tablet,Guyana,4,4,5,370.09
+Mouse,Mozambique,3,1,6,56.59
+Monitor,Belarus,3,11,0,511.19
+Tablet,Indonesia,1,3,5,366.25
+Mouse,Dominican Republic,5,11,0,72.63
+Mouse,Guam,1,8,1,80.6
+Mouse,United States Virgin Islands,5,5,0,69.53
+Monitor,Eritrea,5,4,3,423.99
+Mouse,Japan,3,8,2,60.44
+Tablet,Botswana,1,4,4,432.52
+Headphones,Guatemala,1,7,3,103.77
+Tablet,Honduras,2,8,6,357.34
+Smartphone,Dominican Republic,3,10,3,431.24
+Printer,Nepal,4,5,5,101.46
+Printer,Dominica,4,4,3,95.47
+Printer,Jamaica,5,2,3,95.16
+Keyboard,Uruguay,1,10,5,114.44
+Mouse,Algeria,4,2,3,68.44
+Monitor,Moldova,1,3,1,404.43
+Printer,South Africa,5,6,6,85.18
+Printer,Egypt,2,12,1,123.79
+Laptop,New Zealand,4,9,5,1121.48
+Mouse,Oman,4,1,0,58.62
+Keyboard,Chile,4,4,0,93.03
+Headphones,Montserrat,4,6,2,84.01
+Headphones,Montenegro,5,2,1,94.57
+Printer,Latvia,2,11,5,131.86
+Mouse,Isle of Man,4,9,5,63.41
+Printer,Singapore,2,4,3,97.32
+Monitor,Philippines,1,12,2,562.67
+Printer,Tokelau,1,10,2,105.05
+Printer,Bermuda,3,8,5,96.87
+Monitor,Fiji,3,8,2,497.98
+Tablet,Estonia,5,2,4,376.64
+Headphones,Antarctica (the territory South of 60 deg S),1,3,0,94.15
+Printer,Estonia,3,1,5,109.74
+Monitor,Bhutan,2,4,0,417.42
+Smartphone,Algeria,1,2,1,436.23
+Smartphone,Nicaragua,1,3,1,423.51
+Smartphone,Marshall Islands,5,2,1,364.04
+Headphones,Australia,3,7,6,94.16
+Monitor,Philippines,4,12,2,521.11
+Keyboard,Liechtenstein,3,4,0,92.2
+Headphones,Zambia,4,4,3,98.74
+Printer,Saint Lucia,3,5,0,103.49
+Tablet,Iraq,1,7,5,410.69
+Headphones,Singapore,2,2,0,102.07
+Headphones,Zimbabwe,2,4,2,97.05
+Printer,Colombia,5,11,4,112.39
+Laptop,Korea,4,5,4,1310.27
+Smartphone,Qatar,1,6,4,427.01
+Mouse,Sudan,2,2,1,73.16
+Tablet,Sweden,5,6,3,343.29
+Monitor,Turks and Caicos Islands,4,4,2,371.56
+Monitor,Algeria,3,12,5,502.93
+Monitor,Niger,5,9,0,414.59
+Headphones,Cyprus,5,12,3,103.85
+Printer,Korea,3,4,6,102.26
+Headphones,Trinidad and Tobago,3,9,2,94.93
+Keyboard,Albania,4,6,2,95.64
+Monitor,Colombia,2,4,5,434.24
+Monitor,Tuvalu,5,11,6,455.73
+Monitor,Vanuatu,2,12,5,575.95
+Mouse,Montserrat,5,7,3,61.45
+Keyboard,France,1,2,1,107.76
+Smartphone,Netherlands Antilles,4,7,0,385.25
+Headphones,Burkina Faso,5,11,6,99.97
+Headphones,Ireland,3,5,4,94.21
+Tablet,Monaco,4,8,3,408.93
+Headphones,Lebanon,1,9,5,85.18
+Smartphone,Korea,2,11,4,493.86
+Mouse,Ecuador,1,2,6,72.79
+Headphones,Qatar,4,7,2,92.79
+Mouse,Brunei Darussalam,5,4,4,63.46
+Printer,Guernsey,4,5,3,99.78
+Printer,Mauritius,4,10,3,89.51
+Printer,Qatar,2,5,6,97.94
+Smartphone,Vanuatu,2,1,2,435.77
+Keyboard,Qatar,1,1,3,109.55
+Mouse,Turkey,1,8,0,69.12
+Tablet,Hong Kong,1,7,0,419.26
+Keyboard,Suriname,3,3,1,94.99
+Mouse,French Polynesia,1,11,2,79.72
+Monitor,Benin,2,3,0,430.54
+Keyboard,Zambia,1,12,5,129.45
+Printer,Moldova,5,7,4,85.07
+Mouse,Bulgaria,4,5,5,64.78
+Tablet,Cyprus,2,8,4,391.87
+Printer,Bulgaria,2,1,1,102.74
+Smartphone,Pakistan,5,6,2,384.37
+Mouse,Kyrgyz Republic,3,2,5,64.26
+Printer,Bermuda,3,4,1,95.17
+Monitor,Turkey,5,7,1,349.4
+Smartphone,Lao People's Democratic Republic,2,11,5,425.1
+Headphones,Nicaragua,4,11,0,104.13
+Laptop,Colombia,1,4,3,1506.56
+Headphones,Serbia,2,2,2,92.34
+Printer,Namibia,1,10,1,109.29
+Laptop,Cameroon,4,5,6,1254.43
+Mouse,Cocos (Keeling) Islands,2,5,0,59.33
+Monitor,Tuvalu,1,4,3,517.8
+Tablet,Ecuador,3,4,6,371.61
+Monitor,Liechtenstein,4,12,4,492.63
+Laptop,El Salvador,5,11,1,1641.06
+Monitor,Kuwait,4,1,1,457.53
+Tablet,Tunisia,4,9,4,413.06
+Headphones,Uruguay,2,5,5,94.42
+Headphones,Suriname,4,12,2,90.63
+Laptop,Turks and Caicos Islands,3,10,3,1239.48
+Mouse,Cambodia,1,4,4,68.69
+Laptop,Latvia,3,10,4,1417.05
+Smartphone,Thailand,2,12,1,478.36
+Mouse,Georgia,4,5,4,55.49
+Headphones,Malaysia,2,11,2,90.09
+Mouse,Greece,5,2,6,61.51
+Laptop,Bahamas,4,7,1,1471.09
+Tablet,Ireland,1,1,0,412.66
+Printer,Cameroon,3,3,3,100.63
+Headphones,Portugal,5,6,2,88.11
+Laptop,Namibia,2,11,6,1503.55
+Mouse,Qatar,1,12,0,78.83
+Monitor,Montserrat,4,1,0,415.7
+Keyboard,Saint Barthelemy,3,12,4,112.44
+Monitor,Timor-Leste,2,9,0,459.93
+Keyboard,Trinidad and Tobago,1,1,1,113.48
+Laptop,Faroe Islands,5,5,6,1029.01
+Mouse,Suriname,5,11,2,69.94
+Printer,Puerto Rico,4,5,1,92.51
+Smartphone,Rwanda,5,7,4,383.61
+Printer,San Marino,1,9,4,96.17
+Mouse,Fiji,2,9,0,79.33
+Smartphone,Niger,4,2,5,360.97
+Laptop,Tanzania,3,2,2,1261.98
+Keyboard,Latvia,2,5,3,115.48
+Headphones,Brazil,2,7,3,102.45
+Keyboard,Namibia,1,1,5,99.43
+Headphones,Svalbard & Jan Mayen Islands,1,10,5,110.66
+Mouse,Hungary,1,10,1,70.82
+Headphones,Morocco,5,4,3,82.43
+Tablet,Egypt,1,7,5,378.82
+Headphones,France,5,6,5,77.37
+Monitor,Bulgaria,2,12,6,522.99
+Monitor,Lesotho,5,12,5,446.24
+Mouse,Saint Barthelemy,1,3,2,67.77
+Smartphone,Serbia,5,12,3,419.98
+Keyboard,Chile,5,10,0,90.79
+Monitor,Hong Kong,4,6,1,386.26
+Keyboard,Spain,1,8,4,95.31
+Laptop,Brazil,2,11,1,1715.63
+Smartphone,San Marino,2,5,2,390.22
+Smartphone,India,1,6,1,405.79
+Laptop,Solomon Islands,5,8,3,1298.21
+Smartphone,Japan,4,3,2,321.82
+Keyboard,Nicaragua,1,1,5,108.75
+Smartphone,Qatar,5,3,0,353.3
+Smartphone,Montenegro,4,12,3,463.29
+Laptop,Christmas Island,4,1,0,1208.53
+Smartphone,Benin,2,9,3,400.3
+Mouse,Saint Kitts and Nevis,1,7,6,77.3
+Laptop,Turks and Caicos Islands,5,7,0,1271.41
+Mouse,New Zealand,2,11,6,75.62
+Laptop,Korea,4,8,2,1218.03
+Smartphone,Mayotte,3,6,3,440.4
+Laptop,Nepal,4,8,5,1228.27
+Laptop,Nepal,5,1,5,1262.82
+Headphones,Grenada,5,6,2,83.41
+Printer,Zimbabwe,5,7,4,99.3
+Headphones,Guam,2,10,4,99.11
+Mouse,Guernsey,5,2,0,65.81
+Keyboard,Pakistan,3,1,4,102.54
+Printer,Nepal,3,4,1,103.77
+Monitor,Venezuela,3,11,3,525.42
+Tablet,Lesotho,1,2,4,392.41
+Laptop,Bermuda,4,2,0,1210.15
+Headphones,Uganda,1,3,5,94.19
+Printer,Kiribati,4,5,3,91.15
+Keyboard,Brazil,5,11,1,110.54
+Keyboard,Guernsey,2,4,1,118.85
+Headphones,Chile,1,4,5,94.01
+Headphones,Estonia,4,6,1,91.03
+Keyboard,Martinique,4,11,3,119.85
+Tablet,South Africa,1,6,2,397.35
+Smartphone,Bangladesh,2,9,4,391.55
+Headphones,Benin,5,2,1,81.4
+Headphones,Togo,3,1,3,88.98
+Monitor,San Marino,2,9,6,397.9
+Laptop,Cape Verde,2,7,6,1319.43
+Smartphone,Antarctica (the territory South of 60 deg S),1,11,0,468.39
+Smartphone,Korea,3,10,5,364.72
+Printer,Suriname,2,8,2,94.97
+Mouse,Italy,1,4,2,74.48
+Tablet,Samoa,2,8,2,419.79
+Mouse,Macao,2,8,3,71.27
+Headphones,Tokelau,5,1,4,85.34
+Monitor,Iraq,2,7,6,486.79
+Printer,Namibia,2,10,3,102.25
+Smartphone,Germany,2,12,1,386.38
+Keyboard,Korea,4,6,4,94.81
+Printer,Gibraltar,4,5,0,107.23
+Mouse,Turks and Caicos Islands,5,6,6,54.54
+Headphones,Timor-Leste,4,4,2,88.92
+Mouse,Suriname,4,11,0,63.68
+Smartphone,Uzbekistan,2,1,6,401.19
+Printer,Bahamas,5,2,4,95.88
+Keyboard,Vanuatu,4,3,0,112.07
+Mouse,Antigua and Barbuda,4,2,3,67.06
+Laptop,Tuvalu,2,11,2,1744.04
+Monitor,Poland,1,7,4,446.27
+Smartphone,Vanuatu,3,10,6,412.72
+Smartphone,Ecuador,1,6,0,408.4
+Keyboard,Cape Verde,3,7,2,100.44
+Monitor,Trinidad and Tobago,2,7,2,477.24
+Monitor,Dominica,1,9,0,381.08
+Keyboard,Namibia,4,1,3,105.79
+Printer,North Macedonia,5,6,4,99.29
+Mouse,Central African Republic,2,1,4,67.14
+Printer,Poland,4,10,2,101.41
+Smartphone,Saint Martin,3,11,5,479.79
+Headphones,Moldova,4,6,4,78.06
+Laptop,Turkey,3,4,5,1247.54
+Laptop,Bermuda,4,4,3,1411.99
+Keyboard,Burundi,3,10,1,106.51
+Monitor,Tokelau,3,11,0,536.89
+Laptop,Turks and Caicos Islands,2,7,5,1304.63
+Mouse,Burkina Faso,4,9,3,71.46
+Mouse,Netherlands Antilles,1,4,3,72.48
+Printer,Jamaica,3,9,4,100.75
+Smartphone,Morocco,5,12,0,443.85
+Laptop,Heard Island and McDonald Islands,2,10,0,1431.9
+Mouse,Western Sahara,3,3,1,66.6
+Printer,Western Sahara,1,10,2,108.42
+Laptop,Singapore,2,2,0,1318.58
+Smartphone,Tokelau,2,3,2,445.65
+Printer,Guernsey,1,2,0,103.83
+Headphones,Slovenia,3,2,2,99.83
+Printer,Kazakhstan,2,1,4,92.95
+Printer,Romania,3,8,4,91.44
+Tablet,Estonia,4,10,3,400.46
+Keyboard,Micronesia,5,1,4,105.42
+Printer,Trinidad and Tobago,5,9,0,105.81
+Printer,Switzerland,3,9,0,111.77
+Monitor,Bosnia and Herzegovina,4,1,5,391.74
+Headphones,Kuwait,2,1,1,95.7
+Mouse,Slovenia,4,10,6,59.96
+Smartphone,Morocco,4,6,2,402.0
+Laptop,United States of America,2,1,4,1465.57
+Monitor,Greece,1,1,5,405.86
+Headphones,Montserrat,4,3,5,74.8
+Smartphone,Turks and Caicos Islands,1,1,0,403.29
+Keyboard,Eritrea,4,8,3,93.83
+Printer,Fiji,1,9,6,109.0
+Printer,Palau,4,9,2,90.79
+Laptop,Madagascar,1,11,4,1880.09
+Tablet,Antarctica (the territory South of 60 deg S),3,3,2,351.29
+Smartphone,Grenada,5,11,4,375.12
+Printer,Samoa,2,2,1,106.45
+Laptop,Morocco,5,4,6,1215.89
+Monitor,Brazil,1,1,2,468.06
+Laptop,British Virgin Islands,3,10,5,1312.28
+Keyboard,Benin,2,11,5,104.06
+Headphones,Botswana,4,11,0,108.39
+Smartphone,Hong Kong,4,4,5,355.9
+Laptop,Guam,4,2,6,1225.38
+Headphones,Netherlands,3,6,5,91.35
+Laptop,Zimbabwe,1,9,4,1419.01
+Headphones,Hungary,1,3,1,93.5
+Tablet,Iraq,1,7,2,480.08
+Smartphone,Vanuatu,3,1,5,393.63
+Mouse,Philippines,4,7,5,69.71
+Headphones,Ireland,1,12,2,115.66
+Keyboard,San Marino,1,3,6,99.17
+Printer,Indonesia,2,2,4,109.07
+Keyboard,Northern Mariana Islands,1,4,2,105.59
+Headphones,Ireland,4,11,4,105.0
+Tablet,Romania,3,7,4,390.12
+Keyboard,Cook Islands,4,12,2,110.3
+Keyboard,Faroe Islands,2,1,5,83.75
+Keyboard,Monaco,4,3,5,98.47
+Mouse,Spain,5,6,6,58.55
+Headphones,Tajikistan,5,9,3,77.7
+Smartphone,Jamaica,3,5,5,346.18
+Mouse,Lebanon,2,7,2,65.49
+Monitor,Madagascar,2,5,3,494.63
+Headphones,Zimbabwe,1,12,4,113.87
+Keyboard,Dominica,2,2,0,109.62
+Laptop,Macao,5,4,0,1245.2
+Laptop,Nepal,2,5,2,1402.05
+Keyboard,Bahrain,2,3,5,95.35
+Headphones,Myanmar,5,3,3,86.42
+Keyboard,Colombia,2,1,3,112.84
+Headphones,Western Sahara,1,12,6,103.77
+Headphones,French Polynesia,2,2,0,95.01
+Smartphone,Panama,4,1,2,373.59
+Monitor,Antigua and Barbuda,2,2,4,483.18
+Headphones,Svalbard & Jan Mayen Islands,3,9,2,95.32
+Printer,Mexico,2,9,2,98.17
+Keyboard,Honduras,4,7,4,110.26
+Printer,Iraq,4,1,5,95.09
+Tablet,Monaco,4,4,5,374.47
+Mouse,Tokelau,4,1,4,69.1
+Tablet,Qatar,5,4,2,333.1
+Monitor,Lithuania,4,7,6,393.24
+Printer,Romania,1,4,6,100.8
+Printer,Turkmenistan,2,12,3,126.27
+Keyboard,Russian Federation,4,5,5,104.47
+Mouse,Maldives,4,7,3,74.65
+Smartphone,Andorra,4,4,5,341.87
+Smartphone,Latvia,4,10,1,409.05
+Monitor,Nicaragua,3,2,3,454.13
+Printer,Guam,3,1,1,102.58
+Headphones,Solomon Islands,2,10,3,87.78
+Keyboard,Kazakhstan,1,6,2,103.45
+Printer,Afghanistan,2,8,0,101.26
+Tablet,Japan,1,2,6,367.29
+Mouse,Christmas Island,4,12,5,68.12
+Smartphone,Suriname,5,6,1,376.99
+Mouse,Northern Mariana Islands,3,1,0,60.7
+Mouse,Saint Kitts and Nevis,5,5,3,67.97
+Smartphone,Zimbabwe,1,8,6,419.88
+Keyboard,Monaco,2,1,0,109.1
+Monitor,Madagascar,1,2,0,533.7
+Printer,New Zealand,1,5,3,110.25
+Mouse,Guyana,3,7,2,75.6
+Tablet,Saint Kitts and Nevis,2,1,6,379.46
+Tablet,Eritrea,5,11,6,403.45
+Headphones,Belarus,2,12,4,104.27
+Mouse,France,4,1,6,66.72
+Smartphone,Latvia,2,12,3,497.26
+Smartphone,Macao,3,4,1,386.86
+Headphones,Guernsey,4,7,4,85.78
+Monitor,New Zealand,1,12,2,524.12
+Laptop,Guernsey,1,2,0,1543.82
+Monitor,Holy See (Vatican City State),4,10,2,472.6
+Keyboard,Netherlands Antilles,5,9,3,93.88
+Headphones,Sudan,3,3,0,102.61
+Mouse,South Africa,5,9,5,63.42
+Smartphone,French Polynesia,1,7,6,383.69
+Mouse,Zimbabwe,2,3,5,68.72
+Headphones,Spain,3,10,5,84.65
+Printer,Northern Mariana Islands,5,8,1,87.01
+Keyboard,Nicaragua,1,5,3,113.4
+Laptop,Singapore,3,6,2,1324.82
+Smartphone,South Africa,3,7,0,383.01
+Printer,Nepal,1,5,4,113.5
+Tablet,Romania,5,6,6,312.53
+Laptop,Saint Martin,2,3,1,1475.76
+Printer,New Zealand,2,9,4,99.91
+Smartphone,Slovenia,4,1,1,379.68
+Smartphone,Morocco,1,3,4,407.93
+Laptop,Montserrat,2,6,3,1381.08
+Monitor,Eritrea,2,8,2,446.44
+Printer,Zimbabwe,1,2,4,102.05
+Printer,Montserrat,1,1,5,87.91
+Headphones,Nicaragua,5,1,2,89.73
+Mouse,Venezuela,4,1,1,59.58
+Mouse,Macao,2,8,6,65.03
+Smartphone,Sao Tome and Principe,3,12,2,435.83
+Headphones,Vietnam,1,5,3,89.89
+Mouse,Slovenia,5,8,0,63.84
+Monitor,Uganda,1,2,3,418.17
+Keyboard,San Marino,3,8,0,94.14
+Tablet,Yemen,5,1,4,364.81
+Laptop,Haiti,5,1,4,1179.84
+Tablet,Sudan,3,9,5,402.93
+Monitor,Nepal,2,9,4,461.1
+Laptop,San Marino,5,10,6,1107.35
+Monitor,Lao People's Democratic Republic,5,3,0,395.5
+Headphones,Turks and Caicos Islands,4,8,1,79.23
+Keyboard,Ethiopia,2,6,1,122.28
+Headphones,Tanzania,1,3,1,96.15
+Mouse,Philippines,3,4,3,68.44
+Tablet,Latvia,1,10,3,400.01
+Keyboard,United States Minor Outlying Islands,4,7,0,96.06
+Monitor,United Arab Emirates,3,12,2,489.08
+Smartphone,Turkmenistan,2,12,1,468.03
+Laptop,Antarctica (the territory South of 60 deg S),3,5,0,1257.54
+Printer,Sao Tome and Principe,3,11,2,110.07
+Headphones,Tanzania,2,5,4,86.57
+Smartphone,Suriname,2,4,0,379.98
+Mouse,Honduras,2,5,1,74.05
+Laptop,Guyana,1,6,4,1507.57
+Keyboard,Honduras,5,12,2,109.94
+Headphones,India,1,7,4,91.91
+Mouse,Guinea-Bissau,4,10,3,63.13
+Mouse,San Marino,1,4,2,72.75
+Mouse,Belarus,3,9,3,61.02
+Smartphone,Syrian Arab Republic,1,6,1,436.63
+Headphones,Heard Island and McDonald Islands,1,2,4,81.02
+Smartphone,Serbia,5,9,6,331.97
+Printer,Bahamas,4,6,0,102.42
+Tablet,Brazil,4,1,2,388.76
+Mouse,Jamaica,5,8,5,62.81
+Smartphone,Heard Island and McDonald Islands,5,8,0,321.77
+Smartphone,Greece,2,8,2,413.9
+Tablet,Russian Federation,1,7,3,427.39
+Keyboard,Cyprus,1,6,3,122.4
+Smartphone,French Guiana,5,10,1,395.4
+Laptop,Russian Federation,1,6,0,1661.43
+Tablet,Dominican Republic,4,5,0,385.26
+Headphones,Uganda,3,6,2,93.35
+Printer,Mauritania,2,12,1,121.32
+Keyboard,Saint Helena,5,8,5,107.86
+Headphones,Greece,1,4,0,82.06
+Laptop,Maldives,2,12,4,1782.44
+Tablet,Nicaragua,5,4,2,367.08
+Keyboard,Oman,3,12,0,112.07
+Monitor,Cyprus,3,1,6,473.47
+Tablet,Honduras,4,10,1,333.54
+Tablet,Ecuador,5,4,5,350.97
+Monitor,United Arab Emirates,2,9,2,437.36
+Tablet,Hungary,4,12,0,368.37
+Mouse,Sudan,4,11,0,88.27
+Smartphone,Kenya,5,4,2,339.68
+Mouse,Tanzania,1,1,4,65.32
+Monitor,Montenegro,2,4,4,502.64
+Laptop,Serbia,1,4,1,1334.91
+Smartphone,Timor-Leste,1,4,6,446.54
+Monitor,Micronesia,5,8,0,464.75
+Monitor,Swaziland,5,3,3,363.32
+Smartphone,Bosnia and Herzegovina,1,8,2,456.72
+Keyboard,Norfolk Island,5,7,3,100.28
+Mouse,Qatar,4,11,0,74.17
+Tablet,Vanuatu,2,1,0,412.59
+Monitor,Palestinian Territory,1,4,3,533.15
+Headphones,Senegal,5,4,1,90.91
+Printer,Turks and Caicos Islands,2,12,4,105.74
+Monitor,Uruguay,3,4,4,485.04
+Headphones,Colombia,3,6,4,98.4
+Keyboard,Estonia,1,10,4,111.34
+Smartphone,Gambia,2,7,1,419.76
+Monitor,United Arab Emirates,5,11,4,458.18
+Laptop,Brazil,4,3,3,1291.05
+Printer,Ecuador,5,8,6,81.8
+Smartphone,Turks and Caicos Islands,4,7,1,362.61
+Mouse,Estonia,5,12,0,77.06
+Headphones,Tokelau,5,5,2,85.5
+Tablet,Thailand,5,5,6,335.91
+Smartphone,Lithuania,3,7,3,413.55
+Printer,San Marino,4,10,5,83.52
+Smartphone,Gibraltar,3,1,5,424.83
+Smartphone,Russian Federation,3,8,5,400.86
+Monitor,Gabon,3,4,0,488.39
+Headphones,Turkmenistan,3,6,5,97.44
+Laptop,Mongolia,4,9,3,1434.52
+Laptop,Cape Verde,5,4,2,1123.15
+Monitor,Jamaica,3,7,4,461.7
+Mouse,Guam,3,4,3,72.67
+Mouse,Maldives,4,5,2,72.69
+Smartphone,Andorra,4,6,3,384.18
+Monitor,Serbia,2,10,5,425.54
+Tablet,Pakistan,5,10,4,380.47
+Printer,Djibouti,4,10,3,99.82
+Keyboard,Guam,2,7,3,112.92
+Monitor,Dominican Republic,1,4,4,520.9
+Laptop,Guinea-Bissau,2,1,0,1420.13
+Printer,Togo,3,12,4,120.3
+Tablet,Congo,3,5,4,420.65
+Mouse,Martinique,2,3,2,77.94
+Tablet,Botswana,3,9,2,399.39
+Headphones,North Macedonia,1,1,2,103.76
+Laptop,Lebanon,4,10,4,1185.59
+Monitor,Bangladesh,4,1,3,426.81
+Tablet,Liechtenstein,2,4,1,385.47
+Smartphone,Eritrea,3,1,0,405.99
+Printer,Togo,1,10,2,106.6
+Tablet,Armenia,2,6,2,418.56
+Headphones,Falkland Islands (Malvinas),1,3,3,95.87
+Laptop,Burundi,3,10,0,1570.27
+Headphones,Cyprus,1,8,4,103.78
+Mouse,Yemen,5,4,2,66.54
+Keyboard,Tanzania,4,10,3,95.45
+Mouse,New Zealand,1,5,1,68.27
+Keyboard,Bermuda,4,7,5,96.82
+Laptop,Tunisia,2,3,0,1557.34
+Headphones,Korea,3,5,4,92.16
+Smartphone,Spain,4,8,1,385.9
+Monitor,Solomon Islands,1,6,1,521.64
+Laptop,Angola,5,9,3,1332.0
+Keyboard,Tajikistan,5,2,0,95.48
+Keyboard,Afghanistan,2,12,3,122.62
+Smartphone,Uruguay,2,9,2,424.2
+Smartphone,Ethiopia,1,10,4,394.45
+Headphones,Kazakhstan,2,7,4,87.96
+Smartphone,Cyprus,1,3,5,452.94
+Printer,Montserrat,2,12,5,105.96
+Tablet,Estonia,1,9,2,435.73
+Keyboard,Guadeloupe,3,6,6,105.63
+Smartphone,Algeria,4,11,3,456.26
+Laptop,Sao Tome and Principe,2,7,2,1336.42
+Tablet,Serbia,3,7,4,410.19
+Mouse,Dominican Republic,4,9,5,67.79
+Smartphone,Botswana,2,5,1,401.49
+Mouse,Germany,4,7,0,60.89
+Headphones,Malta,2,8,2,108.98
+Laptop,Ghana,5,6,5,1138.85
+Monitor,Uruguay,3,5,4,488.7
+Smartphone,Namibia,2,2,2,389.81
+Headphones,Bermuda,3,2,3,94.68
+Tablet,Macao,3,8,2,368.4
+Headphones,Macao,2,4,1,92.0
+Keyboard,Turks and Caicos Islands,3,5,2,93.22
+Monitor,United States of America,2,4,1,444.51
+Laptop,Kuwait,3,10,6,1426.89
+Monitor,Moldova,2,1,6,399.12
+Smartphone,Austria,4,3,1,401.02
+Headphones,Zimbabwe,4,5,0,90.21
+Mouse,Algeria,2,10,4,72.35
+Mouse,Ireland,3,8,2,73.66
+Printer,Norfolk Island,2,3,6,99.13
+Printer,Kiribati,2,7,6,95.19
+Tablet,Ireland,4,5,5,359.86
+Headphones,Bosnia and Herzegovina,1,1,3,104.07
+Mouse,Uganda,1,2,4,68.5
+Tablet,Micronesia,1,3,2,419.64
+Laptop,Syrian Arab Republic,1,10,5,1437.35
+Smartphone,Myanmar,3,6,5,386.05
+Laptop,Saint Martin,1,7,5,1557.89
+Keyboard,Solomon Islands,1,5,2,108.8
+Printer,San Marino,2,8,2,104.13
+Printer,Bahrain,2,1,3,100.02
+Smartphone,Benin,1,2,6,384.55
+Monitor,Nepal,1,2,5,430.35
+Headphones,Uganda,1,3,0,88.4
+Mouse,Pitcairn Islands,2,10,3,68.19
+Smartphone,Bahamas,4,8,6,394.49
+Headphones,Syrian Arab Republic,1,2,5,104.81
+Keyboard,Maldives,1,10,0,115.43
+Smartphone,Syrian Arab Republic,1,12,6,484.62
+Tablet,Solomon Islands,4,6,6,337.2
+Monitor,Oman,5,12,4,447.31
+Printer,Kenya,3,10,3,88.24
+Smartphone,Syrian Arab Republic,1,1,6,470.68
+Keyboard,Nepal,2,7,6,94.07
+Printer,Cyprus,1,10,5,113.56
+Tablet,Tokelau,1,11,4,475.93
+Tablet,Belarus,4,5,5,311.3
+Mouse,Namibia,5,4,3,66.06
+Tablet,Nicaragua,2,8,6,364.07
+Printer,Grenada,5,1,2,91.77
+Headphones,Hungary,4,11,5,97.47
+Headphones,Mexico,1,9,2,96.83
+Laptop,Korea,2,2,6,1333.41
+Tablet,United States Minor Outlying Islands,1,1,3,397.52
+Keyboard,Antarctica (the territory South of 60 deg S),3,9,6,97.66
+Printer,Mozambique,2,11,1,99.74
+Mouse,Ireland,2,6,5,70.44
+Smartphone,Croatia,2,10,6,382.0
+Laptop,Slovenia,4,12,1,1443.83
+Smartphone,Guernsey,4,11,1,487.41
+Tablet,Zimbabwe,1,3,5,389.11
+Laptop,Ethiopia,5,11,5,1466.65
+Tablet,Falkland Islands (Malvinas),4,3,0,357.01
+Monitor,Netherlands Antilles,4,2,6,387.78
+Keyboard,Estonia,4,10,4,104.52
+Tablet,Syrian Arab Republic,1,4,5,381.64
+Tablet,Croatia,5,7,0,345.91
+Printer,Ukraine,5,5,6,88.23
+Monitor,Northern Mariana Islands,5,9,4,362.05
+Tablet,Nauru,3,3,6,368.74
+Mouse,Hong Kong,2,5,4,70.12
+Mouse,San Marino,2,2,0,62.99
+Smartphone,Singapore,4,2,5,335.28
+Mouse,Germany,2,12,1,73.73
+Keyboard,Syrian Arab Republic,4,5,3,107.28
+Keyboard,Korea,1,3,6,104.46
+Tablet,Namibia,5,7,2,359.05
+Monitor,Netherlands Antilles,2,6,1,484.61
+Laptop,Romania,2,5,1,1334.8
+Printer,Fiji,1,11,0,148.19
+Smartphone,Sudan,3,4,0,450.94
+Mouse,Nicaragua,5,5,4,62.72
+Mouse,Sudan,3,8,1,80.01
+Mouse,Bahrain,5,12,6,65.6
+Tablet,Uruguay,1,11,3,473.52
+Laptop,Austria,3,11,3,1576.92
+Printer,Finland,1,4,3,100.95
+Headphones,Ireland,2,9,6,93.11
+Keyboard,French Guiana,4,10,3,104.5
+Mouse,Northern Mariana Islands,1,12,4,75.08
+Mouse,Thailand,2,12,0,83.47
+Tablet,Nicaragua,5,7,1,388.98
+Smartphone,Western Sahara,1,10,3,431.8
+Smartphone,Austria,4,8,1,428.88
+Keyboard,Korea,2,11,4,123.22
+Keyboard,Mexico,3,8,4,95.27
+Tablet,United Arab Emirates,4,10,5,334.16
+Printer,Tokelau,2,3,0,110.17
+Printer,Ireland,1,7,3,109.75
+Tablet,Suriname,4,4,5,335.86
+Keyboard,Vanuatu,3,12,4,132.05
+Laptop,Nicaragua,5,4,3,1342.33
+Headphones,Kuwait,5,10,6,96.27
+Tablet,Zimbabwe,5,2,6,338.45
+Smartphone,Sao Tome and Principe,2,10,5,347.24
+Printer,Swaziland,4,10,2,93.51
+Printer,Grenada,1,5,6,101.67
+Mouse,Martinique,2,11,0,91.68
+Smartphone,Jamaica,3,5,0,380.44
+Printer,Belarus,1,12,4,121.88
+Laptop,Korea,5,3,6,1236.24
+Keyboard,Singapore,5,1,2,98.96
+Mouse,Cook Islands,1,10,3,78.41
+Headphones,United States Minor Outlying Islands,1,3,6,90.59
+Laptop,Austria,4,3,4,1350.24
+Smartphone,French Polynesia,3,11,0,459.79
+Monitor,Guernsey,4,11,2,542.21
+Monitor,Oman,2,8,3,402.16
+Mouse,Lebanon,3,11,3,76.95
+Mouse,Swaziland,4,9,4,60.07
+Tablet,Christmas Island,4,5,5,308.12
+Laptop,Timor-Leste,5,12,2,1583.9
+Smartphone,Togo,5,10,5,336.18
+Keyboard,Ethiopia,1,10,3,108.66
+Printer,Colombia,2,11,4,124.58
+Monitor,Estonia,5,6,1,436.76
+Printer,Saint Barthelemy,2,5,1,90.76
+Laptop,New Zealand,2,10,3,1262.31
+Mouse,Kiribati,5,9,0,62.1
+Headphones,Swaziland,2,11,2,93.87
+Laptop,Mexico,3,10,2,1289.94
+Smartphone,Uruguay,4,10,4,405.94
+Mouse,Samoa,4,8,0,65.97
+Keyboard,Hong Kong,1,6,0,116.1
+Mouse,Antigua and Barbuda,3,4,6,70.56
+Mouse,Lao People's Democratic Republic,3,7,0,65.06
+Mouse,Mauritius,3,10,0,59.22
+Smartphone,Uruguay,1,9,0,399.19
+Mouse,Kuwait,1,6,1,71.05
+Printer,Maldives,5,12,0,118.17
+Laptop,French Polynesia,3,1,2,1306.34
+Mouse,Namibia,1,8,0,69.74
+Printer,Suriname,1,8,3,95.93
+Mouse,Bahamas,1,10,6,77.6
+Headphones,Bulgaria,5,2,4,83.06
+Mouse,Andorra,2,5,3,73.48
+Mouse,Kyrgyz Republic,1,8,2,77.44
+Keyboard,Australia,3,4,6,103.36
+Mouse,Vanuatu,2,1,6,68.92
+Mouse,Tonga,1,2,5,69.14
+Tablet,Pakistan,4,6,3,401.91
+Tablet,Samoa,4,12,1,443.18
+Tablet,Ecuador,5,10,6,356.22
+Monitor,Bosnia and Herzegovina,5,9,2,447.38
+Keyboard,Netherlands Antilles,2,10,5,103.75
+Tablet,Benin,1,8,2,366.25
+Smartphone,Senegal,5,10,6,360.09
+Keyboard,Korea,2,4,1,110.1
+Headphones,San Marino,3,6,3,89.87
+Mouse,Germany,3,9,6,63.67
+Monitor,Uruguay,1,3,1,539.83
+Smartphone,Cuba,1,8,3,419.72
+Smartphone,Macao,1,10,5,396.52
+Smartphone,Lebanon,4,10,2,371.74
+Headphones,Latvia,4,3,6,94.65
+Printer,Turks and Caicos Islands,1,5,1,104.3
+Mouse,Qatar,4,2,0,70.29
+Tablet,Brazil,2,11,2,444.03
+Tablet,Tonga,5,11,6,367.97
+Keyboard,Singapore,3,11,5,102.37
+Laptop,Germany,2,3,2,1212.95
+Laptop,Hungary,5,11,0,1356.36
+Tablet,Singapore,2,11,5,430.11
+Keyboard,Senegal,2,8,2,112.27
+Tablet,Mozambique,3,8,2,338.92
+Monitor,Swaziland,4,11,6,447.37
+Printer,Ethiopia,4,12,3,111.11
+Tablet,South Africa,2,3,6,369.39
+Monitor,Malaysia,4,9,1,423.12
+Tablet,Bulgaria,2,2,2,403.48
+Mouse,Eritrea,4,5,3,60.53
+Smartphone,Armenia,5,5,6,367.47
+Headphones,Pakistan,5,3,1,86.2
+Tablet,Belarus,1,1,1,404.99
+Mouse,Guadeloupe,3,5,5,62.76
+Mouse,Belarus,1,11,0,72.67
+Keyboard,Norfolk Island,4,1,5,90.11
+Keyboard,Oman,3,9,0,88.74
+Keyboard,Germany,1,5,2,104.93
+Headphones,Jamaica,4,11,4,103.17
+Keyboard,El Salvador,2,6,1,109.24
+Headphones,Indonesia,1,8,5,87.92
+Smartphone,Tokelau,5,1,5,364.38
+Keyboard,Macao,2,9,5,93.36
+Printer,Comoros,4,2,3,104.42
+Printer,Lao People's Democratic Republic,2,10,4,95.33
+Mouse,Latvia,2,9,2,70.57
+Laptop,Saint Martin,4,4,4,1387.91
+Mouse,Jersey,1,6,2,81.48
+Laptop,Andorra,1,2,2,1274.36
+Mouse,Svalbard & Jan Mayen Islands,3,10,2,72.2
+Keyboard,Gambia,4,7,6,101.26
+Mouse,Hong Kong,3,12,3,76.9
+Smartphone,Namibia,3,4,2,370.55
+Laptop,Nepal,2,8,6,1411.72
+Mouse,Israel,2,5,2,72.96
+Headphones,Qatar,3,5,6,90.72
+Laptop,Yemen,3,2,1,1365.53
+Laptop,Syrian Arab Republic,3,4,5,1447.53
+Mouse,Saint Martin,3,3,1,75.04
+Tablet,Morocco,5,8,5,327.99
+Mouse,Antarctica (the territory South of 60 deg S),4,11,6,69.37
+Headphones,Zambia,5,5,6,78.86
+Printer,Korea,2,8,2,105.0
+Monitor,Guernsey,1,6,3,468.7
+Headphones,Mauritania,1,12,0,118.25
+Printer,Ireland,1,2,3,114.74
+Mouse,Maldives,2,4,3,81.47
+Keyboard,Ukraine,2,8,5,96.52
+Keyboard,Malawi,3,8,3,86.94
+Tablet,Korea,5,9,5,341.07
+Printer,Tokelau,5,9,3,96.14
+Mouse,Romania,2,9,0,71.56
+Smartphone,Andorra,2,3,6,375.75
+Smartphone,Hong Kong,1,1,3,422.65
+Laptop,San Marino,4,1,4,1367.31
+Printer,Falkland Islands (Malvinas),3,4,6,93.4
+Mouse,Philippines,2,3,6,77.86
+Mouse,Madagascar,5,11,6,73.87
+Laptop,Ecuador,4,12,4,1597.14
+Mouse,Netherlands,2,11,4,80.89
+Printer,Macao,5,12,0,111.01
+Laptop,Djibouti,2,7,5,1361.99
+Laptop,Mauritania,5,9,4,1223.95
+Smartphone,Afghanistan,5,1,6,375.35
+Mouse,Antigua and Barbuda,4,3,5,67.74
+Headphones,Maldives,3,8,6,91.73
+Monitor,Guadeloupe,5,4,2,440.43
+Laptop,Slovenia,1,5,1,1521.29
+Monitor,Togo,2,5,6,475.27
+Smartphone,Sudan,2,12,0,532.19
+Laptop,Nicaragua,4,7,5,1412.79
+Laptop,Solomon Islands,2,7,6,1448.42
+Laptop,Lesotho,5,3,1,1232.03
+Printer,Guatemala,5,6,6,96.81
+Laptop,Syrian Arab Republic,1,11,1,1793.89
+Monitor,Ukraine,2,11,2,481.16
+Smartphone,Thailand,1,2,3,424.27
+Keyboard,Syrian Arab Republic,4,4,1,101.47
+Printer,Zimbabwe,3,6,1,102.03
+Laptop,Antigua and Barbuda,3,2,6,1412.51
+Printer,Thailand,1,1,4,114.12
+Laptop,Qatar,2,1,6,1471.91
+Keyboard,French Polynesia,4,2,1,91.72
+Mouse,Saint Lucia,3,11,0,81.77
+Smartphone,Palau,3,10,1,383.68
+Printer,Lesotho,5,9,4,98.52
+Keyboard,Bahrain,4,11,6,112.42
+Monitor,Moldova,3,4,2,417.04
+Smartphone,Venezuela,4,11,2,452.02
+Keyboard,Burkina Faso,3,7,4,100.37
+Printer,Nepal,2,9,2,111.0
+Monitor,Dominican Republic,5,3,2,430.62
+Smartphone,Kiribati,3,4,6,357.72
+Laptop,Korea,2,11,1,1577.18
+Monitor,Heard Island and McDonald Islands,1,4,0,477.33
+Laptop,Belarus,1,12,3,1538.83
+Tablet,Egypt,1,9,3,448.87
+Tablet,Kenya,2,2,3,317.77
+Laptop,San Marino,4,10,0,1293.82
+Mouse,Myanmar,4,8,6,56.37
+Monitor,Latvia,5,10,1,462.04
+Mouse,Suriname,3,1,2,64.54
+Tablet,South Africa,4,2,2,356.81
+Monitor,Bangladesh,3,3,4,444.92
+Tablet,Mauritania,4,1,3,367.82
+Tablet,New Zealand,5,3,1,323.57
+Keyboard,Romania,4,9,3,96.98
+Printer,Pitcairn Islands,4,5,2,102.9
+Mouse,Madagascar,1,12,3,89.6
+Monitor,Germany,2,11,6,433.95
+Monitor,Barbados,1,1,5,405.06
+Mouse,Botswana,1,4,1,69.33
+Laptop,Trinidad and Tobago,1,9,4,1602.74
+Smartphone,Kenya,3,6,6,314.67
+Keyboard,Honduras,1,6,2,105.75
+Laptop,Tajikistan,2,10,5,1281.39
+Headphones,Turkmenistan,2,10,5,92.52
+Monitor,Benin,1,2,0,439.75
+Smartphone,Antarctica (the territory South of 60 deg S),1,1,3,375.55
+Smartphone,Afghanistan,5,11,6,431.18
+Printer,Turkey,4,2,0,91.11
+Smartphone,Macao,3,2,2,337.94
+Monitor,Australia,5,6,1,481.25
+Smartphone,Montenegro,4,3,5,392.44
+Headphones,Maldives,2,11,0,119.19
+Headphones,Tajikistan,4,7,1,88.29
+Printer,Vanuatu,3,7,0,110.32
+Mouse,Serbia,4,12,2,77.04
+Mouse,Western Sahara,2,6,0,66.42
+Printer,North Macedonia,1,7,2,115.65
+Printer,Kazakhstan,1,5,2,105.46
+Tablet,Nicaragua,4,1,4,392.65
+Keyboard,Estonia,5,9,4,95.86
+Keyboard,Tanzania,5,8,6,81.09
+Keyboard,Finland,5,11,6,96.69
+Tablet,Trinidad and Tobago,3,12,6,457.18
+Printer,Grenada,4,8,1,84.54
+Tablet,Svalbard & Jan Mayen Islands,5,8,0,373.43
+Monitor,Micronesia,2,5,1,471.01
+Keyboard,Israel,5,7,2,94.73
+Tablet,Senegal,2,12,1,472.07
+Smartphone,San Marino,4,10,1,379.6
+Headphones,Benin,1,2,4,86.88
+Mouse,Philippines,4,1,5,66.61
+Laptop,Antarctica (the territory South of 60 deg S),1,10,6,1297.69
+Keyboard,Tokelau,5,8,0,93.94
+Smartphone,Korea,4,6,2,377.26
+Headphones,Faroe Islands,2,12,3,104.56
+Headphones,Greece,2,7,4,92.17
+Headphones,Western Sahara,1,12,6,97.22
+Headphones,New Zealand,1,12,1,103.92
+Laptop,Oman,3,8,5,1189.08
+Tablet,Cocos (Keeling) Islands,5,12,1,350.81
+Headphones,Dominican Republic,5,4,3,94.23
+Tablet,Northern Mariana Islands,1,9,5,340.76
+Mouse,Pitcairn Islands,1,9,6,66.86
+Smartphone,Russian Federation,1,12,3,520.7
+Laptop,Ireland,5,7,2,1311.28
+Monitor,Syrian Arab Republic,4,3,4,465.4
+Smartphone,Fiji,2,1,0,436.87
+Monitor,Guinea-Bissau,4,8,1,420.19
+Smartphone,Kuwait,5,4,3,352.05
+Laptop,San Marino,1,1,3,1386.34
+Monitor,Zimbabwe,2,1,2,441.27
+Keyboard,Holy See (Vatican City State),1,12,1,134.6
+Smartphone,Guadeloupe,5,5,3,415.39
+Smartphone,Guadeloupe,4,5,2,385.83
+Smartphone,Dominica,5,2,6,331.36
+Smartphone,Bahamas,1,12,6,484.41
+Headphones,Bermuda,3,10,5,84.16
+Laptop,Jamaica,1,1,1,1466.43
+Mouse,Grenada,1,10,0,66.19
+Tablet,Ghana,4,2,0,343.24
+Tablet,Pitcairn Islands,1,9,1,359.88
+Headphones,Belarus,3,4,3,89.17
+Laptop,Senegal,2,9,6,1459.34
+Laptop,Bahamas,1,8,5,1533.83
+Laptop,Myanmar,1,2,6,1416.21
+Keyboard,Fiji,3,6,1,108.77
+Headphones,Bulgaria,3,5,1,93.81
+Smartphone,Zambia,1,10,4,444.55
+Headphones,Nepal,4,4,5,87.3
+Monitor,British Indian Ocean Territory (Chagos Archipelago),3,8,2,403.48
+Headphones,Argentina,5,2,3,81.28
+Smartphone,Uruguay,1,8,2,437.55
+Mouse,Guinea-Bissau,5,10,0,61.16
+Headphones,Australia,3,6,2,98.68
+Headphones,Cambodia,1,6,1,91.66
+Headphones,Albania,4,11,5,102.45
+Printer,Sri Lanka,1,6,3,128.72
+Mouse,Tokelau,3,7,6,65.32
+Monitor,Bulgaria,5,5,4,407.04
+Printer,Bahamas,1,9,0,114.16
+Mouse,Niger,2,10,6,65.65
+Laptop,Suriname,5,7,4,1127.53
+Laptop,South Africa,5,5,1,1272.12
+Headphones,Ethiopia,1,5,5,92.2
+Mouse,Montserrat,4,1,4,60.96
+Smartphone,Brazil,5,4,3,340.83
+Monitor,Timor-Leste,5,6,5,379.99
+Monitor,Martinique,2,3,2,507.6
+Headphones,Antigua and Barbuda,2,8,2,104.12
+Monitor,Honduras,1,2,4,478.26
+Monitor,Bhutan,3,6,3,400.79
+Monitor,Korea,3,8,3,440.63
+Laptop,Ethiopia,1,6,6,1381.57
+Tablet,Malaysia,4,4,5,340.01
+Printer,Kuwait,1,5,2,100.71
+Headphones,Latvia,4,11,6,104.31
+Smartphone,Cuba,3,6,3,426.37
+Tablet,Benin,3,2,2,329.06
+Printer,France,2,2,1,103.68
+Laptop,Bulgaria,2,11,5,1547.0
+Laptop,Bulgaria,2,10,3,1319.31
+Laptop,Macao,5,6,6,1061.1
+Laptop,Yemen,3,4,0,1460.67
+Laptop,Seychelles,5,1,0,1243.43
+Smartphone,Portugal,1,1,4,442.91
+Headphones,Bangladesh,3,1,6,82.81
+Mouse,Seychelles,1,1,1,66.65
+Keyboard,Turkey,5,5,5,75.7
+Mouse,Solomon Islands,3,1,3,58.55
+Tablet,Senegal,3,8,0,422.06
+Tablet,Bangladesh,5,7,1,357.02
+Keyboard,Tuvalu,2,3,5,104.71
+Laptop,Greenland,2,3,6,1184.99
+Smartphone,British Indian Ocean Territory (Chagos Archipelago),2,1,6,430.48
+Mouse,Uruguay,5,6,6,64.2
+Laptop,Nigeria,5,1,3,1256.71
+Printer,Mauritania,3,8,0,97.69
+Headphones,Antarctica (the territory South of 60 deg S),3,2,6,91.68
+Keyboard,Congo,2,2,0,103.4
+Headphones,United States Virgin Islands,4,5,0,98.9
+Mouse,Nicaragua,3,1,6,70.59
+Keyboard,Indonesia,4,11,2,112.04
+Printer,Qatar,4,4,0,100.38
+Headphones,Maldives,4,7,1,105.4
+Tablet,Guernsey,5,6,2,369.79
+Smartphone,Australia,4,8,3,425.35
+Tablet,Iraq,5,8,1,343.91
+Tablet,Kyrgyz Republic,4,3,3,380.82
+Smartphone,Iraq,4,12,0,474.79
+Smartphone,Ethiopia,2,11,0,516.64
+Mouse,Cyprus,1,2,2,72.92
+Mouse,Mongolia,4,2,1,57.65
+Mouse,Belarus,5,9,4,59.43
+Keyboard,Colombia,5,7,0,107.18
+Smartphone,Maldives,1,11,0,574.72
+Mouse,Antarctica (the territory South of 60 deg S),4,1,1,66.27
+Mouse,Burundi,3,7,3,71.16
+Smartphone,Yemen,2,12,6,439.34
+Keyboard,Vietnam,4,1,4,88.66
+Monitor,Estonia,1,2,3,514.57
+Printer,Russian Federation,3,6,3,116.84
+Mouse,Cuba,3,8,4,71.27
+Keyboard,Bahamas,2,11,6,122.06
+Headphones,Switzerland,4,12,6,106.46
+Keyboard,Tokelau,1,7,0,105.79
+Printer,Serbia,4,6,6,102.95
+Tablet,Ireland,3,8,6,388.3
+Smartphone,Antarctica (the territory South of 60 deg S),2,12,2,441.9
+Tablet,Tokelau,1,4,2,410.3
+Laptop,Vanuatu,5,8,5,1423.19
+Headphones,Congo,1,8,4,95.43
+Monitor,Holy See (Vatican City State),5,5,1,423.71
+Printer,Moldova,5,4,2,90.17
+Smartphone,Montserrat,4,2,0,377.72
+Monitor,Guadeloupe,1,12,2,634.78
+Smartphone,Angola,3,1,3,364.69
+Headphones,Trinidad and Tobago,1,12,2,119.7
+Smartphone,Korea,3,12,1,476.01
+Smartphone,Solomon Islands,5,10,2,351.81
+Laptop,Cuba,1,3,3,1609.14
+Mouse,Croatia,2,8,3,65.82
+Tablet,Qatar,4,8,3,356.33
+Headphones,Jersey,1,5,2,110.78
+Laptop,Singapore,4,8,1,1264.24
+Headphones,Saint Helena,2,10,5,101.39
+Headphones,Yemen,3,2,3,100.42
+Tablet,Falkland Islands (Malvinas),3,4,2,390.38
+Printer,Qatar,4,6,5,86.14
+Printer,Cape Verde,3,6,2,97.59
+Printer,Guernsey,3,12,5,117.88
+Mouse,Indonesia,1,2,1,73.6
+Keyboard,Antarctica (the territory South of 60 deg S),4,2,3,104.55
+Printer,Belarus,4,9,1,85.65
+Monitor,Bangladesh,5,12,6,411.61
+Mouse,Benin,1,6,1,63.03
+Mouse,Macao,4,10,3,62.87
+Mouse,Ecuador,3,7,0,71.31
+Keyboard,San Marino,1,3,0,99.82
+Mouse,Spain,2,7,2,65.84
+Smartphone,Germany,5,10,0,329.33
+Tablet,Jamaica,5,1,1,311.51
+Mouse,Mexico,1,12,0,76.75
+Keyboard,Nicaragua,5,8,3,99.59
+Headphones,Korea,2,9,5,90.53
+Headphones,Haiti,3,12,4,108.34
+Headphones,Bahamas,5,10,6,77.23
+Laptop,Myanmar,1,9,0,1486.49
+Mouse,Nepal,4,7,4,64.86
+Monitor,Tokelau,3,7,3,474.76
+Laptop,Japan,3,4,5,1231.63
+Mouse,Lao People's Democratic Republic,4,6,0,62.72
+Smartphone,Russian Federation,1,6,6,461.14
+Mouse,Iraq,1,7,3,86.06
+Tablet,Senegal,1,7,3,442.0
+Mouse,Cameroon,2,8,0,79.36
+Laptop,Ecuador,3,10,1,1252.32
+Headphones,Antigua and Barbuda,1,6,0,103.13
+Monitor,Zimbabwe,4,9,6,440.89
+Mouse,Tanzania,5,6,1,57.66
+Headphones,Grenada,4,5,4,86.12
+Mouse,Western Sahara,3,4,0,66.27
+Laptop,Estonia,4,1,6,1201.19
+Keyboard,Cyprus,4,11,1,112.48
+Smartphone,Samoa,1,5,2,432.87
+Headphones,El Salvador,4,6,2,95.8
+Printer,Maldives,5,6,2,101.38
+Headphones,Namibia,1,11,4,112.07
+Keyboard,Tajikistan,2,4,4,103.99
+Mouse,Korea,1,8,6,68.29
+Printer,Nigeria,5,12,4,123.88
+Headphones,Philippines,3,4,4,91.1
+Smartphone,Malawi,1,2,4,395.58
+Smartphone,Antigua and Barbuda,4,4,3,407.1
+Smartphone,Congo,2,3,5,417.76
+Smartphone,Montenegro,1,3,0,470.93
+Printer,Syrian Arab Republic,2,11,0,125.24
+Mouse,Algeria,4,4,2,66.97
+Monitor,Bermuda,5,7,0,417.29
+Keyboard,Germany,5,10,3,84.41
+Headphones,Tanzania,5,8,6,72.99
+Monitor,Seychelles,4,2,3,375.23
+Tablet,Bermuda,2,4,6,379.8
+Printer,Montserrat,1,9,5,96.15
+Laptop,Grenada,3,12,4,1485.33
+Headphones,Kiribati,1,10,0,90.38
+Printer,Northern Mariana Islands,5,8,5,84.1
+Keyboard,Grenada,5,9,6,86.63
+Headphones,Netherlands,3,10,0,90.65
+Mouse,Hungary,5,10,2,59.31
+Monitor,Yemen,5,10,4,424.71
+Headphones,Macao,1,8,0,93.24
+Tablet,Spain,3,4,2,358.58
+Tablet,Nepal,5,9,4,346.1
+Monitor,South Africa,5,8,2,399.36
+Printer,Uganda,2,2,2,99.05
+Tablet,Syrian Arab Republic,2,3,0,453.63
+Laptop,Qatar,3,7,1,1527.75
+Printer,Tuvalu,4,1,6,103.06
+Keyboard,Turkey,3,5,2,90.15
+Mouse,Turkmenistan,4,12,3,78.16
+Keyboard,United States Minor Outlying Islands,3,4,3,102.9
+Headphones,Saint Barthelemy,2,3,3,83.42
+Monitor,Cyprus,2,1,0,506.42
+Monitor,Namibia,1,12,3,509.89
+Mouse,Kyrgyz Republic,3,11,3,84.94
+Keyboard,Bhutan,4,4,1,97.69
+Headphones,Maldives,4,2,6,84.11
+Printer,Cape Verde,3,10,5,98.4
+Laptop,Trinidad and Tobago,5,11,1,1577.62
+Monitor,Indonesia,5,12,1,470.5
+Monitor,Svalbard & Jan Mayen Islands,1,1,6,462.29
+Monitor,Fiji,3,5,0,441.46
+Laptop,Kuwait,4,8,5,1425.65
+Printer,Suriname,5,2,6,84.54
+Keyboard,Libyan Arab Jamahiriya,1,3,2,95.81
+Tablet,Solomon Islands,2,3,0,365.87
+Smartphone,Guernsey,1,4,2,408.46
+Monitor,New Zealand,2,4,0,450.67
+Laptop,Germany,3,1,0,1283.66
+Tablet,Colombia,5,11,2,403.35
+Keyboard,Qatar,5,3,3,103.13
+Laptop,Cuba,1,2,3,1489.46
+Tablet,Mexico,3,8,4,375.09
+Headphones,Bosnia and Herzegovina,5,6,3,91.1
+Laptop,Suriname,3,8,3,1261.75
+Smartphone,Serbia,5,9,3,395.87
+Smartphone,Qatar,1,11,6,467.97
+Laptop,Niue,2,5,3,1518.66
+Keyboard,Israel,4,6,3,108.92
+Headphones,Andorra,2,10,3,93.88
+Mouse,Iraq,3,1,2,74.85
+Headphones,Bahamas,2,1,0,102.51
+Headphones,Saint Barthelemy,2,7,3,89.95
+Smartphone,Guernsey,4,9,2,399.3
+Keyboard,Cuba,3,11,0,121.01
+Tablet,Qatar,1,10,4,381.25
+Tablet,Tokelau,5,1,5,286.06
+Monitor,Guadeloupe,2,1,0,452.69
+Monitor,Antigua and Barbuda,1,8,3,484.26
+Monitor,Antigua and Barbuda,1,11,0,575.01
+Tablet,Samoa,4,11,0,464.01
+Mouse,Greece,5,2,5,58.57
+Smartphone,Israel,3,4,5,390.24
+Keyboard,Qatar,3,5,4,102.14
+Smartphone,Palestinian Territory,2,6,6,447.64
+Tablet,Reunion,1,9,5,372.0
+Printer,Ethiopia,5,1,5,89.04
+Headphones,United States Minor Outlying Islands,3,8,2,89.08
+Keyboard,Gibraltar,4,4,0,105.81
+Smartphone,Tokelau,4,2,5,348.23
+Monitor,Thailand,5,10,6,397.87
+Monitor,Iraq,5,5,3,455.7
+Headphones,Bermuda,5,5,2,86.29
+Laptop,Korea,1,9,5,1326.07
+Tablet,Saint Martin,3,3,2,395.53
+Tablet,Mauritania,2,10,5,363.31
+Monitor,Saint Kitts and Nevis,1,4,2,534.52
+Headphones,Syrian Arab Republic,2,6,6,106.69
+Keyboard,Bangladesh,1,1,0,97.59
+Mouse,Cyprus,2,5,0,75.4
+Mouse,Angola,4,9,6,64.13
+Tablet,Korea,3,4,2,345.01
+Keyboard,South Africa,3,8,2,105.3
+Mouse,Gibraltar,5,2,3,64.81
+Printer,Guadeloupe,5,9,6,104.95
+Headphones,Martinique,3,5,4,102.11
+Laptop,Cocos (Keeling) Islands,5,3,3,1121.32
+Headphones,Saint Vincent and the Grenadines,2,10,3,89.06
+Laptop,Kiribati,2,5,1,1336.46
+Tablet,San Marino,4,5,6,334.32
+Monitor,North Macedonia,4,6,3,453.31
+Mouse,Nicaragua,2,10,0,68.89
+Smartphone,Madagascar,4,10,0,423.25
+Mouse,Maldives,1,4,3,74.93
+Tablet,Tunisia,5,12,1,411.97
+Mouse,Qatar,4,2,1,66.43
+Mouse,Georgia,3,12,0,74.7
+Keyboard,Uruguay,4,10,4,102.62
+Keyboard,Solomon Islands,1,11,5,120.53
+Mouse,El Salvador,1,1,0,68.34
+Keyboard,Estonia,5,4,0,99.28
+Printer,Philippines,4,12,5,118.97
+Monitor,Mayotte,1,2,1,519.49
+Keyboard,Comoros,3,1,5,102.79
+Monitor,Andorra,1,9,1,436.23
+Laptop,Moldova,4,8,0,1188.56
+Laptop,Russian Federation,5,8,0,1466.25
+Mouse,Dominica,2,11,4,82.41
+Smartphone,United Arab Emirates,2,1,4,389.51
+Monitor,Oman,3,8,3,379.16
+Headphones,Mauritius,5,9,5,72.87
+Laptop,Seychelles,2,8,0,1364.2
+Smartphone,Isle of Man,4,6,5,325.99
+Monitor,Macao,4,4,0,415.3
+Tablet,Turks and Caicos Islands,3,5,4,341.57
+Mouse,Cuba,1,8,0,68.44
+Monitor,Colombia,3,7,3,459.61
+Laptop,Namibia,3,4,3,1284.17
+Headphones,United States Minor Outlying Islands,4,9,2,87.36
+Laptop,Macao,5,11,0,1519.65
+Tablet,Uganda,3,12,0,391.01
+Mouse,Bulgaria,2,3,1,72.65
+Printer,San Marino,5,6,0,91.16
+Headphones,Tanzania,1,11,4,95.64
+Headphones,Pakistan,1,8,0,98.23
+Printer,Germany,5,5,6,77.16
+Keyboard,Uganda,5,3,2,78.65
+Keyboard,Venezuela,3,7,0,105.62
+Printer,Timor-Leste,2,10,5,93.69
+Tablet,Botswana,4,8,4,388.29
+Laptop,India,5,8,6,1192.7
+Smartphone,Tokelau,2,11,6,437.45
+Keyboard,Falkland Islands (Malvinas),3,9,2,98.44
+Laptop,Antigua and Barbuda,2,5,4,1540.77
+Tablet,Guernsey,5,3,6,341.08
+Monitor,Nepal,5,4,2,459.23
+Headphones,Saint Helena,4,1,3,95.4
+Smartphone,Netherlands Antilles,1,4,0,428.39
+Headphones,Israel,1,9,3,98.68
+Mouse,Eritrea,5,9,1,62.33
+Headphones,Belarus,4,2,1,85.68
+Smartphone,Algeria,3,12,2,439.29
+Mouse,Christmas Island,2,4,2,67.92
+Printer,China,2,1,3,106.84
+Monitor,South Africa,1,7,2,453.97
+Tablet,Bulgaria,1,6,5,371.66
+Mouse,Guernsey,4,9,0,65.06
+Tablet,Estonia,5,2,6,364.92
+Smartphone,Uruguay,5,12,0,434.15
+Headphones,Pakistan,2,10,1,99.32
+Printer,India,1,7,3,100.97
+Mouse,Saint Barthelemy,5,3,1,57.9
+Headphones,Belarus,2,9,6,77.52
+Printer,Lithuania,2,9,3,108.38
+Monitor,Jersey,1,12,0,577.6
+Headphones,Trinidad and Tobago,5,1,2,92.23
+Tablet,Guinea-Bissau,4,1,5,331.37
+Keyboard,Cuba,2,5,0,107.66
+Smartphone,Mauritania,1,8,2,409.24
+Printer,Central African Republic,4,4,0,85.61
+Mouse,Bulgaria,3,1,0,70.11
+Laptop,Trinidad and Tobago,4,8,3,1370.98
+Laptop,Germany,3,2,0,1265.15
+Laptop,Martinique,3,4,1,1345.43
+Printer,Montserrat,4,9,0,93.82
+Smartphone,El Salvador,2,6,1,435.17
+Keyboard,Bahamas,2,12,6,129.53
+Smartphone,Guernsey,3,10,4,395.35
+Smartphone,Namibia,4,12,1,455.54
+Monitor,Netherlands Antilles,3,7,0,443.96
+Printer,Mauritius,3,11,1,106.91
+Laptop,Serbia,2,8,2,1321.94
+Monitor,Hong Kong,1,7,2,477.64
+Monitor,Ireland,3,7,4,487.61
+Monitor,Estonia,4,4,6,421.62
+Tablet,Ethiopia,2,4,3,374.26
+Mouse,Argentina,3,10,3,61.56
+Monitor,Guernsey,2,9,6,454.02
+Monitor,North Macedonia,3,8,4,473.54
+Printer,Suriname,5,9,6,77.75
+Keyboard,Ireland,2,6,4,98.83
+Mouse,Gibraltar,4,3,3,70.1
+Printer,El Salvador,2,4,4,108.75
+Smartphone,United States of America,3,7,6,387.09
+Headphones,Belarus,2,10,3,91.99
+Smartphone,Sao Tome and Principe,2,4,3,402.9
+Printer,Madagascar,5,1,4,107.37
+Headphones,Malaysia,2,9,5,78.14
+Laptop,San Marino,4,10,5,1073.25
+Monitor,Grenada,5,1,6,335.06
+Smartphone,Malaysia,1,1,5,344.87
+Tablet,Zimbabwe,2,11,6,435.48
+Printer,Sri Lanka,2,6,3,121.67
+Smartphone,Tokelau,2,5,6,392.49
+Smartphone,Greenland,2,5,6,389.76
+Printer,Samoa,4,6,0,103.74
+Laptop,Christmas Island,3,7,2,1267.17
+Printer,Anguilla,1,6,4,103.88
+Smartphone,Togo,5,5,1,345.0
+Laptop,Morocco,5,3,2,1224.81
+Smartphone,Germany,4,6,4,347.08
+Printer,Germany,1,5,4,94.2
+Mouse,Pakistan,5,5,3,67.47
+Printer,Bermuda,5,11,1,116.75
+Monitor,Timor-Leste,3,6,0,467.83
+Monitor,Lesotho,4,12,2,476.34
+Tablet,Netherlands Antilles,4,10,4,417.08
+Printer,Saudi Arabia,2,2,0,109.34
+Mouse,Timor-Leste,3,2,1,75.56
+Tablet,Latvia,2,9,4,428.18
+Headphones,Tokelau,2,2,2,93.38
+Smartphone,Turkey,3,9,2,374.04
+Tablet,Tanzania,3,10,4,359.88
+Tablet,Turkey,5,1,5,327.28
+Keyboard,Tokelau,5,3,4,101.58
+Monitor,Germany,2,6,2,411.19
+Monitor,Turkey,3,9,3,416.68
+Keyboard,Northern Mariana Islands,4,11,6,104.83
+Mouse,Ecuador,4,5,6,70.97
+Mouse,Namibia,3,12,1,77.86
+Tablet,French Polynesia,4,7,6,328.51
+Headphones,Romania,3,5,6,84.25
+Keyboard,Cyprus,1,2,6,105.12
+Headphones,Ecuador,2,7,3,103.99
+Printer,Uruguay,3,1,4,111.72
+Printer,Isle of Man,5,2,4,94.75
+Laptop,Timor-Leste,4,5,6,1222.32
+Monitor,Myanmar,5,12,2,424.67
+Laptop,Zimbabwe,1,4,2,1507.31
+Printer,Brunei Darussalam,3,6,6,105.92
+Tablet,Turkey,1,10,6,333.73
+Tablet,Mexico,2,2,0,398.28
+Headphones,Philippines,5,7,2,93.2
+Monitor,Reunion,5,1,0,424.05
+Monitor,Kazakhstan,1,11,1,563.27
+Keyboard,Romania,3,11,6,114.91
+Headphones,Antarctica (the territory South of 60 deg S),2,3,5,85.1
+Headphones,Nicaragua,3,10,2,98.27
+Laptop,Afghanistan,2,6,0,1505.34
+Printer,French Polynesia,1,2,6,100.29
+Keyboard,Bulgaria,1,4,5,85.69
+Keyboard,Algeria,5,11,0,101.12
+Keyboard,Namibia,1,5,2,106.22
+Smartphone,Germany,5,7,3,312.32
+Smartphone,Nigeria,5,7,0,430.44
+Smartphone,Nepal,4,11,4,449.68
+Printer,Serbia,2,9,2,105.87
+Keyboard,South Africa,4,6,2,96.99
+Mouse,Germany,1,9,1,63.2
+Mouse,Northern Mariana Islands,1,7,1,69.97
+Keyboard,Greece,4,9,2,95.6
+Keyboard,Oman,5,6,6,89.28
+Headphones,San Marino,5,6,4,89.12
+Tablet,Austria,2,6,0,385.45
+Monitor,Niger,2,6,0,490.35
+Tablet,Germany,5,10,5,314.0
+Smartphone,Slovenia,3,4,3,431.5
+Headphones,Philippines,3,10,2,88.43
+Monitor,Ecuador,2,8,1,480.27
+Tablet,Madagascar,4,5,6,372.96
+Mouse,Burundi,1,3,5,66.1
+Mouse,Philippines,1,5,1,78.01
+Mouse,Montenegro,2,7,5,72.67
+Tablet,Lebanon,5,12,4,401.38
+Smartphone,Isle of Man,2,11,0,457.76
+Keyboard,Tajikistan,3,9,6,102.09
+Headphones,Dominican Republic,1,8,2,105.72
+Smartphone,Slovenia,4,10,5,351.29
+Mouse,Estonia,4,9,3,63.57
+Monitor,Singapore,1,7,3,498.4
+Monitor,United States of America,2,10,1,481.61
+Mouse,Ethiopia,4,9,3,68.37
+Monitor,Timor-Leste,3,7,6,473.74
+Laptop,Brazil,2,2,0,1490.25
+Tablet,Serbia,4,7,5,355.71
+Monitor,Central African Republic,3,2,4,412.73
+Tablet,Kuwait,4,8,6,391.58
+Tablet,Tajikistan,3,7,4,429.62
+Tablet,Egypt,1,1,2,410.63
+Monitor,Gibraltar,5,7,2,457.41
+Laptop,Vanuatu,3,2,3,1546.67
+Tablet,Panama,4,6,2,347.8
+Mouse,Seychelles,5,11,2,71.7
+Keyboard,Denmark,2,2,6,90.14
+Smartphone,Guernsey,1,11,3,534.96
+Printer,Suriname,2,2,6,92.28
+Laptop,Ethiopia,3,12,4,1442.55
+Keyboard,Belarus,5,10,4,89.77
+Smartphone,British Indian Ocean Territory (Chagos Archipelago),4,3,2,344.13
+Tablet,Cape Verde,2,9,2,369.0
+Tablet,Slovenia,2,11,6,411.59
+Monitor,India,5,5,5,341.49
+Headphones,Myanmar,3,10,4,93.52
+Printer,Guam,5,7,1,105.01
+Monitor,Samoa,2,5,3,475.77
+Laptop,Cuba,4,1,6,1333.93
+Headphones,Hong Kong,2,10,4,101.81
+Mouse,French Guiana,3,12,5,78.85
+Printer,Colombia,4,5,2,108.41
+Printer,Suriname,2,5,1,95.74
+Monitor,Armenia,5,10,3,387.75
+Keyboard,Martinique,3,4,1,113.89
+Keyboard,Uzbekistan,4,3,0,108.11
+Keyboard,Angola,5,1,4,94.13
+Keyboard,Brazil,4,1,5,89.13
+Headphones,Svalbard & Jan Mayen Islands,4,2,2,86.15
+Monitor,Syrian Arab Republic,2,2,0,512.33
+Smartphone,Cambodia,5,3,6,340.04
+Headphones,Madagascar,2,1,1,105.61
+Keyboard,Togo,5,4,4,91.25
+Tablet,Germany,5,5,5,314.7
+Headphones,Korea,5,2,3,81.88
+Tablet,Gibraltar,1,7,4,426.96
+Tablet,Greece,5,4,3,303.98
+Headphones,Ecuador,3,12,0,120.84
+Mouse,Bahamas,5,1,4,69.75
+Printer,Oman,4,5,6,82.4
+Smartphone,Uganda,3,4,2,384.27
+Monitor,Bangladesh,2,5,0,461.5
+Mouse,Bulgaria,2,4,3,66.94
+Tablet,Honduras,2,5,1,392.89
+Headphones,Angola,2,10,5,96.43
+Headphones,United Arab Emirates,3,2,6,87.29
+Tablet,Dominica,2,3,1,391.92
+Monitor,French Polynesia,3,9,5,409.98
+Smartphone,Guyana,5,7,1,391.71
+Printer,Ireland,3,6,2,108.91
+Tablet,Korea,1,9,5,358.38
+Monitor,Cocos (Keeling) Islands,1,5,4,403.21
+Printer,India,4,1,4,97.44
+Printer,El Salvador,3,1,5,105.63
+Keyboard,Holy See (Vatican City State),2,6,5,102.8
+Mouse,Chile,4,5,5,60.82
+Monitor,Bosnia and Herzegovina,3,6,6,438.26
+Keyboard,Slovenia,4,5,6,92.76
+Laptop,Mozambique,1,3,5,1194.09
+Printer,French Polynesia,2,11,5,104.81
+Monitor,San Marino,1,3,4,438.88
+Mouse,Eritrea,5,12,6,61.22
+Smartphone,Bahamas,5,8,5,364.39
+Smartphone,Slovenia,5,3,3,414.82
+Mouse,Singapore,4,7,3,70.41
+Laptop,Trinidad and Tobago,3,10,4,1429.6
+Laptop,Monaco,4,4,3,1311.23
+Mouse,Trinidad and Tobago,1,5,5,75.66
+Keyboard,United States of America,1,1,6,108.59
+Mouse,Latvia,1,8,5,70.8
+Keyboard,Fiji,3,3,1,96.47
+Printer,Macao,1,12,0,116.07
+Tablet,Nicaragua,2,5,0,429.88
+Keyboard,Bhutan,4,12,0,103.23
+Printer,Serbia,1,9,2,100.79
+Headphones,Belarus,3,7,4,86.64
+Mouse,Syrian Arab Republic,3,5,4,68.64
+Tablet,Western Sahara,4,11,1,417.91
+Keyboard,Portugal,4,6,1,116.2
+Tablet,Pakistan,2,12,4,472.92
+Monitor,Belarus,5,6,5,376.18
+Mouse,Guyana,5,10,6,63.37
+Mouse,Romania,3,4,4,64.12
+Keyboard,Montserrat,5,12,2,102.23
+Monitor,Ukraine,5,12,4,459.52
+Smartphone,Ireland,3,11,2,500.59
+Tablet,Saint Lucia,3,6,5,371.88
+Headphones,Chile,2,7,5,85.91
+Headphones,Syrian Arab Republic,2,10,2,106.66
+Headphones,Bahamas,1,5,3,106.83
+Headphones,Kuwait,4,4,6,86.61
+Mouse,Poland,5,8,4,67.36
+Keyboard,Tanzania,3,7,0,84.17
+Keyboard,Brunei Darussalam,2,6,1,111.15
+Keyboard,Faroe Islands,2,1,6,99.26
+Tablet,Cuba,1,9,1,448.37
+Printer,Senegal,5,7,6,97.4
+Headphones,Ukraine,3,4,1,85.27
+Headphones,Hungary,4,5,1,77.61
+Laptop,South Africa,4,2,0,1257.27
+Tablet,Timor-Leste,1,2,6,375.18
+Laptop,Spain,3,7,4,1202.11
+Keyboard,Egypt,1,3,1,116.74
+Monitor,Macao,1,5,0,453.26
+Tablet,Sri Lanka,4,7,3,375.84
+Printer,Sweden,3,12,3,102.99
+Mouse,Poland,2,4,1,65.91
+Keyboard,Ukraine,1,8,1,103.03
+Smartphone,Suriname,1,4,3,393.21
+Mouse,Brazil,2,3,1,72.72
+Tablet,Thailand,2,9,6,361.21
+Printer,Honduras,1,6,1,110.16
+Mouse,Monaco,4,3,3,70.3
+Printer,Ghana,2,12,6,109.94
+Tablet,Philippines,4,4,2,372.36
+Smartphone,Madagascar,2,6,4,443.1
+Smartphone,Canada,3,7,6,411.62
+Smartphone,Nepal,5,12,2,447.02
+Laptop,Ecuador,3,8,4,1511.42
+Laptop,El Salvador,5,8,2,1445.9
+Keyboard,Vanuatu,1,12,4,134.94
+Printer,Kiribati,2,6,3,87.4
+Tablet,Panama,5,11,4,371.48
+Tablet,Monaco,4,8,4,371.31
+Tablet,Bermuda,4,5,1,328.99
+Laptop,Armenia,5,11,2,1567.93
+Monitor,Brazil,3,9,2,435.92
+Tablet,Swaziland,5,9,2,290.23
+Tablet,Hungary,5,7,4,326.41
+Printer,Nepal,5,10,4,104.6
+Smartphone,Angola,3,8,3,382.21
+Tablet,Cook Islands,2,1,4,426.36
+Keyboard,Bahamas,1,12,1,128.75
+Smartphone,Syrian Arab Republic,5,10,0,424.84
+Mouse,Greece,5,8,4,60.97
+Monitor,Bangladesh,3,8,4,445.1
+Mouse,Qatar,4,4,0,70.91
+Smartphone,Palestinian Territory,4,10,0,414.54
+Mouse,Gabon,3,10,5,69.92
+Monitor,Egypt,1,4,1,498.91
+Tablet,Andorra,3,2,5,339.56
+Laptop,Hong Kong,1,9,4,1508.84
+Laptop,Thailand,4,8,6,1250.15
+Tablet,Slovenia,5,12,0,389.42
+Printer,Ecuador,2,6,5,106.31
+Keyboard,Romania,1,11,3,119.11
+Laptop,Palau,1,5,5,1227.64
+Smartphone,Niger,3,3,1,416.4
+Mouse,Brazil,2,12,4,84.06
+Mouse,Christmas Island,1,3,1,70.07
+Monitor,Angola,4,11,4,548.45
+Monitor,Colombia,2,4,1,531.11
+Laptop,Saint Helena,4,1,2,1332.31
+Monitor,Palestinian Territory,2,7,4,498.33
+Mouse,Tonga,1,4,2,70.13
+Printer,Eritrea,2,9,0,101.73
+Smartphone,Antarctica (the territory South of 60 deg S),2,3,5,359.16
+Tablet,Grenada,5,6,2,309.34
+Mouse,British Indian Ocean Territory (Chagos Archipelago),3,4,3,74.87
+Monitor,China,5,3,1,443.13
+Headphones,Timor-Leste,1,11,5,119.04
+Printer,Malaysia,2,9,3,106.92
+Smartphone,Ecuador,1,3,3,475.64
+Mouse,Libyan Arab Jamahiriya,2,2,5,67.22
+Mouse,Guinea-Bissau,5,10,3,64.82
+Tablet,Montenegro,4,5,1,387.52
+Headphones,Eritrea,2,11,6,102.1
+Laptop,Macao,5,7,2,1263.92
+Tablet,Latvia,3,6,2,394.04
+Laptop,Bangladesh,4,7,2,1130.91
+Headphones,Brazil,2,8,0,106.99
+Keyboard,Trinidad and Tobago,4,7,0,113.0
+Monitor,Holy See (Vatican City State),5,8,1,424.45
+Keyboard,Samoa,1,7,0,116.05
+Laptop,Grenada,5,1,0,1189.39
+Keyboard,El Salvador,3,2,2,122.53
+Laptop,Poland,4,1,6,1218.98
+Laptop,Greece,4,3,1,1208.66
+Laptop,Tokelau,5,7,2,1231.24
+Laptop,Turks and Caicos Islands,4,3,3,1283.73
+Mouse,Qatar,4,6,6,61.57
+Printer,Bangladesh,5,9,2,89.85
+Printer,Korea,2,2,4,118.75
+Keyboard,Christmas Island,2,8,6,96.79
+Mouse,Thailand,3,12,2,83.95
+Laptop,Turks and Caicos Islands,4,8,5,1154.48
+Headphones,Andorra,4,7,2,82.53
+Keyboard,Australia,2,3,5,111.55
+Printer,Trinidad and Tobago,4,7,5,99.89
+Keyboard,Mayotte,3,6,1,104.39
+Headphones,Falkland Islands (Malvinas),2,11,3,112.08
+Headphones,Romania,5,8,0,86.76
+Keyboard,Saint Martin,4,11,5,127.01
+Mouse,Russian Federation,3,1,2,72.64
+Smartphone,Saudi Arabia,5,11,4,430.42
+Monitor,Timor-Leste,5,5,1,414.98
+Tablet,Namibia,4,12,3,423.0
+Tablet,Solomon Islands,4,3,6,355.33
+Tablet,Bulgaria,3,8,0,373.04
+Tablet,Ukraine,4,6,6,299.67
+Keyboard,Andorra,4,4,3,89.53
+Tablet,Austria,4,9,1,361.92
+Laptop,Falkland Islands (Malvinas),1,11,5,1706.76
+Laptop,United Arab Emirates,1,3,2,1513.51
+Smartphone,Turkey,3,3,0,342.22
+Tablet,Romania,2,5,3,375.86
+Keyboard,Uganda,5,6,0,87.76
+Keyboard,Qatar,2,12,6,115.02
+Tablet,Estonia,2,2,5,396.21
+Mouse,Australia,2,1,6,66.72
+Headphones,Spain,1,7,3,91.89
+Tablet,United States of America,4,12,6,414.46
+Mouse,United States Minor Outlying Islands,4,9,0,65.87
+Laptop,Eritrea,5,12,4,1393.09
+Tablet,Guernsey,4,5,4,333.14
+Printer,Guatemala,5,1,3,90.17
+Keyboard,Ireland,1,3,4,117.21
+Monitor,Turkmenistan,4,2,1,453.59
+Keyboard,Cape Verde,3,4,5,89.92
+Smartphone,Saint Martin,3,8,1,395.88
+Mouse,Armenia,2,1,4,67.02
+Monitor,Russian Federation,2,6,4,429.92
+Keyboard,Heard Island and McDonald Islands,2,10,5,93.0
+Headphones,Honduras,3,7,3,93.88
+Monitor,Comoros,4,8,1,515.06
+Keyboard,Guernsey,5,4,0,109.68
+Laptop,Tonga,3,3,4,1410.29
+Printer,Bangladesh,4,1,1,87.44
+Mouse,Ghana,3,3,0,67.56
+Mouse,Syrian Arab Republic,4,4,2,70.9
+Monitor,Bermuda,5,1,3,405.99
+Monitor,Heard Island and McDonald Islands,3,4,0,441.0
+Keyboard,United Arab Emirates,5,10,0,94.29
+Tablet,Turks and Caicos Islands,1,11,5,403.43
+Headphones,Liechtenstein,1,9,0,97.55
+Laptop,Niger,3,8,6,1369.36
+Printer,Guernsey,3,9,3,101.05
+Smartphone,Dominican Republic,1,8,1,442.24
+Smartphone,Macao,2,7,5,363.42
+Smartphone,Chile,1,1,0,371.31
+Smartphone,Comoros,4,1,5,383.75
+Headphones,India,4,12,2,98.17
+Tablet,Afghanistan,4,4,6,334.65
+Laptop,Moldova,4,10,5,1141.16
+Headphones,Suriname,3,1,6,82.63
+Headphones,Spain,1,2,1,93.86
+Keyboard,Poland,2,11,3,112.84
+Monitor,Haiti,5,5,4,386.6
+Monitor,Pitcairn Islands,3,4,2,459.46
+Laptop,Guinea-Bissau,3,8,1,1316.94
+Printer,Brazil,3,1,0,108.37
+Mouse,Bulgaria,1,8,6,64.4
+Smartphone,North Macedonia,3,7,5,366.58
+Keyboard,Bhutan,5,4,6,81.66
+Keyboard,Philippines,4,5,3,101.16
+Printer,Ethiopia,3,1,4,96.18
+Headphones,Reunion,2,9,5,90.17
+Laptop,Morocco,3,3,5,1177.31
+Mouse,Syrian Arab Republic,4,7,6,71.58
+Tablet,Timor-Leste,2,8,0,397.46
+Tablet,Algeria,3,12,1,408.72
+Tablet,Zimbabwe,4,5,4,353.61
+Tablet,Egypt,2,10,0,432.68
+Tablet,United States of America,2,11,3,478.66
+Keyboard,Kenya,2,8,6,92.97
+Mouse,Western Sahara,2,4,2,65.16
+Headphones,Tokelau,2,11,3,121.85
+Printer,Svalbard & Jan Mayen Islands,4,10,3,95.93
+Laptop,Guatemala,3,6,2,1370.33
+Keyboard,Grenada,4,4,5,84.76
+Printer,Bermuda,2,2,4,102.77
+Laptop,Saint Helena,3,1,6,1301.87
+Mouse,Tanzania,5,7,4,56.14
+Tablet,Aruba,5,1,0,358.24
+Tablet,Belarus,3,10,5,359.48
+Printer,Guatemala,1,2,4,110.15
+Keyboard,Tanzania,2,7,3,95.92
+Printer,Belarus,3,8,5,84.02
+Headphones,Gambia,2,3,6,88.5
+Headphones,Bulgaria,5,5,3,78.88
+Printer,Heard Island and McDonald Islands,1,9,2,96.07
+Smartphone,Tuvalu,4,5,5,378.02
+Printer,Montserrat,4,3,2,86.79
+Monitor,Guinea-Bissau,1,10,1,425.39
+Tablet,Romania,3,1,5,357.72
+Headphones,United States Minor Outlying Islands,2,4,6,86.85
+Tablet,Gabon,3,5,2,392.82
+Keyboard,Qatar,5,12,4,113.21
+Smartphone,Kiribati,3,9,6,353.48
+Headphones,New Zealand,5,4,5,79.23
+Laptop,San Marino,3,11,5,1341.25
+Tablet,Holy See (Vatican City State),3,9,0,408.28
+Keyboard,Gambia,4,2,2,99.58
+Mouse,Cyprus,5,4,4,70.0
+Monitor,Djibouti,4,4,3,447.21
+Printer,Togo,3,5,5,96.62
+Laptop,Lao People's Democratic Republic,3,12,0,1433.38
+Keyboard,Togo,2,7,1,100.38
+Mouse,Madagascar,3,8,6,75.68
+Keyboard,Guyana,5,1,4,101.21
+Laptop,Israel,5,6,0,1297.39
+Tablet,Isle of Man,4,10,1,362.54
+Tablet,Nepal,2,10,2,414.43
+Keyboard,Pakistan,3,5,4,105.45
+Mouse,Guadeloupe,5,2,5,66.77
+Mouse,Guyana,4,3,0,68.25
+Headphones,Western Sahara,4,11,0,93.33
+Monitor,Anguilla,2,10,4,453.22
+Laptop,Turkey,2,4,2,1363.27
+Laptop,Bahamas,2,8,3,1478.48
+Keyboard,Martinique,3,8,5,92.17
+Mouse,Netherlands Antilles,1,12,5,78.39
+Mouse,Angola,5,7,6,63.31
+Headphones,Comoros,5,4,6,86.96
+Keyboard,Estonia,1,7,5,108.37
+Keyboard,Switzerland,5,12,5,116.61
+Laptop,Finland,5,8,5,1088.55
+Keyboard,San Marino,5,5,3,83.19
+Keyboard,Zimbabwe,2,2,0,111.59
+Monitor,Colombia,4,6,2,480.67
+Mouse,Cyprus,2,10,5,73.15
+Laptop,Sao Tome and Principe,4,1,5,1198.33
+Monitor,Bangladesh,2,3,0,401.21
+Monitor,Kazakhstan,3,12,5,443.46
+Monitor,Burkina Faso,2,3,1,459.32
+Monitor,Turkey,1,3,4,434.22
+Printer,Niger,4,8,1,102.87
+Printer,Latvia,4,3,0,99.77
+Monitor,Ecuador,2,9,6,434.08
+Smartphone,Maldives,1,12,2,543.95
+Monitor,United States of America,1,4,6,436.33
+Mouse,British Indian Ocean Territory (Chagos Archipelago),5,9,1,64.76
+Headphones,Oman,4,3,2,81.27
+Keyboard,Hong Kong,1,2,1,106.5
+Laptop,Bhutan,1,12,1,1617.65
+Monitor,French Polynesia,4,4,3,446.18
+Laptop,Syrian Arab Republic,4,1,3,1355.6
+Smartphone,Denmark,1,12,1,447.21
+Monitor,Namibia,3,1,4,416.67
+Printer,Belarus,1,4,5,94.94
+Mouse,Madagascar,1,2,5,72.87
+Mouse,Western Sahara,4,7,1,56.45
+Laptop,Colombia,1,9,3,1668.4
+Monitor,Guam,4,1,6,429.4
+Headphones,Malta,2,12,1,122.1
+Laptop,Spain,1,3,6,1404.48
+Printer,Colombia,2,2,4,105.59
+Laptop,Poland,3,11,5,1349.11
+Printer,Hungary,5,9,0,93.33
+Keyboard,Gibraltar,5,4,2,99.8
+Mouse,Guadeloupe,2,7,3,73.39
+Keyboard,Burundi,4,2,6,105.42
+Printer,Western Sahara,5,12,5,99.35
+Mouse,Singapore,1,10,4,66.09
+Keyboard,Maldives,4,11,0,114.54
+Tablet,Antarctica (the territory South of 60 deg S),1,12,4,414.24
+Keyboard,Samoa,5,8,6,104.59
+Tablet,Greenland,5,5,2,383.26
+Mouse,Mexico,1,10,4,73.7
+Smartphone,Martinique,5,1,2,379.06
+Monitor,Guam,5,11,3,488.71
+Tablet,Bermuda,2,4,3,375.43
+Keyboard,Anguilla,3,3,0,91.63
+Mouse,South Africa,5,10,5,59.07
+Mouse,Portugal,1,8,0,75.06
+Printer,Palau,2,11,4,120.65
+Laptop,Montserrat,5,12,4,1258.38
+Tablet,Chile,1,12,4,432.03
+Headphones,Georgia,5,11,4,90.93
+Headphones,New Zealand,1,11,3,112.15
+Smartphone,Guam,1,1,0,437.41
+Smartphone,Timor-Leste,4,2,0,418.89
+Monitor,Gambia,3,11,5,475.07
+Headphones,Gibraltar,3,10,0,95.01
+Laptop,Uganda,4,2,4,1223.83
+Keyboard,Madagascar,3,5,2,119.05
+Smartphone,Antarctica (the territory South of 60 deg S),4,5,0,371.28
+Keyboard,Suriname,4,7,6,91.93
+Smartphone,El Salvador,4,12,4,479.63
+Smartphone,Barbados,1,3,2,388.31
+Smartphone,Syrian Arab Republic,4,1,0,452.92
+Keyboard,Congo,2,8,5,101.98
+Printer,Belarus,2,2,3,93.95
+Smartphone,Andorra,1,7,3,388.2
+Laptop,Germany,5,10,5,1019.95
+Tablet,Western Sahara,4,4,4,349.58
+Laptop,San Marino,3,1,2,1358.71
+Printer,Australia,2,10,0,115.61
+Monitor,Comoros,5,11,1,479.38
+Smartphone,Pitcairn Islands,2,10,0,413.32
+Headphones,Qatar,1,12,0,113.53
+Tablet,Trinidad and Tobago,4,11,5,448.95
+Printer,Central African Republic,2,3,3,99.58
+Smartphone,British Indian Ocean Territory (Chagos Archipelago),1,1,5,402.02
+Laptop,Greece,4,6,1,1232.63
+Mouse,Cook Islands,1,8,1,73.06
+Smartphone,Uganda,4,1,6,295.69
+Monitor,Kazakhstan,4,6,0,401.99
+Monitor,Uruguay,3,9,5,444.51
+Headphones,Burundi,2,8,1,101.12
+Headphones,Guam,4,6,1,94.4
+Keyboard,Reunion,5,6,4,94.68
+Mouse,Korea,1,6,5,69.82
+Headphones,Comoros,2,4,2,99.03
+Laptop,Angola,3,5,0,1448.31
+Laptop,Tuvalu,1,8,5,1368.23
+Monitor,Niger,2,9,6,441.08
+Headphones,Latvia,4,6,2,93.9
+Printer,Togo,2,3,4,100.36
+Mouse,Suriname,5,5,3,57.37
+Tablet,Samoa,5,11,4,410.47
+Smartphone,Germany,4,7,0,294.29
+Headphones,Bahamas,4,1,3,92.68
+Headphones,Korea,3,3,0,85.4
+Keyboard,Zimbabwe,4,3,1,103.22
+Keyboard,Hungary,4,10,4,83.65
+Tablet,Congo,4,5,1,403.37
+Mouse,Honduras,2,4,3,72.84
+Smartphone,Benin,4,11,6,401.68
+Mouse,Senegal,1,7,2,73.4
+Laptop,Benin,3,11,2,1369.67
+Monitor,Turkmenistan,4,5,0,405.94
+Keyboard,Georgia,3,7,2,85.39
+Printer,Tuvalu,4,2,4,102.59
+Tablet,Namibia,4,1,6,310.62
+Printer,Syrian Arab Republic,3,5,5,97.21
+Monitor,South Africa,3,4,6,418.12
+Headphones,Qatar,3,7,0,96.86
+Headphones,Brazil,3,6,6,89.17
+Keyboard,Hungary,5,8,0,87.32
+Headphones,Ecuador,5,5,5,80.02
+Monitor,Mexico,2,6,6,406.96
+Keyboard,Cambodia,2,5,6,95.05
+Tablet,Guernsey,1,10,4,414.49
+Headphones,Japan,5,4,0,73.53
+Keyboard,Greenland,2,5,3,114.77
+Mouse,Saint Lucia,4,2,6,61.16
+Printer,Kenya,5,3,5,80.23
+Smartphone,Guadeloupe,4,8,1,416.61
+Laptop,Turkmenistan,1,4,2,1548.84
+Monitor,Korea,5,1,6,436.91
+Headphones,Zimbabwe,3,10,3,97.16
+Smartphone,Qatar,4,6,2,392.84
+Keyboard,Korea,1,8,1,109.3
+Smartphone,Bahamas,3,10,4,423.52
+Monitor,New Zealand,2,11,6,490.75
+Headphones,San Marino,1,1,5,78.12
+Laptop,Burkina Faso,1,1,2,1565.02
+Monitor,Macao,4,1,4,454.92
+Headphones,Ireland,5,3,0,84.25
+Headphones,Philippines,2,3,6,89.79
+Keyboard,Cambodia,2,4,5,105.5
+Laptop,Holy See (Vatican City State),2,4,2,1572.19
+Monitor,Colombia,4,10,1,479.1
+Headphones,Tanzania,4,8,1,83.42
+Tablet,Bahamas,2,3,6,388.71
+Mouse,Andorra,5,9,2,60.81
+Mouse,Poland,4,12,4,72.79
+Printer,Saint Helena,4,12,4,120.55
+Mouse,Dominica,5,9,5,58.69
+Printer,Niger,4,9,1,98.71
+Keyboard,Venezuela,1,11,1,112.0
+Headphones,Svalbard & Jan Mayen Islands,3,12,0,113.86
+Smartphone,Puerto Rico,5,4,1,396.08
+Mouse,Korea,2,10,3,65.46
+Keyboard,Philippines,4,10,3,101.64
+Printer,Yemen,1,5,4,124.4
+Headphones,Yemen,1,5,5,91.11
+Keyboard,Colombia,3,7,6,107.19
+Printer,Jamaica,4,8,5,91.65
+Monitor,Lao People's Democratic Republic,3,6,1,357.69
+Keyboard,Turks and Caicos Islands,3,6,2,90.46
+Headphones,Saint Vincent and the Grenadines,1,9,2,94.99
+Laptop,French Guiana,2,2,2,1608.36
+Laptop,Maldives,3,5,2,1549.83
+Monitor,Guyana,4,3,3,463.35
+Tablet,Tokelau,2,9,4,396.7
+Tablet,Bulgaria,5,6,2,379.63
+Tablet,Uruguay,3,6,3,420.65
+Mouse,Saudi Arabia,2,10,4,73.73
+Smartphone,Holy See (Vatican City State),1,9,0,462.58
+Tablet,Turks and Caicos Islands,5,9,2,337.37
+Tablet,Isle of Man,2,6,4,394.78
+Tablet,Cameroon,2,10,6,402.3
+Monitor,Eritrea,5,4,6,375.35
+Laptop,Martinique,4,2,2,1441.31
+Tablet,Malaysia,2,9,5,343.08
+Keyboard,Burundi,5,8,0,100.05
+Smartphone,Lithuania,2,3,3,390.98
+Laptop,Palau,1,6,0,1407.16
+Printer,Trinidad and Tobago,4,7,5,101.49
+Mouse,Svalbard & Jan Mayen Islands,5,5,1,63.64
+Mouse,Philippines,3,7,5,68.76
+Mouse,South Africa,2,2,2,66.34
+Smartphone,Niger,5,11,5,410.18
+Monitor,Bosnia and Herzegovina,1,12,0,536.91
+Keyboard,Philippines,1,10,6,104.02
+Headphones,Eritrea,1,10,0,98.95
+Tablet,Belarus,3,4,2,380.38
+Tablet,Saint Lucia,1,5,3,453.05
+Mouse,Eritrea,4,8,2,61.2
+Keyboard,Serbia,2,5,4,101.83
+Tablet,Saint Lucia,1,9,1,421.45
+Laptop,Gibraltar,3,7,4,1412.7
+Mouse,Panama,1,4,4,69.06
+Keyboard,Mozambique,5,12,5,92.46
+Keyboard,Grenada,3,10,4,93.75
+Tablet,Belarus,1,11,5,419.14
+Monitor,Romania,1,2,4,459.61
+Headphones,Slovenia,5,12,2,96.71
+Printer,Nigeria,3,4,5,109.89
+Monitor,Latvia,3,8,3,490.35
+Printer,Saint Barthelemy,4,7,0,91.08
+Laptop,Tokelau,5,7,2,1251.99
+Tablet,Namibia,4,10,5,321.43
+Printer,Sweden,3,12,5,111.05
+Mouse,Lebanon,3,3,1,68.57
+Laptop,San Marino,1,5,6,1238.69
+Headphones,Guernsey,4,7,3,104.64
+Monitor,Pitcairn Islands,2,2,3,465.47
+Printer,Guernsey,1,1,1,113.22
+Tablet,Antigua and Barbuda,4,7,2,408.37
+Keyboard,Maldives,4,6,1,111.41
+Keyboard,Mexico,3,11,2,102.77
+Monitor,Cameroon,5,1,3,443.21
+Laptop,Greece,4,1,0,1151.64
+Printer,Philippines,4,7,3,103.2
+Monitor,Timor-Leste,3,12,1,536.31
+Headphones,Serbia,2,8,3,99.08
+Tablet,Egypt,1,6,0,420.69
+Mouse,Ethiopia,4,2,2,64.53
+Monitor,Bahrain,1,1,1,453.22
+Keyboard,Timor-Leste,1,12,5,129.34
+Mouse,Suriname,2,4,2,58.15
+Keyboard,Nepal,1,3,5,116.12
+Printer,Panama,4,8,0,96.7
+Mouse,Suriname,2,1,1,64.54
+Tablet,Samoa,3,1,4,409.44
+Smartphone,Turkey,1,6,4,396.96
+Laptop,Mozambique,2,2,3,1189.72
+Tablet,Yemen,1,10,3,423.08
+Tablet,Turkey,1,5,0,400.61
+Keyboard,Lesotho,5,2,5,98.8
+Tablet,Comoros,3,1,2,383.99
+Laptop,Mozambique,5,7,4,1157.95
+Headphones,Hungary,2,6,3,95.63
+Monitor,Djibouti,5,1,1,390.52
+Smartphone,Maldives,5,12,3,457.67
+Monitor,Turkey,2,10,5,404.62
+Smartphone,Trinidad and Tobago,4,2,2,392.35
+Keyboard,Turkmenistan,2,3,2,102.86
+Printer,United States Minor Outlying Islands,3,5,1,104.54
+Mouse,Turks and Caicos Islands,4,9,4,59.81
+Monitor,Nigeria,3,6,2,495.39
+Laptop,Serbia,1,7,0,1553.44
+Smartphone,Suriname,2,11,4,458.67
+Smartphone,Isle of Man,3,7,1,398.5
+Keyboard,Mauritius,5,6,5,81.64
+Monitor,Zambia,2,8,2,495.77
+Laptop,Bulgaria,3,3,6,1287.69
+Laptop,Comoros,3,12,6,1556.3
+Printer,Guam,4,2,0,98.96
+Keyboard,Russian Federation,4,1,6,97.45
+Keyboard,New Zealand,4,5,3,87.4
+Tablet,Austria,1,10,5,354.57
+Monitor,Slovenia,4,6,0,473.62
+Laptop,Nepal,2,11,0,1792.97
+Printer,Vanuatu,3,11,3,134.65
+Laptop,Libyan Arab Jamahiriya,3,6,4,1221.18
+Keyboard,Venezuela,3,7,4,103.99
+Headphones,Romania,2,9,0,92.52
+Monitor,Ukraine,5,4,4,372.71
+Headphones,Nicaragua,4,11,4,110.1
+Laptop,Congo,4,6,2,1497.1
+Printer,Greece,1,8,0,97.71
+Laptop,Nicaragua,4,9,5,1144.5
+Mouse,United States Minor Outlying Islands,4,4,0,60.83
+Headphones,Colombia,3,7,4,101.6
+Laptop,Philippines,2,10,6,1346.3
+Monitor,Egypt,4,2,5,435.0
+Printer,Tanzania,2,3,4,101.11
+Mouse,Saint Barthelemy,1,11,3,82.51
+Mouse,Christmas Island,1,9,5,62.66
+Monitor,Austria,5,6,3,420.2
+Monitor,Singapore,1,11,0,514.66
+Mouse,Maldives,5,2,1,68.59
+Laptop,Bangladesh,4,7,1,1202.17
+Headphones,Jamaica,4,5,0,91.63
+Monitor,Moldova,2,11,6,460.71
+Monitor,Argentina,4,3,0,403.43
+Keyboard,Namibia,1,11,0,128.44
+Smartphone,Belarus,1,3,6,408.57
+Headphones,Slovenia,1,8,2,98.22
+Tablet,Dominican Republic,1,4,5,406.94
+Printer,Eritrea,5,11,2,103.25
+Monitor,Honduras,1,8,0,482.48
+Headphones,Korea,5,9,2,87.4
+Laptop,Montserrat,5,3,6,1178.44
+Tablet,Brazil,2,6,2,370.58
+Headphones,French Guiana,4,12,2,117.1
+Keyboard,Senegal,4,7,3,106.79
+Mouse,Ukraine,2,12,3,78.51
+Smartphone,Thailand,2,1,4,438.54
+Printer,Yemen,5,1,0,102.18
+Headphones,Turks and Caicos Islands,1,9,4,85.67
+Headphones,Timor-Leste,1,4,4,99.64
+Keyboard,Yemen,3,6,0,108.16
+Laptop,Congo,3,3,5,1398.08
+Smartphone,Qatar,5,6,0,367.66
+Printer,United States Minor Outlying Islands,5,6,4,96.51
+Laptop,Syrian Arab Republic,3,1,2,1462.51
+Mouse,Bulgaria,3,8,5,65.13
+Tablet,San Marino,3,9,5,340.21
+Monitor,Liechtenstein,3,5,3,465.05
+Smartphone,French Guiana,4,9,3,356.48
+Monitor,Dominica,4,10,1,475.81
+Smartphone,Korea,2,5,2,413.92
+Smartphone,Holy See (Vatican City State),3,12,1,505.61
+Smartphone,Macao,2,1,4,430.2
+Smartphone,Indonesia,2,11,3,469.27
+Smartphone,Pakistan,5,4,4,399.92
+Monitor,Zimbabwe,5,9,4,413.09
+Laptop,Antarctica (the territory South of 60 deg S),3,6,6,1206.45
+Keyboard,Lebanon,3,1,1,95.66
+Laptop,Netherlands Antilles,1,7,1,1446.65
+Printer,Bahamas,3,3,1,104.52
+Headphones,Niue,1,12,1,121.88
+Tablet,El Salvador,5,2,6,364.04
+Headphones,Saudi Arabia,2,10,2,96.78
+Headphones,Lebanon,4,10,3,89.33
+Headphones,Mexico,4,2,3,84.92
+Laptop,Bangladesh,4,12,3,1452.18
+Monitor,Mexico,3,1,5,430.59
+Mouse,Suriname,5,4,6,56.37
+Mouse,Turks and Caicos Islands,3,7,3,64.89
+Printer,Afghanistan,1,5,6,111.8
+Monitor,Antarctica (the territory South of 60 deg S),2,1,4,436.44
+Smartphone,Korea,2,9,3,409.69
+Laptop,Trinidad and Tobago,1,8,6,1509.08
+Tablet,Haiti,2,2,4,383.0
+Headphones,Rwanda,1,4,1,106.42
+Mouse,Denmark,1,3,6,62.38
+Smartphone,Isle of Man,3,12,2,463.39
+Mouse,Andorra,5,8,5,56.22
+Tablet,Malawi,2,3,6,326.68
+Headphones,Belarus,2,8,6,73.78
+Monitor,Comoros,1,10,1,489.1
+Tablet,Mayotte,1,10,6,408.86
+Monitor,Antigua and Barbuda,2,8,0,441.23
+Monitor,Syrian Arab Republic,2,9,6,469.48
+Smartphone,United States Minor Outlying Islands,5,11,2,434.08
+Monitor,Swaziland,2,5,6,372.32
+Printer,Namibia,4,4,4,99.46
+Printer,French Guiana,2,1,2,107.4
+Printer,Saint Vincent and the Grenadines,4,12,5,104.49
+Tablet,Netherlands Antilles,1,9,6,391.69
+Smartphone,Sri Lanka,3,9,4,451.34
+Monitor,Samoa,4,11,0,558.97
+Monitor,Guinea-Bissau,3,5,1,439.34
+Tablet,Netherlands Antilles,4,3,0,378.74
+Mouse,Latvia,5,1,2,66.4
+Printer,Uganda,2,5,4,97.92
+Mouse,Sri Lanka,3,12,1,91.85
+Monitor,Syrian Arab Republic,5,4,1,458.42
+Keyboard,Brazil,1,2,4,117.58
+Headphones,Turkey,2,8,3,82.76
+Headphones,Turkey,5,3,0,85.51
+Headphones,Guadeloupe,4,11,4,109.28
+Tablet,Nepal,2,10,1,410.43
+Laptop,Central African Republic,2,10,6,1176.33
+Smartphone,Turks and Caicos Islands,5,2,2,343.99
+Tablet,Chile,2,2,2,368.79
+Monitor,Albania,1,5,2,450.54
+Smartphone,Saint Helena,3,1,1,385.6
+Keyboard,Lebanon,2,4,4,90.74
+Smartphone,Australia,3,7,6,407.3
+Headphones,Nepal,1,2,3,97.4
+Monitor,Mauritius,5,3,2,391.17
+Printer,Estonia,2,7,6,111.72
+Keyboard,Bahrain,1,11,4,125.1
+Laptop,Tokelau,4,2,6,1284.05
+Keyboard,Swaziland,4,3,5,83.46
+Laptop,New Zealand,3,4,1,1278.77
+Tablet,Suriname,2,2,4,363.16
+Headphones,Germany,2,5,4,78.92
+Printer,Bahamas,1,4,0,111.29
+Smartphone,Croatia,2,5,6,358.02
+Monitor,Benin,4,6,3,394.83
+Mouse,United States Minor Outlying Islands,1,1,0,72.87
+Laptop,Gibraltar,5,10,0,1450.18
+Smartphone,Djibouti,2,8,3,439.25
+Tablet,Turks and Caicos Islands,4,5,5,327.73
+Keyboard,San Marino,4,1,0,94.86
+Headphones,Northern Mariana Islands,4,3,0,78.97
+Keyboard,Tokelau,3,4,2,104.35
+Laptop,Singapore,2,7,5,1266.65
+Smartphone,Serbia,5,12,6,424.68
+Tablet,El Salvador,1,1,6,420.76
+Printer,Colombia,4,7,4,114.44
+Tablet,Guernsey,1,12,2,454.57
+Tablet,Congo,2,10,6,393.98
+Smartphone,Slovenia,2,2,3,404.34
+Smartphone,Greece,3,12,4,415.59
+Tablet,Nicaragua,2,7,6,403.31
+Headphones,Dominican Republic,1,12,5,115.65
+Printer,Nepal,1,8,6,101.49
+Keyboard,Lebanon,4,8,6,91.05
+Monitor,Ukraine,3,12,2,520.85
+Laptop,Thailand,1,8,5,1410.09
+Tablet,Israel,5,4,6,370.69
+Smartphone,Timor-Leste,4,8,5,386.02
+Keyboard,Canada,1,11,5,127.7
+Tablet,Madagascar,3,4,1,377.93
+Smartphone,Yemen,5,10,0,375.33
+Smartphone,Estonia,5,6,5,343.61
+Printer,Cook Islands,3,4,0,93.58
+Tablet,Finland,3,7,2,349.52
+Laptop,Armenia,3,7,0,1349.66
+Laptop,Antigua and Barbuda,1,5,3,1539.39
+Laptop,Comoros,3,8,0,1437.79
+Smartphone,Cocos (Keeling) Islands,3,3,5,335.1
+Monitor,Samoa,5,7,1,454.34
+Mouse,Panama,2,12,1,79.21
+Headphones,Tuvalu,3,3,5,90.14
+Tablet,Hungary,5,8,5,317.63
+Laptop,Armenia,5,11,2,1445.48
+Headphones,Estonia,2,4,4,88.21
+Printer,Holy See (Vatican City State),5,9,0,85.09
+Tablet,Montenegro,2,9,0,478.37
+Monitor,New Zealand,1,8,6,468.29
+Smartphone,Burundi,5,1,5,349.56
+Laptop,Dominica,3,5,0,1275.39
+Printer,Brazil,4,4,0,99.14
+Headphones,Samoa,4,2,3,93.95
+Mouse,Brazil,3,3,1,68.52
+Smartphone,Serbia,2,1,4,407.65
+Tablet,Montserrat,5,11,5,342.81
+Monitor,Saint Vincent and the Grenadines,4,7,5,393.83
+Tablet,Netherlands Antilles,3,11,6,429.84
+Mouse,Montserrat,2,9,1,73.58
+Printer,Mozambique,1,4,5,99.65
+Mouse,Argentina,2,3,0,60.76
+Laptop,Central African Republic,2,8,1,1404.94
+Headphones,Korea,3,9,1,88.05
+Laptop,Hungary,1,6,5,1361.89
+Monitor,Palestinian Territory,4,12,4,538.95
+Laptop,South Africa,2,8,2,1265.65
+Keyboard,Djibouti,2,4,4,98.24
+Monitor,Greenland,3,12,5,488.29
+Tablet,Ireland,4,10,5,341.26
+Keyboard,Mauritius,1,4,6,87.86
+Laptop,Qatar,3,3,1,1378.65
+Keyboard,Guatemala,2,7,5,107.79
+Keyboard,Zimbabwe,1,11,6,115.12
+Smartphone,French Polynesia,1,8,2,405.97
+Printer,Romania,5,3,3,82.96
+Laptop,Barbados,5,8,3,1192.99
+Smartphone,Guinea-Bissau,2,9,0,388.14
+Headphones,Israel,1,7,2,101.69
+Laptop,Sao Tome and Principe,1,5,3,1493.94
+Printer,Monaco,3,4,2,102.79
+Printer,Svalbard & Jan Mayen Islands,5,5,4,107.48
+Laptop,Belarus,1,12,6,1363.79
+Laptop,Philippines,1,11,6,1582.79
+Tablet,Sao Tome and Principe,5,1,1,323.18
+Laptop,Maldives,2,2,4,1483.67
+Printer,Belarus,3,8,4,90.32
+Smartphone,North Macedonia,4,2,6,427.27
+Mouse,Singapore,3,3,1,64.26
+Keyboard,Saint Martin,2,1,2,114.81
+Smartphone,United Arab Emirates,5,7,3,352.37
+Monitor,Benin,1,10,6,393.84
+Printer,Falkland Islands (Malvinas),3,11,1,113.34
+Tablet,Suriname,4,3,6,335.92
+Headphones,Bermuda,5,1,4,93.72
+Tablet,Iraq,1,9,2,436.86
+Smartphone,Guernsey,1,4,5,435.73
+Laptop,Yemen,3,9,1,1509.18
+Keyboard,Bahamas,1,3,2,118.72
+Printer,Bangladesh,4,2,5,77.91
+Smartphone,Bermuda,1,3,4,443.7
+Mouse,Belarus,1,4,3,74.87
+Headphones,Colombia,3,5,6,90.54
+Smartphone,Madagascar,1,8,5,409.95
+Headphones,Korea,1,3,5,97.37
+Headphones,Martinique,3,9,2,104.11
+Tablet,Slovenia,4,1,5,341.51
+Printer,Djibouti,4,12,2,105.65
+Headphones,Armenia,5,5,2,89.51
+Laptop,Bangladesh,1,2,2,1370.34
+Printer,Nigeria,2,5,4,127.05
+Headphones,Russian Federation,4,6,6,99.01
+Tablet,Oman,4,9,6,291.13
+Headphones,Indonesia,3,9,1,86.93
+Keyboard,Bulgaria,4,10,2,95.04
+Laptop,Namibia,5,10,0,1286.76
+Smartphone,Guernsey,3,12,4,451.24
+Tablet,Monaco,1,5,3,414.65
+Tablet,Guernsey,4,10,1,362.87
+Mouse,Turks and Caicos Islands,5,9,1,56.04
+Printer,Bahamas,1,11,4,127.65
+Tablet,Bahamas,5,7,4,376.59
+Headphones,Timor-Leste,2,2,3,91.2
+Smartphone,Brazil,3,9,3,434.16
+Headphones,Morocco,2,3,0,96.12
+Tablet,Djibouti,2,6,5,364.39
+Laptop,India,4,6,1,1246.47
+Laptop,Antigua and Barbuda,5,5,1,1274.83
+Mouse,Antigua and Barbuda,1,7,1,77.38
+Tablet,Sao Tome and Principe,2,1,2,348.77
+Headphones,Yemen,3,2,5,104.11
+Keyboard,Indonesia,2,6,0,105.66
+Laptop,Colombia,3,2,4,1412.51
+Keyboard,Colombia,4,2,3,108.43
+Mouse,Guinea-Bissau,3,12,1,75.43
+Tablet,Cyprus,4,6,5,355.11
+Mouse,Nepal,3,9,3,70.16
+Mouse,Saint Martin,5,6,1,66.32
+Headphones,Syrian Arab Republic,1,11,6,120.09
+Mouse,Honduras,1,11,4,82.99
+Headphones,Eritrea,5,12,1,91.71
+Keyboard,Colombia,1,5,0,116.89
+Tablet,South Africa,2,6,0,403.15
+Monitor,El Salvador,5,8,0,448.75
+Tablet,Cyprus,4,7,2,430.54
+Laptop,Uganda,5,5,6,1042.85
+Laptop,Brazil,1,1,4,1525.45
+Headphones,Uruguay,1,11,4,124.19
+Laptop,Solomon Islands,1,5,4,1449.31
+Laptop,Zimbabwe,5,7,0,1256.27
+Smartphone,Svalbard & Jan Mayen Islands,3,2,5,396.22
+Mouse,Korea,2,5,2,72.76
+Printer,Honduras,4,3,6,91.85
+Laptop,Samoa,3,11,1,1661.7
+Printer,Mauritania,4,9,1,99.47
+Monitor,Aruba,4,6,1,462.66
+Tablet,Ireland,4,6,0,407.71
+Tablet,British Virgin Islands,5,8,3,366.77
+Printer,Trinidad and Tobago,4,8,6,102.55
+Laptop,Syrian Arab Republic,2,8,3,1351.21
+Monitor,Martinique,1,11,6,537.22
+Monitor,South Africa,1,9,6,465.93
+Smartphone,Ireland,2,3,1,423.52
+Tablet,Fiji,2,12,2,437.26
+Smartphone,Antigua and Barbuda,4,10,0,447.45
+Tablet,Holy See (Vatican City State),1,8,3,415.94
+Headphones,Sao Tome and Principe,4,8,6,80.53
+Keyboard,Mexico,2,8,6,88.7
+Smartphone,Zimbabwe,2,8,1,414.22
+Smartphone,Spain,5,3,1,351.9
+Tablet,Montserrat,5,6,2,348.42
+Tablet,Hong Kong,4,8,0,363.68
+Monitor,Saint Kitts and Nevis,3,3,6,465.76
+Printer,Bangladesh,2,7,0,95.17
+Smartphone,Saudi Arabia,2,12,1,445.8
+Printer,Tajikistan,5,10,3,99.43
+Tablet,Cyprus,1,12,1,505.79
+Tablet,Oman,1,9,5,339.78
+Keyboard,Morocco,4,8,1,95.78
+Printer,Qatar,2,11,3,122.2
+Headphones,Algeria,1,5,2,87.41
+Keyboard,Brazil,4,7,1,105.7
+Laptop,Vanuatu,4,11,4,1642.11
+Mouse,Cameroon,4,6,4,66.18
+Laptop,Togo,4,2,3,1107.22
+Mouse,Panama,5,5,4,60.44
+Laptop,French Guiana,4,10,6,1274.1
+Smartphone,Samoa,2,3,5,422.49
+Tablet,Oman,1,4,2,391.02
+Keyboard,Lesotho,1,12,0,124.1
+Smartphone,South Africa,3,8,6,353.13
+Tablet,Morocco,1,5,3,368.32
+Tablet,Turks and Caicos Islands,3,4,4,342.39
+Printer,Madagascar,5,5,0,109.76
+Monitor,Benin,2,11,2,470.52
+Monitor,Northern Mariana Islands,5,9,3,425.78
+Laptop,San Marino,3,1,1,1160.83
+Headphones,Timor-Leste,5,8,5,77.89
+Monitor,United States Virgin Islands,5,9,0,466.37
+Tablet,Canada,3,4,3,414.03
+Smartphone,Marshall Islands,1,2,0,392.11
+Printer,Guadeloupe,5,9,4,87.38
+Printer,Namibia,1,11,0,122.01
+Tablet,Syrian Arab Republic,2,5,2,438.43
+Headphones,Togo,5,4,4,82.76
+Laptop,Guam,5,12,0,1440.03
+Smartphone,Thailand,4,10,1,393.58
+Printer,Marshall Islands,4,12,4,98.31
+Mouse,Indonesia,5,1,1,59.76
+Tablet,Chile,2,8,6,341.46
+Laptop,Congo,5,6,6,1367.79
+Laptop,Ukraine,4,8,5,1113.61
+Laptop,Turks and Caicos Islands,3,9,5,1111.12
+Keyboard,Indonesia,4,2,3,89.7
+Laptop,Samoa,1,5,1,1597.94
+Tablet,Lao People's Democratic Republic,3,9,2,348.39
+Keyboard,Venezuela,3,3,6,91.72
+Mouse,Yemen,4,2,0,68.61
+Monitor,Germany,2,11,0,468.22
+Tablet,Japan,5,6,0,332.59
+Headphones,Greenland,2,10,0,88.05
+Smartphone,Vanuatu,3,2,2,413.84
+Keyboard,Ukraine,2,1,4,100.49
+Keyboard,Monaco,4,2,0,108.19
+Tablet,Iraq,4,9,1,439.5
+Headphones,Tanzania,3,3,0,76.75
+Headphones,Nepal,5,11,4,103.16
+Mouse,Colombia,3,5,6,64.33
+Monitor,Singapore,4,8,2,468.14
+Laptop,Pakistan,5,8,1,1319.32
+Monitor,Kiribati,2,11,6,509.01
+Monitor,Trinidad and Tobago,5,2,1,479.91
+Smartphone,Mexico,1,4,6,398.52
+Printer,Aruba,2,5,2,114.09
+Headphones,Nicaragua,3,3,0,96.87
+Keyboard,Uruguay,2,4,3,110.27
+Smartphone,Korea,3,7,1,398.43
+Smartphone,Romania,2,6,3,393.51
+Mouse,Kazakhstan,4,8,4,61.62
+Smartphone,Malaysia,2,1,6,360.75
+Laptop,Bermuda,5,1,5,1140.9
+Tablet,Timor-Leste,1,9,5,383.75
+Keyboard,Albania,2,12,6,122.27
+Smartphone,Bahamas,5,7,6,345.93
+Tablet,Slovenia,4,12,0,421.33
+Keyboard,Malta,2,1,4,113.33
+Keyboard,Suriname,4,6,5,92.89
+Tablet,Benin,3,12,6,335.13
+Laptop,Moldova,3,7,0,1189.79
+Mouse,Bermuda,4,12,0,72.84
+Printer,Croatia,3,9,2,95.74
+Monitor,Andorra,5,11,1,430.29
+Keyboard,Thailand,3,6,2,96.84
+Monitor,Australia,2,4,1,470.08
+Smartphone,Antarctica (the territory South of 60 deg S),1,5,0,401.73
+Keyboard,Pakistan,1,5,6,116.56
+Tablet,Bahamas,3,11,0,489.93
+Headphones,Palau,5,12,5,87.76
+Smartphone,Jersey,3,10,1,396.0
+Headphones,Western Sahara,1,11,4,106.22
+Mouse,Holy See (Vatican City State),5,8,2,67.69
+Smartphone,Yemen,3,5,2,408.91
+Mouse,Maldives,4,1,4,77.84
+Printer,Mayotte,2,4,1,99.4
+Printer,San Marino,4,4,5,88.01
+Monitor,Honduras,4,1,5,424.27
+Tablet,Malaysia,3,6,3,347.47
+Smartphone,Tanzania,5,8,0,342.79
+Smartphone,Barbados,2,9,3,409.38
+Smartphone,Cuba,2,11,6,461.47
+Monitor,Estonia,5,2,5,425.83
+Mouse,Bulgaria,1,7,0,74.54
+Printer,Nicaragua,2,11,6,113.32
+Printer,Chile,3,3,1,99.14
+Smartphone,India,4,8,0,355.92
+Tablet,Egypt,3,10,0,385.62
+Keyboard,Suriname,5,5,5,85.22
+Printer,San Marino,2,8,6,87.02
+Tablet,Pakistan,5,8,6,382.89
+Printer,Tuvalu,4,6,2,107.38
+Mouse,Nepal,1,5,1,73.71
+Tablet,Austria,4,2,2,406.26
+Printer,Brazil,2,12,0,122.75
+Headphones,Sao Tome and Principe,5,12,3,86.17
+Tablet,Pakistan,2,10,0,370.8
+Headphones,Mexico,4,12,3,106.4
+Keyboard,Pitcairn Islands,5,4,2,86.55
+Monitor,Palau,2,1,6,404.46
+Keyboard,Pakistan,2,10,5,105.29
+Headphones,Suriname,3,4,4,83.04
+Printer,Zambia,4,5,5,93.76
+Printer,Ethiopia,2,7,1,111.31
+Laptop,Bermuda,5,5,3,1320.47
+Monitor,Tanzania,5,7,3,391.82
+Smartphone,Montserrat,2,1,5,338.58
+Printer,Afghanistan,1,5,6,107.7
+Laptop,French Guiana,3,11,1,1685.26
+Printer,Bulgaria,5,11,1,114.61
+Keyboard,Saint Helena,2,12,0,120.52
+Headphones,Timor-Leste,2,10,2,102.74
+Keyboard,Faroe Islands,4,11,5,110.3
+Laptop,Sao Tome and Principe,5,9,6,1133.44
+Printer,Guernsey,5,4,6,95.86
+Printer,Ireland,5,2,5,84.88
+Headphones,Swaziland,3,2,0,84.59
+Keyboard,Mongolia,2,6,5,101.8
+Laptop,Nigeria,2,7,3,1627.61
+Monitor,Tokelau,2,10,2,487.07
+Keyboard,Sao Tome and Principe,1,6,6,92.87
+Keyboard,Grenada,2,2,1,106.64
+Smartphone,Kyrgyz Republic,1,10,1,423.81
+Tablet,Tonga,5,4,2,360.77
+Headphones,Georgia,4,8,5,74.96
+Headphones,San Marino,1,7,1,90.21
+Mouse,Mexico,4,11,1,70.49
+Printer,Tanzania,1,2,2,96.34
+Tablet,Hong Kong,2,5,6,364.0
+Tablet,Philippines,1,1,4,452.05
+Printer,Saint Helena,2,8,1,100.08
+Smartphone,Antarctica (the territory South of 60 deg S),1,3,1,417.45
+Tablet,Latvia,1,3,4,431.93
+Laptop,Northern Mariana Islands,4,9,6,1208.77
+Printer,Maldives,2,8,0,116.96
+Headphones,Maldives,1,1,1,105.03
+Headphones,Andorra,5,5,2,84.53
+Tablet,Sweden,4,9,6,316.3
+Smartphone,Trinidad and Tobago,2,2,6,397.29
+Smartphone,Brazil,1,11,0,492.33
+Tablet,Haiti,3,11,4,465.53
+Keyboard,Mexico,2,9,4,101.9
+Headphones,Kuwait,3,3,0,101.88
+Mouse,Estonia,1,3,0,78.23
+Headphones,French Polynesia,5,6,3,75.42
+Tablet,Tokelau,5,11,3,401.11
+Printer,Qatar,1,2,0,109.03
+Headphones,Macao,4,2,4,91.55
+Mouse,Cook Islands,3,7,3,68.86
+Laptop,Indonesia,3,9,3,1428.77
+Tablet,Madagascar,4,1,2,383.06
+Smartphone,San Marino,3,8,4,356.66
+Monitor,Chile,1,11,0,497.87
+Laptop,Aruba,4,11,1,1514.11
+Laptop,Pitcairn Islands,4,9,4,1138.52
+Tablet,Slovenia,3,7,6,320.09
+Keyboard,Venezuela,3,8,1,96.05
+Laptop,Germany,2,5,1,1222.63
+Laptop,Myanmar,1,9,0,1283.52
+Keyboard,Maldives,4,9,0,112.8
+Keyboard,Timor-Leste,4,5,3,98.96
+Smartphone,Armenia,3,8,0,369.96
+Monitor,Seychelles,4,7,6,413.03
+Headphones,United States of America,3,10,1,92.41
+Mouse,Mauritania,1,10,5,67.31
+Laptop,Fiji,1,3,1,1540.9
+Laptop,Philippines,4,1,4,1292.66
+Smartphone,Qatar,4,1,1,360.04
+Tablet,Heard Island and McDonald Islands,4,1,1,362.88
+Laptop,Bahamas,5,9,1,1420.4
+Smartphone,Spain,2,11,3,472.07
+Smartphone,Senegal,3,9,3,424.32
+Laptop,Slovenia,4,1,4,1255.91
+Headphones,Nepal,1,5,5,94.99
+Laptop,Guatemala,3,10,0,1330.51
+Monitor,Guatemala,4,12,2,469.66
+Headphones,Antarctica (the territory South of 60 deg S),1,7,4,101.83
+Mouse,Brazil,2,12,4,79.13
+Printer,Philippines,4,1,5,105.45
+Monitor,Pakistan,4,7,3,471.65
+Headphones,Nicaragua,2,10,5,93.75
+Tablet,India,4,12,5,400.95
+Tablet,Lao People's Democratic Republic,1,4,1,345.29
+Smartphone,Guernsey,5,5,4,388.72
+Laptop,Cyprus,1,8,0,1576.21
+Mouse,India,4,10,1,67.52
+Laptop,Cameroon,1,6,5,1585.03
+Printer,Comoros,5,7,6,87.23
+Laptop,Libyan Arab Jamahiriya,3,3,1,1283.75
+Smartphone,Panama,5,5,1,350.12
+Monitor,Ghana,5,7,4,354.92
+Headphones,Sudan,1,6,4,105.61
+Laptop,Marshall Islands,5,2,1,1254.08
+Printer,Canada,4,11,5,115.29
+Headphones,Palau,1,10,2,87.72
+Printer,Mayotte,1,6,4,115.7
+Monitor,Congo,1,6,2,485.11
+Mouse,Kiribati,1,7,6,68.63
+Printer,Qatar,5,2,1,100.36
+Headphones,Myanmar,2,8,2,94.14
+Monitor,Lebanon,5,10,2,372.34
+Smartphone,Antarctica (the territory South of 60 deg S),5,9,1,350.85
+Monitor,Timor-Leste,2,7,5,448.53
+Tablet,Poland,1,4,5,365.36
+Tablet,Maldives,1,12,1,506.71
+Laptop,Andorra,2,2,0,1274.68
+Monitor,Syrian Arab Republic,1,12,4,553.09
+Smartphone,Qatar,2,9,3,390.05
+Printer,Colombia,2,6,3,119.71
+Printer,Mozambique,1,10,5,91.81
+Monitor,Suriname,5,6,2,367.15
+Smartphone,New Zealand,5,9,2,386.63
+Tablet,Grenada,2,5,1,344.49
+Keyboard,Timor-Leste,5,12,5,94.26
+Keyboard,Benin,4,4,6,83.86
+Tablet,Seychelles,1,10,5,380.23
+Printer,Guernsey,3,3,4,102.6
+Smartphone,Bulgaria,2,9,5,391.04
+Mouse,Philippines,1,10,6,69.11
+Smartphone,Angola,2,9,1,401.9
+Tablet,Kenya,5,1,2,319.69
+Tablet,San Marino,4,10,5,325.04
+Printer,Nauru,1,2,6,100.3
+Keyboard,Fiji,2,6,0,109.2
+Mouse,Sao Tome and Principe,1,5,0,65.33
+Laptop,Pitcairn Islands,4,12,6,1506.33
+Monitor,Eritrea,5,8,6,395.47
+Keyboard,Estonia,4,10,6,92.65
+Mouse,Guernsey,2,12,2,90.71
+Laptop,Palau,5,7,1,1289.82
+Mouse,Burundi,4,4,1,66.25
+Monitor,Myanmar,5,8,6,376.46
+Tablet,Bulgaria,1,12,1,461.74
+Tablet,Tonga,5,9,0,351.53
+Keyboard,Cameroon,5,5,0,106.63
+Mouse,Mexico,3,6,0,63.09
+Headphones,Namibia,3,4,2,90.6
+Headphones,South Africa,5,8,6,86.45
+Printer,Haiti,2,2,5,99.5
+Smartphone,British Indian Ocean Territory (Chagos Archipelago),4,10,1,415.51
+Smartphone,Philippines,2,5,1,432.13
+Headphones,Suriname,3,2,2,79.77
+Tablet,New Zealand,2,9,5,308.94
+Smartphone,Estonia,2,7,6,413.0
+Tablet,Cocos (Keeling) Islands,2,10,4,387.15
+Monitor,Senegal,3,10,6,452.1
+Laptop,Germany,2,9,4,1251.09
+Monitor,Kiribati,3,6,3,412.35
+Mouse,New Zealand,3,2,1,65.11
+Headphones,Croatia,3,2,5,82.43
+Smartphone,Burundi,4,8,6,410.89
+Smartphone,Gabon,5,4,5,388.39
+Laptop,Monaco,5,2,1,1361.61
+Laptop,British Indian Ocean Territory (Chagos Archipelago),4,3,6,1160.89
+Smartphone,Malta,4,9,4,417.46
+Smartphone,Bahamas,2,9,6,422.35
+Mouse,India,3,12,0,68.32
+Headphones,San Marino,5,9,3,76.95
+Mouse,Bulgaria,5,7,4,65.39
+Smartphone,Mauritius,3,8,6,330.87
+Laptop,Syrian Arab Republic,1,12,1,1851.56
+Tablet,Germany,5,2,2,316.49
+Printer,Germany,3,12,1,103.6
+Mouse,Ghana,1,5,6,64.3
+Laptop,San Marino,2,10,3,1338.31
+Mouse,Greece,2,11,6,68.29
+Tablet,Canada,1,1,4,433.8
+Monitor,Cuba,3,12,3,520.0
+Laptop,Estonia,1,2,6,1450.55
+Monitor,Bulgaria,2,1,2,433.81
+Laptop,Guyana,3,12,5,1762.64
+Monitor,Zimbabwe,5,8,3,401.54
+Keyboard,Comoros,4,7,3,97.21
+Laptop,French Guiana,3,12,1,1573.6
+Printer,Netherlands Antilles,3,8,2,114.32
+Laptop,San Marino,5,5,4,1054.98
+Headphones,Thailand,2,12,2,115.18
+Laptop,French Polynesia,4,3,1,1322.32
+Mouse,France,4,6,0,69.77
+Tablet,Sao Tome and Principe,4,8,3,334.84
+Keyboard,Madagascar,5,12,2,123.31
+Headphones,Guadeloupe,1,8,4,115.5
+Tablet,French Guiana,1,5,1,425.35
+Monitor,Finland,2,8,4,459.86
+Printer,Thailand,4,10,0,97.55
+Tablet,Burundi,3,8,6,358.98
+Tablet,Gambia,3,9,1,365.67
+Smartphone,Maldives,3,10,5,438.99
+Mouse,Grenada,1,8,3,63.74
+Laptop,Monaco,1,3,6,1345.27
+Printer,Honduras,5,8,4,98.95
+Smartphone,Cape Verde,2,5,5,331.99
+Laptop,British Indian Ocean Territory (Chagos Archipelago),3,2,6,1215.59
+Mouse,Turkmenistan,3,1,6,69.57
+Tablet,Turkmenistan,1,6,0,390.14
+Headphones,Iraq,5,8,3,93.63
+Headphones,Venezuela,4,6,1,93.49
+Mouse,Ghana,5,12,5,69.82
+Keyboard,El Salvador,3,7,3,113.03
+Monitor,Lithuania,2,7,3,487.45
+Keyboard,Uruguay,3,3,6,107.88
+Monitor,Nigeria,1,9,3,581.23
+Keyboard,Suriname,3,10,0,97.55
+Keyboard,Antigua and Barbuda,2,2,0,118.24
+Tablet,Sao Tome and Principe,2,6,6,322.05
+Printer,Yemen,3,8,1,109.37
+Printer,Moldova,5,5,1,80.87
+Smartphone,New Zealand,4,7,2,335.88
+Monitor,Samoa,2,1,5,477.57
+Laptop,El Salvador,2,1,6,1511.93
+Tablet,Tanzania,1,11,0,400.62
+Laptop,Philippines,5,10,0,1445.43
+Mouse,Saint Martin,2,2,1,78.64
+Keyboard,Uzbekistan,2,10,0,122.03
+Tablet,Pakistan,3,12,4,469.84
+Headphones,Oman,3,7,4,89.43
+Smartphone,Albania,5,7,4,333.71
+Mouse,Montserrat,4,10,6,57.15
+Mouse,Bosnia and Herzegovina,3,6,0,70.47
+Monitor,Tokelau,3,6,4,491.73
+Mouse,Nicaragua,1,7,0,70.18
+Keyboard,Tanzania,1,9,5,87.03
+Smartphone,Puerto Rico,1,10,5,415.83
+Keyboard,Qatar,2,2,0,104.2
+Monitor,Samoa,5,9,6,411.16
+Mouse,Tokelau,5,12,6,63.53
+Laptop,Aruba,3,11,3,1580.22
+Tablet,Honduras,4,2,0,405.77
+Monitor,Croatia,4,7,6,413.36
+Smartphone,Albania,5,2,6,303.1
+Tablet,Guadeloupe,3,7,3,385.43
+Headphones,Egypt,5,10,2,88.55
+Headphones,Colombia,2,2,0,97.43
+Smartphone,Saint Martin,2,2,2,503.19
+Printer,Cyprus,1,3,2,112.41
+Tablet,Latvia,5,2,0,370.76
+Laptop,Maldives,5,7,6,1339.6
+Headphones,Maldives,2,10,0,103.74
+Tablet,Denmark,2,12,2,367.91
+Laptop,Benin,1,12,5,1506.27
+Mouse,Vanuatu,1,6,0,80.3
+Laptop,Uganda,5,4,3,1192.22
+Printer,Senegal,4,7,0,101.08
+Smartphone,Tonga,3,5,4,410.88
+Laptop,Kiribati,2,11,6,1537.64
+Keyboard,Bangladesh,2,12,4,112.54
+Laptop,Pakistan,4,4,1,1376.09
+Tablet,Zimbabwe,2,11,6,418.26
+Smartphone,Sudan,1,6,4,479.79
+Laptop,Togo,4,10,3,1330.48
+Keyboard,Saint Barthelemy,3,8,6,83.99
+Mouse,Timor-Leste,4,5,5,65.65
+Mouse,Bermuda,4,7,4,60.21
+Mouse,Vietnam,3,8,6,61.16
+Keyboard,Turkmenistan,3,6,6,99.85
+Smartphone,Senegal,2,12,0,513.06
+Keyboard,Svalbard & Jan Mayen Islands,1,4,6,110.14
+Monitor,Germany,5,7,4,353.81
+Headphones,Turks and Caicos Islands,4,3,3,82.93
+Headphones,New Zealand,3,1,5,79.76
+Mouse,Burkina Faso,2,10,2,68.03
+Printer,Svalbard & Jan Mayen Islands,1,3,6,103.26
+Smartphone,Bangladesh,4,2,2,358.01
+Printer,Egypt,5,4,1,102.56
+Tablet,Pakistan,3,10,0,405.06
+Smartphone,Serbia,5,12,3,414.94
+Headphones,Qatar,2,7,0,97.45
+Smartphone,Bermuda,2,3,6,359.68
+Tablet,Korea,4,4,2,375.48
+Smartphone,Saint Kitts and Nevis,5,2,2,422.17
+Tablet,Turks and Caicos Islands,1,8,0,344.09
+Keyboard,Singapore,5,1,3,89.87
+Printer,Eritrea,3,3,6,106.43
+Tablet,Syrian Arab Republic,4,5,3,387.68
+Tablet,New Zealand,3,11,5,419.11
+Mouse,Bosnia and Herzegovina,2,5,3,70.17
+Printer,Holy See (Vatican City State),3,1,6,98.44
+Smartphone,Suriname,4,3,6,366.18
+Keyboard,Estonia,3,5,5,103.65
+Keyboard,Ukraine,3,8,5,84.56
+Mouse,Tunisia,5,7,3,74.75
+Tablet,Saint Barthelemy,2,1,1,364.08
+Laptop,Guam,1,9,5,1361.85
+Mouse,Turks and Caicos Islands,2,12,3,81.36
+Laptop,Serbia,4,8,6,1212.64
+Tablet,Indonesia,3,2,4,374.63
+Tablet,Uruguay,5,5,0,360.77
+Monitor,Latvia,1,8,6,493.95
+Tablet,United States of America,2,10,2,408.01
+Printer,Nicaragua,2,7,1,122.55
+Keyboard,Vietnam,1,5,3,110.04
+Laptop,Timor-Leste,3,2,4,1479.91
+Smartphone,Syrian Arab Republic,5,12,2,448.77
+Laptop,Singapore,5,5,1,1291.12
+Smartphone,New Zealand,3,12,6,432.6
+Smartphone,Pitcairn Islands,1,7,0,417.33
+Tablet,Iraq,2,1,4,407.53
+Printer,Croatia,1,2,0,105.39
+Laptop,Denmark,4,1,2,1147.04
+Smartphone,Egypt,5,7,1,379.83
+Monitor,Latvia,2,1,0,469.31
+Printer,French Polynesia,4,8,0,87.77
+Tablet,Tokelau,5,4,3,339.38
+Printer,Tokelau,1,4,0,100.03
+Tablet,Nigeria,4,3,5,396.91
+Monitor,French Polynesia,5,11,6,470.92
+Smartphone,Thailand,1,3,2,449.09
+Laptop,Nicaragua,2,12,0,1595.11
+Headphones,India,2,5,1,92.69
+Monitor,Antigua and Barbuda,2,12,1,607.48
+Printer,Singapore,3,5,2,99.24
+Headphones,Sri Lanka,3,1,0,102.52
+Mouse,Bulgaria,3,11,6,71.7
+Laptop,Vanuatu,4,2,5,1262.69
+Monitor,Chile,3,9,4,431.92
+Headphones,Uruguay,5,4,4,91.44
+Monitor,Tuvalu,4,10,3,461.77
+Laptop,Seychelles,3,6,1,1293.69
+Monitor,Macao,1,6,1,480.85
+Printer,Singapore,5,9,1,93.42
+Headphones,Estonia,5,10,5,87.39
+Laptop,Armenia,5,7,2,1423.5
+Laptop,Dominican Republic,4,7,2,1427.12
+Monitor,Antigua and Barbuda,1,11,2,557.02
+Smartphone,Maldives,1,2,3,427.47
+Mouse,Montenegro,1,11,6,79.79
+Monitor,Jamaica,4,5,6,391.25
+Laptop,Vietnam,2,4,4,1318.15
+Keyboard,Mayotte,2,9,1,111.34
+Monitor,Kazakhstan,1,12,0,495.14
+Tablet,Bulgaria,2,7,2,320.91
+Keyboard,Guinea-Bissau,5,7,4,85.59
+Mouse,Tokelau,1,10,6,75.47
+Smartphone,Tunisia,3,6,3,441.12
+Keyboard,Kiribati,5,2,1,98.72
+Keyboard,Benin,1,12,0,111.06
+Printer,Maldives,2,6,2,113.7
+Laptop,Mayotte,3,2,4,1330.13
+Laptop,Tonga,2,2,1,1334.95
+Smartphone,Nepal,1,5,2,466.08
+Headphones,Armenia,3,9,6,88.51
+Headphones,North Macedonia,5,1,2,95.93
+Laptop,Nepal,2,9,3,1516.15
+Monitor,Bermuda,1,12,3,565.21
+Smartphone,Uganda,2,9,3,376.76
+Tablet,Andorra,5,3,4,317.51
+Keyboard,Uganda,5,7,2,91.91
+Laptop,Nepal,3,9,3,1416.01
+Printer,Thailand,5,2,1,97.12
+Laptop,North Macedonia,4,12,0,1451.38
+Smartphone,Bulgaria,5,10,1,344.87
+Printer,Chile,4,6,5,87.93
+Monitor,Ecuador,2,3,6,480.25
+Headphones,Benin,2,5,6,78.87
+Keyboard,Gambia,2,11,5,112.62
+Mouse,Saint Barthelemy,4,11,4,63.44
+Keyboard,Solomon Islands,1,10,0,109.33
+Keyboard,French Guiana,1,4,3,117.22
+Monitor,Philippines,2,10,2,488.24
+Monitor,Korea,1,11,0,522.24
+Tablet,New Zealand,5,5,5,323.47
+Tablet,Montenegro,2,4,6,401.29
+Laptop,Western Sahara,1,1,2,1334.05
+Mouse,Comoros,1,1,5,70.32
+Mouse,Bangladesh,5,9,4,60.63
+Laptop,Samoa,2,11,6,1647.36
+Printer,Turkmenistan,2,2,1,106.07
+Laptop,Maldives,3,1,4,1515.16
+Printer,Solomon Islands,3,9,2,97.69
+Tablet,Germany,1,7,3,376.45
+Tablet,Bulgaria,4,6,2,385.13
+Headphones,Ireland,4,11,1,102.02
+Tablet,Saint Barthelemy,4,12,5,330.37
+Tablet,Philippines,1,5,5,397.03
+Tablet,Namibia,1,6,0,454.05
+Smartphone,Antarctica (the territory South of 60 deg S),3,9,5,365.94
+Tablet,Estonia,2,6,4,395.69
+Tablet,Antigua and Barbuda,1,6,3,407.42
+Smartphone,Morocco,3,12,4,430.53
+Smartphone,Egypt,5,11,6,409.23
+Keyboard,Qatar,5,8,0,93.6
+Smartphone,Vanuatu,1,5,5,417.24
+Smartphone,Nicaragua,5,8,5,362.47
+Printer,Morocco,4,11,0,117.47
+Laptop,Bangladesh,1,9,3,1453.83
+Headphones,Christmas Island,4,9,6,71.98
+Headphones,Malawi,1,9,1,89.27
+Tablet,Zimbabwe,5,9,4,352.96
+Monitor,Syrian Arab Republic,3,3,2,467.08
+Laptop,Central African Republic,1,9,1,1395.85
+Printer,Pakistan,2,12,1,128.35
+Tablet,Iraq,5,10,3,387.1
+Headphones,India,2,11,3,105.49
+Tablet,United States of America,1,6,1,411.9
+Headphones,Tokelau,2,7,2,98.62
+Smartphone,Germany,1,7,2,337.9
+Headphones,Mexico,1,12,6,107.71
+Laptop,Botswana,2,8,5,1429.48
+Tablet,Macao,2,11,4,437.52
+Printer,Slovenia,4,6,6,87.52
+Smartphone,Hong Kong,2,3,2,443.8
+Headphones,Chile,1,1,3,99.44
+Mouse,Lebanon,3,10,2,61.06
+Monitor,Estonia,4,6,2,462.74
+Headphones,Tokelau,4,12,2,109.6
+Keyboard,Trinidad and Tobago,4,5,4,109.27
+Tablet,Estonia,1,5,2,415.13
+Tablet,Turks and Caicos Islands,5,5,0,345.3
+Smartphone,Ethiopia,4,1,3,412.38
+Laptop,Palestinian Territory,2,11,2,1517.1
+Laptop,Syrian Arab Republic,3,3,4,1375.17
+Monitor,Bosnia and Herzegovina,1,7,5,445.63
+Smartphone,Burkina Faso,2,9,4,387.2
+Printer,Guernsey,1,1,5,102.41
+Keyboard,Ireland,4,4,1,102.74
+Laptop,Trinidad and Tobago,4,4,6,1365.75
+Mouse,United Arab Emirates,3,3,5,65.61
+Monitor,Bulgaria,5,9,0,402.02
+Laptop,Philippines,4,7,1,1484.7
+Headphones,Angola,3,3,6,89.4
+Mouse,Burkina Faso,3,4,3,65.69
+Mouse,Saint Kitts and Nevis,2,11,2,85.55
+Tablet,Tokelau,4,8,1,366.81
+Monitor,Qatar,2,10,4,462.89
+Keyboard,Croatia,5,1,3,98.59
+Monitor,Korea,2,6,5,455.6
+Laptop,Uganda,5,8,5,1131.74
+Smartphone,Guadeloupe,5,6,0,400.29
+Monitor,Isle of Man,1,4,1,456.61
+Mouse,Cook Islands,3,8,5,67.88
+Tablet,Bahrain,3,4,5,363.37
+Tablet,Suriname,3,4,0,345.76
+Headphones,Greece,3,12,6,88.8
+Laptop,Honduras,2,11,0,1773.4
+Printer,Poland,4,2,2,97.14
+Monitor,Gibraltar,3,4,0,516.01
+Monitor,Christmas Island,4,1,6,356.48
+Printer,El Salvador,4,6,1,97.51
+Keyboard,Estonia,2,1,0,103.71
+Headphones,Namibia,4,6,3,84.88
+Mouse,Turkmenistan,5,2,4,68.43
+Smartphone,Tuvalu,4,2,0,402.03
+Keyboard,Brazil,3,6,0,109.58
+Laptop,Turks and Caicos Islands,5,2,5,1053.82
+Monitor,Christmas Island,5,8,6,399.6
+Keyboard,New Zealand,2,3,2,100.46
+Keyboard,Egypt,5,5,1,94.75
+Monitor,Madagascar,4,4,1,488.82
+Printer,North Macedonia,3,5,6,113.25
+Keyboard,Afghanistan,5,2,0,102.59
+Monitor,Zambia,1,10,6,457.84
+Monitor,Slovenia,5,1,1,408.32
+Mouse,Italy,1,5,3,70.58
+Keyboard,Trinidad and Tobago,3,10,2,113.12
+Mouse,Burkina Faso,2,2,0,75.28
+Printer,Bhutan,2,4,0,103.63
+Smartphone,Senegal,4,5,1,445.11
+Keyboard,Hungary,2,4,2,99.58
+Printer,Armenia,1,11,0,127.45
+Keyboard,Spain,2,3,6,98.05
+Tablet,Spain,4,2,3,382.92
+Printer,Nigeria,3,1,4,110.38
+Laptop,Madagascar,1,5,1,1686.77
+Tablet,Trinidad and Tobago,1,9,2,430.09
+Tablet,Hong Kong,2,11,4,426.13
+Printer,Mauritania,2,2,6,92.54
+Headphones,Estonia,2,3,6,92.44
+Smartphone,Saint Barthelemy,3,6,4,381.63
+Keyboard,Maldives,2,8,2,108.89
+Smartphone,Cameroon,1,3,3,471.8
+Laptop,Singapore,1,5,3,1402.11
+Tablet,Latvia,4,7,2,387.88
+Monitor,Timor-Leste,2,10,2,459.21
+Headphones,Mayotte,1,9,6,92.11
+Smartphone,Namibia,2,4,3,415.74
+Smartphone,Montserrat,4,9,3,403.19
+Headphones,Zambia,4,11,4,104.27
+Keyboard,Guadeloupe,2,6,5,99.87
+Tablet,Madagascar,5,11,5,418.13
+Printer,Turks and Caicos Islands,2,10,4,91.85
+Headphones,Belarus,2,5,6,89.57
+Tablet,El Salvador,4,1,2,403.12
+Tablet,Holy See (Vatican City State),1,1,1,433.02
+Printer,French Guiana,2,12,4,127.55
+Mouse,San Marino,1,2,4,62.7
+Laptop,Portugal,4,6,4,1292.71
+Printer,Singapore,1,9,4,114.33
+Mouse,Guam,5,3,6,54.85
+Tablet,Brazil,2,8,6,384.85
+Smartphone,Libyan Arab Jamahiriya,1,4,3,384.96
+Headphones,Philippines,5,12,3,104.03
+Tablet,Colombia,1,9,0,459.24
+Monitor,Vanuatu,5,5,1,445.32
+Mouse,Germany,4,4,4,60.52
+Tablet,Jersey,2,6,6,401.62
+Tablet,Sri Lanka,2,9,2,470.2
+Smartphone,Kuwait,5,3,3,382.37
+Tablet,Guadeloupe,3,2,3,370.74
+Tablet,Brazil,2,6,1,393.28
+Keyboard,Slovenia,4,3,4,102.49
+Headphones,Andorra,3,9,4,88.52
+Mouse,Comoros,2,10,4,74.59
+Headphones,Ecuador,1,12,3,107.17
+Laptop,Antarctica (the territory South of 60 deg S),3,3,3,1203.29
+Headphones,Ukraine,1,10,2,96.98
+Keyboard,Angola,2,3,6,112.2
+Keyboard,San Marino,2,9,3,89.4
+Smartphone,Bahrain,2,10,6,371.01
+Monitor,Kuwait,4,9,1,446.95
+Printer,Colombia,3,6,5,100.86
+Printer,Sao Tome and Principe,1,2,0,103.9
+Monitor,Tunisia,5,12,2,540.76
+Smartphone,Mauritania,3,7,3,390.19
+Monitor,Pakistan,1,8,4,543.82
+Keyboard,Venezuela,4,3,4,99.01
+Smartphone,Kuwait,5,2,3,390.66
+Keyboard,Niue,4,1,4,97.93
+Keyboard,Western Sahara,2,12,1,126.23
+Monitor,Cyprus,2,11,0,581.81
+Tablet,Singapore,1,5,5,413.65
+Tablet,New Zealand,1,8,5,379.85
+Smartphone,Andorra,2,1,2,357.94
+Mouse,Egypt,4,1,1,67.92
+Printer,Burkina Faso,4,5,5,102.84
+Smartphone,Oman,2,4,4,383.7
+Printer,Saint Helena,2,8,4,115.79
+Printer,Jersey,4,3,4,104.66
+Laptop,Sri Lanka,4,4,0,1535.65
+Printer,Grenada,5,6,4,86.33
+Headphones,Belarus,2,6,1,94.69
+Monitor,United States Virgin Islands,2,8,1,484.11
+Smartphone,Holy See (Vatican City State),4,4,3,380.1
+Keyboard,Japan,2,3,4,102.11
+Tablet,Lao People's Democratic Republic,1,3,1,374.6
+Laptop,Bosnia and Herzegovina,3,4,6,1395.06
+Mouse,Brazil,3,5,2,75.31
+Monitor,Congo,4,4,2,461.08
+Laptop,Romania,1,1,0,1515.96
+Monitor,Haiti,3,1,5,460.09
+Mouse,San Marino,4,1,2,58.94
+Monitor,Belarus,1,9,3,457.1
+Headphones,New Zealand,4,3,4,88.66
+Keyboard,Zimbabwe,1,6,1,104.77
+Headphones,Estonia,3,11,0,109.51
+Mouse,Libyan Arab Jamahiriya,3,1,5,63.05
+Tablet,Pitcairn Islands,4,2,1,355.15
+Keyboard,Brazil,2,11,0,126.22
+Mouse,Ghana,2,4,3,65.95
+Printer,Vietnam,1,4,3,102.7
+Keyboard,Turks and Caicos Islands,1,1,4,100.78
+Headphones,Oman,4,12,2,96.34
+Smartphone,Panama,3,7,2,341.06
+Keyboard,Russian Federation,5,10,4,95.99
+Monitor,Swaziland,4,4,6,368.79
+Monitor,Antarctica (the territory South of 60 deg S),3,9,1,412.52
+Monitor,Tanzania,3,4,3,413.44
+Smartphone,Nicaragua,4,9,1,360.72
+Headphones,Netherlands,5,6,1,87.88
+Printer,Macao,3,5,6,100.69
+Monitor,South Africa,4,8,3,429.9
+Tablet,Cuba,2,3,3,424.48
+Keyboard,Hong Kong,5,5,4,89.33
+Headphones,Isle of Man,5,11,6,95.0
+Monitor,Kazakhstan,1,2,2,464.57
+Printer,Oman,2,9,2,98.04
+Tablet,Sri Lanka,1,2,6,438.42
+Monitor,Latvia,5,7,1,405.92
+Monitor,Hungary,4,11,1,445.79
+Tablet,Jersey,1,8,5,409.97
+Laptop,Tonga,3,2,3,1369.88
+Smartphone,Tuvalu,2,9,2,446.35
+Headphones,Marshall Islands,5,11,6,91.77
+Keyboard,Algeria,1,1,3,107.42
+Smartphone,Montenegro,2,7,0,435.09
+Keyboard,Belarus,5,4,3,83.47
+Mouse,Qatar,2,9,3,69.48
+Printer,Namibia,1,12,1,127.62
+Mouse,Italy,1,3,1,76.31
+Keyboard,Tanzania,5,9,1,83.79
+Monitor,Kiribati,3,1,6,396.15
+Keyboard,Estonia,1,2,4,115.57
+Tablet,Bahamas,2,7,2,415.17
+Tablet,Tajikistan,1,3,5,383.27
+Monitor,Trinidad and Tobago,4,11,2,535.48
+Smartphone,Bulgaria,1,10,0,428.93
+Printer,Ireland,5,11,6,100.73
+Mouse,Mexico,5,12,3,72.55
+Keyboard,Croatia,2,11,2,110.67
+Laptop,Vanuatu,2,5,6,1486.33
+Printer,Qatar,4,9,0,100.58
+Laptop,Kiribati,3,11,0,1482.47
+Keyboard,Australia,1,1,0,119.44
+Laptop,United States of America,2,5,3,1507.54
+Monitor,New Zealand,4,11,1,461.65
+Tablet,Armenia,2,6,6,380.19
+Tablet,Faroe Islands,5,12,5,369.87
+Keyboard,Faroe Islands,4,7,6,88.74
+Headphones,Djibouti,2,8,6,92.03
+Monitor,Togo,4,2,2,415.88
+Smartphone,Benin,1,1,6,352.73
+Laptop,French Guiana,4,7,0,1315.38
+Printer,French Polynesia,5,10,0,83.99
+Laptop,Myanmar,2,8,5,1238.39
+Keyboard,Macao,2,9,1,112.95
+Headphones,Antarctica (the territory South of 60 deg S),5,5,2,85.95
+Monitor,Bhutan,4,8,2,395.26
+Tablet,Montserrat,1,11,0,443.53
+Monitor,Seychelles,4,12,2,546.42
+Laptop,Ethiopia,1,2,1,1575.59
+Tablet,Chile,2,9,5,346.36
+Keyboard,Switzerland,1,5,4,115.76
+Mouse,Western Sahara,3,9,1,63.65
+Smartphone,Trinidad and Tobago,4,5,3,395.17
+Printer,Uganda,3,3,5,89.47
+Tablet,Egypt,3,2,1,384.64
+Keyboard,Tokelau,5,2,6,91.28
+Printer,Liechtenstein,2,3,6,105.51
+Smartphone,Iraq,2,8,6,436.21
+Keyboard,Bulgaria,4,11,3,117.41
+Monitor,El Salvador,3,10,6,494.1
+Headphones,United States of America,4,6,2,87.86
+Headphones,Benin,4,9,3,72.3
+Tablet,Maldives,1,6,6,410.84
+Smartphone,Hong Kong,5,4,3,348.2
+Keyboard,Ghana,5,3,0,91.2
+Laptop,Brazil,1,9,3,1472.71
+Laptop,Argentina,2,7,2,1277.71
+Keyboard,Finland,1,2,3,93.55
+Keyboard,Namibia,2,1,6,94.91
+Smartphone,Macao,4,3,0,379.97
+Mouse,United States of America,3,1,4,71.24
+Printer,San Marino,2,2,2,101.14
+Tablet,Falkland Islands (Malvinas),1,11,4,471.02
+Mouse,Brazil,3,11,6,76.11
+Headphones,Tuvalu,2,3,4,90.68
+Laptop,Solomon Islands,5,10,5,1208.79
+Monitor,Mozambique,4,8,0,377.14
+Printer,Suriname,5,3,4,80.92
+Printer,Kenya,1,10,3,91.54
+Keyboard,Tonga,5,7,3,93.73
+Smartphone,Swaziland,5,12,4,360.62
+Printer,Dominican Republic,4,4,5,98.73
+Mouse,Madagascar,2,7,1,82.55
+Keyboard,Netherlands Antilles,4,5,6,96.75
+Keyboard,United States Minor Outlying Islands,2,1,6,101.73
+Keyboard,Antarctica (the territory South of 60 deg S),5,9,2,93.62
+Smartphone,Swaziland,2,7,1,390.86
+Laptop,Faroe Islands,3,9,1,1161.79
+Monitor,Vietnam,1,5,6,401.06
+Mouse,Israel,2,7,3,77.51
+Mouse,Netherlands Antilles,2,4,3,73.86
+Printer,Saint Lucia,2,1,4,106.53
+Monitor,Isle of Man,2,10,1,437.35
+Mouse,Saint Kitts and Nevis,1,10,4,77.13
+Keyboard,Madagascar,1,3,0,121.61
+Smartphone,Holy See (Vatican City State),2,12,6,428.13
+Monitor,Fiji,5,2,5,387.37
+Headphones,Turkey,2,12,2,106.19
+Tablet,Russian Federation,1,7,4,449.7
+Smartphone,Bulgaria,3,12,4,446.63
+Keyboard,Romania,5,9,1,86.83
+Mouse,Zimbabwe,5,9,2,60.74
+Laptop,Russian Federation,1,1,1,1614.88
+Keyboard,Syrian Arab Republic,3,9,3,108.13
+Tablet,Suriname,1,5,3,374.53
+Mouse,Nigeria,2,8,4,69.39
+Printer,Sao Tome and Principe,2,11,6,104.37
+Keyboard,Colombia,4,8,4,103.6
+Monitor,Congo,1,7,2,492.33
+Tablet,Vanuatu,2,10,1,417.73
+Mouse,French Polynesia,2,3,0,68.49
+Headphones,Turkmenistan,2,3,4,105.5
+Tablet,North Macedonia,5,7,6,365.27
+Headphones,Botswana,1,10,5,96.04
+Smartphone,Christmas Island,1,9,6,392.9
+Printer,Russian Federation,2,2,5,110.82
+Monitor,Qatar,5,3,4,402.13
+Smartphone,Micronesia,2,9,3,428.55
+Laptop,Cyprus,1,5,5,1453.54
+Mouse,Hong Kong,4,11,4,70.59
+Laptop,El Salvador,1,1,3,1642.36
+Headphones,Swaziland,2,2,0,84.7
+Smartphone,Kiribati,1,2,1,401.65
+Laptop,Turks and Caicos Islands,3,10,4,1261.52
+Headphones,Kyrgyz Republic,5,2,3,86.32
+Keyboard,Uganda,5,6,1,82.61
+Laptop,Morocco,1,9,4,1291.36
+Mouse,Madagascar,2,8,2,79.44
+Headphones,Malawi,2,12,4,93.93
+Headphones,Benin,5,2,0,75.26
+Printer,Singapore,4,2,6,89.84
+Keyboard,Mozambique,1,5,1,106.81
+Mouse,Brazil,4,7,2,62.6
+Mouse,Japan,5,1,1,58.68
+Smartphone,Suriname,2,1,2,413.76
+Tablet,Indonesia,2,3,2,398.51
+Headphones,Ecuador,3,11,0,102.34
+Smartphone,Mauritania,5,12,1,382.24
+Laptop,Italy,4,1,5,1249.72
+Mouse,Guadeloupe,1,6,0,74.16
+Keyboard,Isle of Man,5,9,3,88.79
+Smartphone,Estonia,3,10,5,393.2
+Printer,Antigua and Barbuda,4,7,0,105.96
+Smartphone,Trinidad and Tobago,3,5,2,453.2
+Headphones,Tonga,5,12,4,100.4
+Keyboard,Philippines,4,10,5,100.92
+Tablet,Hungary,4,9,3,364.86
+Mouse,Turks and Caicos Islands,5,8,1,57.25
+Smartphone,South Africa,2,1,6,396.09
+Headphones,Spain,3,3,3,84.32
+Keyboard,Venezuela,2,1,6,92.08
+Mouse,Malta,1,2,0,78.52
+Laptop,Cuba,4,8,2,1236.76
+Printer,Benin,2,12,2,109.61
+Smartphone,Georgia,4,12,0,398.23
+Mouse,Northern Mariana Islands,4,12,3,71.81
+Monitor,Antigua and Barbuda,4,1,1,456.59
+Keyboard,Colombia,5,9,0,105.39
+Headphones,Turkmenistan,5,4,1,86.01
+Monitor,Malaysia,1,9,3,420.49
+Keyboard,Singapore,2,3,1,106.27
+Smartphone,Slovenia,4,6,4,380.34
+Monitor,Guernsey,3,7,6,472.33
+Tablet,Saint Martin,5,5,5,375.1
+Tablet,Dominican Republic,1,2,0,385.67
+Mouse,Namibia,2,4,6,67.0
+Laptop,Bangladesh,1,2,4,1358.49
+Monitor,Guyana,5,1,3,451.27
+Headphones,Bhutan,1,8,4,85.76
+Headphones,Spain,1,8,2,92.47
+Headphones,Namibia,5,2,0,88.6
+Printer,Lebanon,3,10,4,99.62
+Keyboard,Cambodia,4,1,6,86.59
+Tablet,Denmark,4,4,0,350.08
+Headphones,Uganda,1,6,2,79.41
+Mouse,Tokelau,4,10,1,71.26
+Headphones,Cape Verde,1,2,6,98.33
+Monitor,Korea,1,11,1,499.09
+Printer,Mexico,5,12,5,95.48
+Monitor,Serbia,4,5,6,412.69
+Laptop,Latvia,1,2,2,1507.62
+Tablet,Turkey,4,8,5,336.58
+Headphones,Sao Tome and Principe,4,3,2,78.36
+Smartphone,Bahrain,1,11,3,466.97
+Monitor,Honduras,2,5,4,527.26
+Laptop,Qatar,4,11,5,1340.31
+Mouse,Colombia,3,10,3,74.3
+Laptop,Saint Kitts and Nevis,4,1,3,1500.15
+Keyboard,Israel,5,2,3,105.07
+Printer,Lao People's Democratic Republic,2,1,2,92.25
+Tablet,Korea,1,1,6,398.0
+Keyboard,Niger,2,12,3,124.36
+Printer,Mozambique,1,4,1,104.11
+Monitor,Madagascar,4,8,5,461.6
+Keyboard,Tanzania,3,1,5,85.65
+Mouse,Estonia,3,11,5,81.59
+Headphones,Grenada,3,11,4,106.73
+Smartphone,Heard Island and McDonald Islands,2,11,2,434.87
+Tablet,Nepal,5,7,0,402.56
+Headphones,Saint Barthelemy,4,2,6,78.92
+Smartphone,Nauru,4,6,1,402.72
+Tablet,Syrian Arab Republic,4,7,6,355.92
+Headphones,Christmas Island,5,8,0,80.54
+Keyboard,Bangladesh,3,2,3,93.34
+Monitor,Angola,2,8,2,476.43
+Keyboard,Australia,2,4,2,110.83
+Keyboard,Anguilla,4,10,1,92.42
+Smartphone,Germany,4,4,5,341.43
+Laptop,Montserrat,3,1,0,1310.41
+Smartphone,Aruba,3,11,2,449.1
+Keyboard,Qatar,2,8,0,107.33
+Tablet,Benin,3,11,1,371.08
+Monitor,Turkey,1,10,6,419.29
+Keyboard,Australia,5,9,4,93.78
+Headphones,Trinidad and Tobago,3,1,4,109.28
+Headphones,Malaysia,1,12,4,95.37
+Headphones,Senegal,2,11,2,125.4
+Headphones,Falkland Islands (Malvinas),4,2,2,94.19
+Headphones,Bangladesh,5,8,5,81.02
+Mouse,Yemen,1,4,2,72.93
+Smartphone,Syrian Arab Republic,3,5,6,404.23
+Printer,Ecuador,2,9,1,115.85
+Keyboard,Korea,1,10,4,108.15
+Smartphone,Norfolk Island,4,6,3,357.91
+Keyboard,Indonesia,2,1,0,95.93
+Laptop,Syrian Arab Republic,1,7,5,1333.6
+Printer,Ecuador,2,12,4,120.93
+Mouse,Tokelau,4,3,0,68.93
+Tablet,Palestinian Territory,5,1,2,385.49
+Smartphone,Cameroon,3,12,3,496.15
+Monitor,Suriname,4,2,0,441.22
+Mouse,Nigeria,3,5,4,78.14
+Laptop,Suriname,1,4,1,1340.69
+Keyboard,Hong Kong,4,5,4,93.46
+Keyboard,Cyprus,2,8,5,107.03
+Smartphone,Puerto Rico,5,5,1,357.75
+Monitor,Egypt,2,10,0,470.73
+Mouse,Mozambique,3,4,6,61.18
+Printer,Russian Federation,5,10,3,97.23
+Tablet,Montenegro,5,8,5,374.98
+Keyboard,Jamaica,5,3,3,92.68
+Smartphone,United States of America,5,5,3,389.61
+Printer,Trinidad and Tobago,5,6,3,104.52
+Smartphone,Sweden,2,7,3,380.89
+Printer,Bosnia and Herzegovina,1,7,2,117.42
+Keyboard,Denmark,5,10,3,79.03
+Keyboard,Maldives,1,5,4,114.35
+Headphones,Nigeria,4,7,6,83.59
+Smartphone,Angola,1,5,4,441.2
+Headphones,Montserrat,1,7,5,89.87
+Smartphone,Poland,1,8,5,402.87
+Printer,Saint Lucia,5,9,4,108.9
+Laptop,Mexico,1,9,1,1446.66
+Tablet,El Salvador,1,3,6,390.93
+Tablet,Sudan,5,12,5,430.19
+Mouse,Maldives,5,12,3,81.19
+Keyboard,Qatar,5,12,3,120.39
+Laptop,Nepal,4,7,5,1325.19
+Headphones,Tunisia,2,12,3,119.84
+Laptop,Haiti,1,11,4,1679.27
+Laptop,Gambia,2,1,4,1435.05
+Printer,Botswana,3,4,5,107.11
+Headphones,Zambia,4,10,6,93.01
+Laptop,Monaco,5,10,5,1222.02
+Smartphone,Suriname,1,10,2,415.91
+Laptop,Latvia,2,4,6,1348.76
+Smartphone,Burundi,3,2,0,441.99
+Printer,El Salvador,2,10,0,110.11
+Headphones,Gambia,3,12,2,109.89
+Mouse,Bermuda,5,11,1,73.42
+Laptop,Bulgaria,3,3,1,1393.54
+Mouse,Korea,1,10,5,62.83
+Headphones,San Marino,1,1,3,101.12
+Mouse,Solomon Islands,4,2,5,62.31
+Keyboard,Cape Verde,1,12,5,117.77
+Monitor,Yemen,2,9,2,462.5
+Tablet,Mauritania,5,5,2,360.46
+Printer,Turkey,2,12,6,94.23
+Mouse,Qatar,4,12,6,74.73
+Keyboard,Guam,2,5,6,101.43
+Monitor,Brazil,3,9,1,489.41
+Mouse,Kazakhstan,1,8,1,72.71
+Keyboard,Mauritania,2,1,3,102.64
+Monitor,Christmas Island,4,10,2,404.4
+Smartphone,Thailand,1,11,0,483.86
+Laptop,Angola,2,12,1,1624.47
+Printer,Samoa,4,5,4,104.22
+Tablet,San Marino,5,1,5,325.28
+Monitor,Turks and Caicos Islands,4,1,4,384.87
+Headphones,Montserrat,5,7,2,80.88
+Mouse,South Africa,5,10,0,65.96
+Printer,Guernsey,4,2,2,102.47
+Laptop,Germany,5,2,0,1239.72
+Monitor,Suriname,5,9,2,358.02
+Keyboard,Pakistan,1,9,4,114.75
+Keyboard,Bangladesh,5,8,0,89.93
+Printer,Lao People's Democratic Republic,3,4,1,86.3
+Mouse,Jamaica,5,5,0,72.78
+Mouse,Netherlands Antilles,3,4,1,67.8
+Laptop,Eritrea,2,9,2,1367.65
+Smartphone,Monaco,5,8,6,379.09
+Printer,Niger,4,4,3,97.06
+Headphones,Tanzania,2,2,5,79.13
+Printer,North Macedonia,4,11,4,126.48
+Laptop,Chile,5,12,1,1388.47
+Smartphone,Armenia,3,9,5,390.46
+Laptop,Guatemala,2,6,6,1406.51
+Mouse,Belarus,2,12,1,71.32
+Monitor,Maldives,1,10,0,548.53
+Tablet,Malaysia,2,8,0,376.26
+Keyboard,San Marino,4,11,2,102.15
+Laptop,Faroe Islands,3,7,3,1296.08
+Printer,Senegal,5,10,6,96.61
+Smartphone,Malta,5,11,3,461.31
+Smartphone,Australia,1,6,5,443.08
+Monitor,Gabon,1,9,4,565.48
+Monitor,Nepal,5,5,4,426.43
+Printer,Vanuatu,2,2,5,107.06
+Headphones,Estonia,2,12,2,98.26
+Smartphone,Gibraltar,4,6,5,417.64
+Laptop,Bangladesh,3,12,4,1363.95
+Headphones,Saint Vincent and the Grenadines,2,2,0,89.85
+Laptop,Uruguay,2,3,4,1512.75
+Mouse,Tuvalu,1,8,6,70.7
+Tablet,North Macedonia,5,3,0,369.1
+Tablet,Spain,1,2,1,396.56
+Keyboard,Croatia,2,9,3,98.76
+Mouse,Oman,2,7,5,63.77
+Laptop,Nicaragua,1,10,3,1516.89
+Printer,Serbia,5,10,1,96.5
+Tablet,Samoa,3,6,0,406.31
+Laptop,Dominican Republic,1,4,6,1468.84
+Headphones,Qatar,1,8,0,95.81
+Tablet,Timor-Leste,2,10,5,389.67
+Laptop,Brazil,5,2,1,1340.76
+Smartphone,Saint Barthelemy,4,10,3,337.04
+Monitor,Syrian Arab Republic,3,8,2,482.47
+Monitor,Thailand,4,2,5,435.52
+Tablet,Morocco,5,1,1,291.54
+Laptop,United States Minor Outlying Islands,4,1,4,1296.0
+Headphones,Samoa,3,7,0,101.33
+Tablet,Suriname,2,10,5,342.31
+Tablet,Denmark,3,12,0,412.01
+Monitor,Singapore,1,4,2,495.17
+Laptop,Armenia,5,7,5,1289.64
+Printer,Suriname,4,1,0,95.45
+Tablet,Philippines,4,7,5,351.4
+Keyboard,India,3,9,0,102.92
+Smartphone,Saint Helena,4,4,5,403.44
+Monitor,Kazakhstan,5,7,2,462.45
+Keyboard,Kenya,3,8,6,89.4
+Keyboard,Seychelles,1,12,2,119.66
+Smartphone,South Africa,3,3,4,403.08
+Smartphone,Guernsey,2,12,3,502.41
+Monitor,Netherlands Antilles,5,7,0,405.21
+Mouse,Ireland,3,7,0,67.5
+Mouse,Oman,2,10,5,61.58
+Mouse,Mayotte,1,1,6,76.05
+Printer,Bulgaria,3,4,0,96.52
+Headphones,Tuvalu,4,11,5,104.24
+Smartphone,Brazil,5,12,0,416.18
+Monitor,Saint Helena,5,4,1,442.0
+Laptop,Philippines,1,4,2,1474.3
+Headphones,Colombia,4,5,2,90.52
+Headphones,Cyprus,3,2,5,88.58
+Monitor,Tokelau,5,9,5,374.78
+Tablet,Iraq,1,9,3,444.95
+Mouse,Monaco,3,12,2,81.52
+Laptop,Suriname,2,9,1,1352.83
+Headphones,Iraq,4,1,4,93.77
+Keyboard,Fiji,1,5,5,99.72
+Headphones,Monaco,1,9,1,103.45
+Headphones,Zimbabwe,3,1,6,88.21
+Mouse,Ireland,4,10,5,65.62
+Smartphone,Saint Barthelemy,1,2,3,391.9
+Mouse,Australia,1,7,1,86.99
+Tablet,Bahamas,2,5,3,416.86
+Printer,Tanzania,2,7,1,102.45
+Printer,Japan,5,10,0,86.96
+Laptop,Korea,5,4,5,1213.75
+Smartphone,Bosnia and Herzegovina,5,2,3,363.43
+Monitor,Ecuador,4,6,5,414.88
+Monitor,New Zealand,2,11,5,486.93
+Smartphone,Vanuatu,1,1,3,452.0
+Smartphone,Mozambique,5,9,0,321.44
+Smartphone,Macao,5,11,5,374.0
+Tablet,Jamaica,5,10,5,330.31
+Laptop,Falkland Islands (Malvinas),2,8,5,1223.96
+Smartphone,North Macedonia,3,9,5,377.47
+Headphones,Israel,3,2,0,94.46
+Monitor,Zimbabwe,3,12,6,491.35
+Monitor,Benin,4,6,3,380.75
+Laptop,Svalbard & Jan Mayen Islands,5,9,4,1376.42
+Laptop,San Marino,2,8,4,1295.84
+Tablet,Mauritius,2,11,0,379.14
+Printer,Tanzania,5,4,2,89.59
+Mouse,Falkland Islands (Malvinas),2,10,4,67.61
+Keyboard,Falkland Islands (Malvinas),5,4,2,97.36
+Tablet,Pakistan,4,4,2,375.11
+Keyboard,Sao Tome and Principe,2,10,1,95.67
+Printer,Tokelau,1,5,0,109.17
+Smartphone,Mozambique,2,11,0,374.77
+Tablet,Honduras,5,9,6,309.49
+Smartphone,Bahrain,5,5,5,347.98
+Tablet,Benin,3,3,3,354.0
+Laptop,Brazil,3,7,3,1330.75
+Laptop,Saint Barthelemy,1,1,3,1191.94
+Tablet,Holy See (Vatican City State),2,2,3,412.61
+Smartphone,Iraq,2,8,2,450.4
+Tablet,Samoa,4,6,3,394.24
+Tablet,Kiribati,2,10,4,379.43
+Mouse,Burkina Faso,1,2,0,70.2
+Monitor,Egypt,5,11,0,522.93
+Laptop,Gibraltar,4,7,1,1429.92
+Monitor,Estonia,3,12,1,507.88
+Laptop,Montserrat,3,9,2,1210.24
+Headphones,Guernsey,3,1,1,88.28
+Laptop,Mexico,1,1,3,1323.15
+Printer,Cook Islands,2,4,6,99.82
+Printer,Belarus,2,11,2,111.55
+Printer,Mozambique,4,2,0,92.7
+Tablet,El Salvador,3,3,1,413.75
+Printer,Mexico,2,4,3,91.1
+Laptop,Timor-Leste,5,1,1,1245.76
+Keyboard,Yemen,4,2,6,103.14
+Tablet,Suriname,3,9,6,378.36
+Printer,Martinique,4,3,0,105.47
+Monitor,Sao Tome and Principe,5,6,2,384.53
+Tablet,Indonesia,5,3,6,340.15
+Headphones,Palau,3,11,2,106.07
+Monitor,French Polynesia,5,8,3,396.11
+Monitor,Gabon,2,2,6,484.29
+Headphones,Syrian Arab Republic,3,2,0,102.87
+Mouse,Andorra,4,7,1,55.37
+Keyboard,Uruguay,4,1,4,101.46
+Keyboard,Afghanistan,2,10,2,104.39
+Mouse,Kuwait,3,5,3,76.6
+Smartphone,Tonga,1,10,2,456.45
+Headphones,Thailand,5,11,3,105.4
+Tablet,Guernsey,4,2,2,383.63
+Monitor,Poland,2,5,5,457.81
+Monitor,Turks and Caicos Islands,5,10,4,398.88
+Smartphone,Isle of Man,5,12,1,397.45
+Mouse,Macao,5,5,0,64.96
+Laptop,Central African Republic,3,8,1,1286.75
+Smartphone,Kazakhstan,1,6,6,417.11
+Headphones,Bulgaria,3,3,2,93.12
+Tablet,Mexico,2,11,2,432.21
+Monitor,Uruguay,5,8,1,437.78
+Mouse,Honduras,1,8,6,72.28
+Mouse,Maldives,1,8,1,75.73
+Tablet,Romania,1,9,1,403.12
+Laptop,Cyprus,1,3,2,1534.27
+Monitor,Brazil,1,10,3,507.61
+Smartphone,Western Sahara,2,12,0,447.19
+Printer,Nepal,1,10,0,108.56
+Mouse,Bangladesh,1,4,5,63.23
+Mouse,Ukraine,2,2,5,63.18
+Laptop,Montserrat,5,5,3,1062.11
+Monitor,Ecuador,4,1,2,444.95
+Laptop,Latvia,1,5,5,1367.6
+Printer,Niger,3,6,5,98.92
+Laptop,Syrian Arab Republic,4,1,3,1504.57
+Printer,Ecuador,5,6,6,91.14
+Laptop,Aruba,2,8,0,1358.27
+Mouse,Sao Tome and Principe,1,11,3,73.63
+Printer,Syrian Arab Republic,2,6,5,110.63
+Headphones,Oman,5,1,0,82.84
+Printer,South Africa,4,9,5,89.2
+Headphones,Christmas Island,4,11,3,93.8
+Mouse,Spain,5,11,5,69.12
+Laptop,Kyrgyz Republic,2,9,4,1477.96
+Keyboard,Isle of Man,3,3,0,93.11
+Laptop,Central African Republic,1,4,5,1314.92
+Tablet,Trinidad and Tobago,2,4,1,439.38
+Tablet,Thailand,2,12,4,465.69
+Mouse,Libyan Arab Jamahiriya,5,6,6,56.91
+Mouse,Tokelau,5,9,1,61.46
+Printer,Bulgaria,1,6,3,110.78
+Printer,Mexico,3,3,0,102.41
+Keyboard,Saint Lucia,2,1,4,111.77
+Laptop,Korea,1,2,5,1438.43
+Smartphone,Korea,1,6,0,380.67
+Laptop,Netherlands,2,8,0,1424.25
+Monitor,Hong Kong,2,4,2,466.01
+Headphones,Poland,1,12,1,99.8
+Monitor,Croatia,5,7,6,351.74
+Smartphone,Uruguay,2,5,3,454.61
+Mouse,Dominica,5,11,3,71.49
+Laptop,Western Sahara,3,4,3,1321.15
+Smartphone,Turks and Caicos Islands,4,5,0,347.02
+Keyboard,Bermuda,5,6,2,102.35
+Headphones,Ireland,2,1,2,98.94
+Keyboard,Austria,2,11,6,118.04
+Laptop,Pakistan,1,12,2,1803.76
+Printer,Antarctica (the territory South of 60 deg S),4,8,1,93.0
+Mouse,Iraq,1,3,4,91.17
+Headphones,Turkey,5,8,5,71.46
+Smartphone,Croatia,4,1,6,370.84
+Smartphone,Jamaica,2,1,1,409.77
+Smartphone,Western Sahara,3,5,5,380.1
+Tablet,France,4,4,1,376.07
+Printer,Syrian Arab Republic,2,9,5,101.5
+Mouse,Slovenia,1,11,0,88.63
+Keyboard,El Salvador,3,6,6,113.0
+Printer,Benin,4,8,3,91.63
+Laptop,Nepal,4,3,0,1435.12
+Printer,New Zealand,1,10,6,92.11
+Headphones,Honduras,4,1,2,98.52
+Laptop,Isle of Man,2,11,4,1623.19
+Laptop,Falkland Islands (Malvinas),2,4,3,1404.24
+Smartphone,Bahamas,3,9,6,377.11
+Tablet,British Virgin Islands,4,2,1,376.5
+Tablet,French Guiana,3,4,5,375.44
+Mouse,Montserrat,2,5,3,72.4
+Monitor,Guam,1,6,2,466.39
+Printer,Tonga,4,8,3,101.96

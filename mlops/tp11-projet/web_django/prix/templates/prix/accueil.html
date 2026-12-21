@@ -1,0 +1,8 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Smart pricing - Django</title>
+<body style="font-family:sans-serif;max-width:480px;margin:2em auto">
+<h1>Prix conseille (Django + API)</h1>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button>Calculer</button></form>
+{% if erreur %}<p style="color:#b00"><b>{{ erreur }}</b></p>{% endif %}
+{% if resultat %}<h2>Prix : {{ resultat.prix }} &euro;</h2>
+<p>version du modele {{ resultat.version_modele }} &middot; reference {{ resultat.id_requete }}</p>{% endif %}
+</body></html>

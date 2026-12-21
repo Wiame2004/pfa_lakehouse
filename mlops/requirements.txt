@@ -7,3 +7,12 @@ matplotlib
 joblib
 requests
 dvc[all]
+# --- Lot 2 (TP5 a TP7) ---
+flaml[automl]
+h2o==3.46.0.12
+prefect
+# --- Lot 3 (TP8) ---
+shap
+lime
+interpret
+fairlearn

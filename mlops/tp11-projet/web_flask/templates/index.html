@@ -1,0 +1,14 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Smart pricing - Flask v{{ version }}</title>
+<body style="font-family:sans-serif;max-width:480px;margin:2em auto">
+<h1>Prix conseille (Flask v{{ version }})</h1>
+<form method="post">
+ <p>Produit <select name="product">{% for p in produits %}<option {{ 'selected' if p=='Laptop' }}>{{ p }}</option>{% endfor %}</select></p>
+ <p>Pays <input name="country" value="France"></p>
+ <p>Quantite <input name="quantity" value="2"></p>
+ <p>Mois <input name="month" value="11"></p>
+ <p>Jour (0=lundi) <input name="dayofweek" value="2"></p>
+ <button>Calculer</button>
+</form>
+{% for e in erreurs %}<p style="color:#b00"><b>{{ e }}</b></p>{% endfor %}
+{% if prix is not none %}<h2>Prix : {{ prix }} &euro;</h2>{% endif %}
+</body></html>

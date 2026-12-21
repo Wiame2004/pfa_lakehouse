@@ -1,0 +1,8 @@
+# ECRASE par preparer_lot4.ps1 avec les versions de votre environnement
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+joblib
+scipy
