@@ -1,0 +1,9 @@
+mlflow>=3.16
+scikit-learn
+pandas
+pyarrow
+pyyaml
+matplotlib
+joblib
+requests
+dvc[all]

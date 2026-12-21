@@ -1,0 +1,4 @@
+name: pfa-smart-pricing
+entry_points:
+  main:
+    command: 'python pipeline.py'
