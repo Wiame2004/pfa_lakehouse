@@ -1,0 +1,77 @@
+schema: '2.0'
+stages:
+  preparer:
+    cmd: python src/preparer.py
+    deps:
+    - path: donnees/prix.csv
+      hash: md5
+      md5: 88b4fe85179605b07e0fbc0705296c6f
+      size: 167173
+    - path: src/config.py
+      hash: md5
+      md5: 92523fe92a0358632be5158a6e9203fb
+      size: 713
+    - path: src/preparer.py
+      hash: md5
+      md5: af1033a1344a73ae541d66cb98f02e6c
+      size: 710
+    params:
+      params.yaml:
+        preparation:
+          test_size: 0.25
+          random_state: 42
+    outs:
+    - path: donnees/prepare
+      hash: md5
+      md5: 79944cc2f56a3cf0d76a429846777376.dir
+      size: 167221
+      nfiles: 2
+  entrainer:
+    cmd: python src/entrainer.py
+    deps:
+    - path: donnees/prepare/train.csv
+      hash: md5
+      md5: c1dcbbf8573986f9f02a7fc063759ae1
+      size: 125106
+    - path: src/entrainer.py
+      hash: md5
+      md5: 400d4c9aec2cf7553067cc72dfcdeaa8
+      size: 649
+    - path: src/modele.py
+      hash: md5
+      md5: e1247d623d5aa0cff80bbf34cc9ba0ec
+      size: 745
+    params:
+      params.yaml:
+        entrainement:
+          n_estimators: 300
+          max_depth: 12
+    outs:
+    - path: models/model.pkl
+      hash: md5
+      md5: 805becc33eb0ad06dce60efb4e0919bd
+      size: 19508954
+  evaluer:
+    cmd: python src/evaluer.py
+    deps:
+    - path: donnees/prepare/test.csv
+      hash: md5
+      md5: 2d71168186def12d8b424ef78b865edd
+      size: 42115
+    - path: models/model.pkl
+      hash: md5
+      md5: 805becc33eb0ad06dce60efb4e0919bd
+      size: 19508954
+    - path: src/evaluer.py
+      hash: md5
+      md5: 51b04a00985dc7d0e5555c4ffc732691
+      size: 1177
+    outs:
+    - path: reports/evaluation.png
+      hash: md5
+      md5: 5e8668cb4ed8ae541db4232d412ce590
+      size: 34196
+    - path: reports/metrics.json
+      hash: md5
+      md5: e79c95b334c2ca0512bf10cf4ebc2e2c
+      size: 54
