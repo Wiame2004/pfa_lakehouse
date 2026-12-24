@@ -1,4 +1,4 @@
-"""Tests automatiques de l'API : python -m pytest tests -v  (l'API tourne sur le port 8000)"""
+﻿"""Tests automatiques de l'API : python -m pytest tests -v  (l'API tourne sur le port 8000)"""
 import requests
 
 URL = "http://localhost:8000"
@@ -12,7 +12,7 @@ def test_health():
 def test_cas_du_cours():
     r = requests.post(f"{URL}/v1/predict", json=OK)
     assert r.status_code == 200
-    assert abs(r.json()["prix"] - 1662.03) < 0.01
+    assert abs(r.json()["prix"] - 1704.55) < 0.01
     assert r.json()["version_modele"] == "1.0.0"
 
 

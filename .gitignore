@@ -4,3 +4,10 @@ mlflow.db
 mlruns/
 data/
 .vscode/
+*.db
+*.log
+*.pem
+*.key
+*.crt
+*.pkl
+*.joblib
